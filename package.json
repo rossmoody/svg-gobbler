@@ -1,6 +1,6 @@
 {
   "name": "svg-gobbler",
-  "version": "5.33.0",
+  "version": "5.34.0",
   "packageManager": "pnpm@10.15.1",
   "description": "Find, optimize, organize, edit, and export your SVGs",
   "license": "apache-2.0",
