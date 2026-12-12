@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "SVG файлове до 10 MB"
   },
-  "upload_item": {
-    "message": "елемент(а)"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ елемент е качен",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "качени"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ елемента са качени",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "Невалиден SVG, проверете низа и опитайте отново"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "SVG файлове до 10 MB"
   },
-  "sidebar_item": {
-    "message": "елемент(а)"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ елемент е качен",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "качени"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ елемента са качени",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "Създаване на колекция"

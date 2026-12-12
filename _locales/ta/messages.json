@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "10mb வரையிலான SVG கோப்புகள்"
   },
-  "upload_item": {
-    "message": "உருப்படி"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ உருப்படி பதிவேற்றப்பட்டது",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "பதிவேற்றப்பட்டது"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ உருப்படிகள் பதிவேற்றப்பட்டன",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "தவறான SVG, சரத்தைச் சரிபார்த்து மீண்டும் முயலவும்"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "10mb வரையிலான SVG கோப்புகள்"
   },
-  "sidebar_item": {
-    "message": "உருப்படி"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ உருப்படி பதிவேற்றப்பட்டது",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "பதிவேற்றப்பட்டது"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ உருப்படிகள் பதிவேற்றப்பட்டன",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "தொகுப்பை உருவாக்கு"

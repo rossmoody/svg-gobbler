@@ -8,7 +8,7 @@ import { Button, Modal, ModalProperties, Tabs } from 'src/components'
 import { useUpload } from 'src/hooks'
 import { type UserState, useUser } from 'src/providers'
 import { formUtilities } from 'src/utilities/form-utilities'
-import { loc } from 'src/utilities/i18n'
+import { loc, locPlural } from 'src/utilities/i18n'
 import { StorageUtilities } from 'src/utilities/storage-utilities'
 
 export const UploadModal = ({ open, setOpen }: ModalProperties) => {
@@ -130,8 +130,7 @@ export const UploadModal = ({ open, setOpen }: ModalProperties) => {
                     className="text-muted mx-auto mb-3 h-12 w-12"
                   />
                   <span className="text text-sm font-medium leading-5">
-                    {acceptedFiles.length} {loc('upload_item')}
-                    {acceptedFiles.length > 1 && 's'} {loc('upload_uploaded')}
+                    {locPlural('upload_items_uploaded', acceptedFiles.length)}
                   </span>
                 </Transition>
               </div>

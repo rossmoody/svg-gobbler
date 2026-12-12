@@ -242,11 +242,25 @@
   "upload_file_limit": {
     "message": "SVG 文件最多 10mb"
   },
-  "upload_item": {
-    "message": "项目"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "已上传 $COUNT$ 项",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "已上传"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "已上传 $COUNT$ 项",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "无效的 SVG，请检查字符串并重试"
@@ -491,11 +505,25 @@
   "sidebar_file_limit": {
     "message": "SVG 文件最多 10mb"
   },
-  "sidebar_item": {
-    "message": "项目"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "已上传 $COUNT$ 项",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "已上传"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "已上传 $COUNT$ 项",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "创建收藏"

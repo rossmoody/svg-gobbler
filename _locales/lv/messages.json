@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "SVG faili līdz 10 MB"
   },
-  "upload_item": {
-    "message": "vienums"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "Augšupielādētie vienumi: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "augšupielādēts"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "Augšupielādētie vienumi: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "Nederīgs SVG, pārbaudiet virkni un mēģiniet vēlreiz"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "SVG faili līdz 10 MB"
   },
-  "sidebar_item": {
-    "message": "vienums"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "Augšupielādētie vienumi: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "augšupielādēts"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "Augšupielādētie vienumi: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "Izveidot kolekciju"

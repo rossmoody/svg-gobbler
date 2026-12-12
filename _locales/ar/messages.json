@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "ملفات SVG حتى 10 ميغابايت"
   },
-  "upload_item": {
-    "message": "عنصر"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "العناصر المرفوعة: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "تم رفعه"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "العناصر المرفوعة: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "SVG غير صالح، تحقق من النص وحاول مرة أخرى"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "ملفات SVG حتى 10 ميغابايت"
   },
-  "sidebar_item": {
-    "message": "عنصر"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "العناصر المرفوعة: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "تم رفعه"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "العناصر المرفوعة: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "إنشاء المجموعة"

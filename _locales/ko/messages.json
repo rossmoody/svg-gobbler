@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "10MB 이하의 SVG 파일"
   },
-  "upload_item": {
-    "message": "항목"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$개 항목 업로드됨",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "업로드됨"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$개 항목 업로드됨",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "유효하지 않은 SVG입니다. 문자열을 다시 확인하고 시도해 주세요"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "10MB 이하의 SVG 파일"
   },
-  "sidebar_item": {
-    "message": "항목"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$개 항목 업로드됨",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "업로드됨"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$개 항목 업로드됨",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "컬렉션 만들기"

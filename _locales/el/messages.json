@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "Αρχεία SVG έως 10 MB"
   },
-  "upload_item": {
-    "message": "στοιχείο"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ στοιχείο μεταφορτώθηκε",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "μεταφορτώθηκε"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ στοιχεία μεταφορτώθηκαν",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "Μη έγκυρο SVG, ελέγξτε τη συμβολοσειρά και δοκιμάστε ξανά"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "Αρχεία SVG έως 10 MB"
   },
-  "sidebar_item": {
-    "message": "στοιχείο"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ στοιχείο μεταφορτώθηκε",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "μεταφορτώθηκε"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ στοιχεία μεταφορτώθηκαν",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "Δημιουργία συλλογής"

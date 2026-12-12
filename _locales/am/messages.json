@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "እስከ 10 ሜባ የሚደርሱ የSVG ፋይሎች"
   },
-  "upload_item": {
-    "message": "ንጥል"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ ንጥል ተሰቅሏል",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "ተሰቅሏል"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ ንጥሎች ተሰቅለዋል",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "ልክ ያልሆነ SVG፣ ሕብረቁምፊውን እንደገና ያረጋግጡና እንደገና ይሞክሩ"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "እስከ 10 ሜባ የሚደርሱ የSVG ፋይሎች"
   },
-  "sidebar_item": {
-    "message": "ንጥል"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ ንጥል ተሰቅሏል",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "ተሰቅሏል"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ ንጥሎች ተሰቅለዋል",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "ስብስብ ፍጠር"

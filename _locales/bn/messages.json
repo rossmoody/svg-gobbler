@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "সর্বোচ্চ 10mb পর্যন্ত SVG ফাইল"
   },
-  "upload_item": {
-    "message": "আইটেম"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$টি আইটেম আপলোড হয়েছে",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "আপলোড হয়েছে"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$টি আইটেম আপলোড হয়েছে",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "অবৈধ SVG, স্ট্রিংটি আবার যাচাই করে পুনরায় চেষ্টা করুন"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "সর্বোচ্চ 10mb পর্যন্ত SVG ফাইল"
   },
-  "sidebar_item": {
-    "message": "আইটেম"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$টি আইটেম আপলোড হয়েছে",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "আপলোড হয়েছে"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$টি আইটেম আপলোড হয়েছে",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "সংগ্রহ তৈরি করুন"
