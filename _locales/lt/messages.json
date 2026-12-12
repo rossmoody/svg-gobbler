@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Prieš ištrinant kolekciją rodyti patvirtinimo dialogo langą"
+  },
+  "confirm_delete": {
+    "message": "Patvirtinti kolekcijos ištrynimą"
+  },
+  "copy_base64_uri": {
+    "message": "Kopijuoti base64 URI"
+  },
+  "copy_uri": {
+    "message": "Kopijuoti duomenų URI"
+  },
+  "you_sure": {
+    "message": "Ar tikrai norite pašalinti"
+  },
+  "undone": {
+    "message": "Šio veiksmo anuliuoti negalima."
+  },
+  "remove": {
+    "message": "Pašalinti"
+  },
+  "cancel": {
+    "message": "Atšaukti"
+  },
+  "optimize": {
+    "message": "Optimizuoti"
+  },
+  "optimized": {
+    "message": "Optimizuota"
+  },
+  "empty_title": {
+    "message": "SVG nerasta"
+  },
+  "empty_desc": {
+    "message": "Pasirinkite arba nutempkite SVG į šią sritį, kad įkeltumėte juos į šią kolekciją"
+  },
+  "empty_action": {
+    "message": "Įkelti SVG"
+  },
+  "error_title": {
+    "message": "Oi! Įvyko klaida"
+  },
+  "error_desc": {
+    "message": "Pateikite naudingos informacijos arba šaltinio puslapių URL, kuriais norite pasidalyti apie šios klaidos aplinkybes, kad galėtume ją ištaisyti"
+  },
+  "error_action": {
+    "message": "Atnaujinti"
+  },
+  "error_primary_action": {
+    "message": "Siųsti"
+  },
+  "error_input_label": {
+    "message": "Išsami klaidos informacija"
+  },
+  "feedback_title": {
+    "message": "Trumpas klausimas: kokios funkcijos, jūsų nuomone, trūksta SVG Gobbler?"
+  },
+  "feedback_placeholder": {
+    "message": "Norėčiau, kad SVG Gobbler galėtų..."
+  },
+  "feedback_primary_action": {
+    "message": "Pateikti"
+  },
+  "feedback_secondary_action": {
+    "message": "Atšaukti"
+  },
+  "no_results_title": {
+    "message": "Nėra rodomų SVG"
+  },
+  "no_results_desc": {
+    "message": "Pabandykite pakeisti filtrą, paiešką ar rodinio nustatymus, kad būtų rodomi SVG"
+  },
+  "review_title": {
+    "message": "Rasite minutę atsiliepimui?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler yra nemokamas ir atvirojo kodo. Padėkite kitiems jį atrasti įvertindami 5 žvaigždutėmis."
+  },
+  "review_primary_action": {
+    "message": "Įvertinti"
+  },
+  "review_secondary_action": {
+    "message": "Atmesti"
+  },
+  "card_open": {
+    "message": "Atidaryti"
+  },
+  "card_tooltip_cors": {
+    "message": "Šiam SVG taikomi kryžminės kilmės išteklių bendrinimo (CORS) apribojimai, todėl jo negalima tiesiogiai redaguoti ar eksportuoti iš SVG Gobbler"
+  },
+  "card_onboarding_context": {
+    "message": "Spustelėkite dešiniuoju pelės mygtuku, kad atidarytumėte kontekstinį meniu"
+  },
+  "card_action_copy": {
+    "message": "Kopijuoti originalą"
+  },
+  "card_action_copy_optimized": {
+    "message": "Kopijuoti optimizuotą"
+  },
+  "card_action_download": {
+    "message": "Atsisiųsti originalą"
+  },
+  "card_action_duplicate": {
+    "message": "Dubliuoti"
+  },
+  "card_action_delete": {
+    "message": "Ištrinti"
+  },
+  "card_action_original": {
+    "message": "Originalas"
+  },
+  "card_action_optimized": {
+    "message": "Optimizuota"
+  },
+  "export_size": {
+    "message": "Dydis"
+  },
+  "export_quality": {
+    "message": "Kokybė"
+  },
+  "export_optimize_exports": {
+    "message": "Optimizuoti eksportuojamus failus"
+  },
+  "export_pretty": {
+    "message": "Formatuota išvestis"
+  },
+  "export_floating": {
+    "message": "Slankiojo kablelio tikslumas"
+  },
+  "export_filename": {
+    "message": "Failo pavadinimas"
+  },
+  "export_filetype": {
+    "message": "Failo tipas"
+  },
+  "export_export_filename": {
+    "message": "Zip failo pavadinimas"
+  },
+  "export_filename_prefix": {
+    "message": "Failo priešdėlis"
+  },
+  "export_prefix_tooltip": {
+    "message": "Priešdėlis, kuris bus pridėtas kiekvieno failo pavadinimo pradžioje."
+  },
+  "export_copy_clipboard": {
+    "message": "Kopijuoti į iškarpinę"
+  },
+  "export_copied": {
+    "message": "Nukopijuota"
+  },
+  "export_download": {
+    "message": "Atsisiųsti"
+  },
+  "export_files": {
+    "message": "failai"
+  },
+  "export_export": {
+    "message": "Eksportuoti"
+  },
+  "export_settings": {
+    "message": "Nustatymai"
+  },
+  "main_copy": {
+    "message": "Kopijuoti"
+  },
+  "main_copy_collection": {
+    "message": "Kopijuoti elementus į kolekciją"
+  },
+  "main_name": {
+    "message": "Pavadinimas"
+  },
+  "main_submit": {
+    "message": "Pateikti"
+  },
+  "main_cancel": {
+    "message": "Atšaukti"
+  },
+  "main_delete": {
+    "message": "Ištrinti"
+  },
+  "main_move": {
+    "message": "Perkelti"
+  },
+  "main_move_collection": {
+    "message": "Perkelti elementus į kolekciją"
+  },
+  "main_showing": {
+    "message": "Rodoma"
+  },
+  "main_of": {
+    "message": "iš"
+  },
+  "main_results": {
+    "message": "rezultatų"
+  },
+  "main_select": {
+    "message": "Pažymėti"
+  },
+  "main_all": {
+    "message": "visus"
+  },
+  "main_none": {
+    "message": "nieko"
+  },
+  "main_load_more": {
+    "message": "Įkelti daugiau"
+  },
+  "upload_upload": {
+    "message": "Įkelti"
+  },
+  "upload_file": {
+    "message": "Failas"
+  },
+  "upload_clipboard": {
+    "message": "Iškarpinė"
+  },
+  "upload_upload_files": {
+    "message": "Įkelti failus"
+  },
+  "upload_drag_files": {
+    "message": "arba nutempkite"
+  },
+  "upload_file_limit": {
+    "message": "SVG failai iki 10 MB"
+  },
+  "upload_item": {
+    "message": "elementas"
+  },
+  "upload_uploaded": {
+    "message": "įkeltas"
+  },
+  "upload_error": {
+    "message": "Netinkamas SVG, patikrinkite eilutę ir bandykite dar kartą"
+  },
+  "details_optimize": {
+    "message": "Optimizuoti"
+  },
+  "details_format": {
+    "message": "Formatuoti"
+  },
+  "details_live": {
+    "message": "Tai tiesioginis redaktorius, pabandykite pakeisti kodą"
+  },
+  "details_download": {
+    "message": "Atsisiųsti"
+  },
+  "details_settings": {
+    "message": "Nustatymai"
+  },
+  "details_floating_tooltip": {
+    "message": "Slankiojo kablelio skaičių tikslumas. Bus perduotas kiekvienam šį parametrą palaikančiam papildiniui."
+  },
+  "details_plugin": {
+    "message": "Papildiniai"
+  },
+  "details_set_default": {
+    "message": "Nustatyti kaip numatytąjį"
+  },
+  "details_default": {
+    "message": "Numatytieji nustatymai"
+  },
+  "details_svgo_default": {
+    "message": "SVGO numatytieji"
+  },
+  "details_deselect_all": {
+    "message": "Atžymėti viską"
+  },
+  "details_preview": {
+    "message": "Peržiūra"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Duomenų URI"
+  },
+  "details_svgr": {
+    "message": "SVGR parinktys"
+  },
+  "details_component_name": {
+    "message": "Komponento pavadinimas"
+  },
+  "details_component_desc": {
+    "message": "Eksportuojamo komponento pavadinimas"
+  },
+  "details_dimensions": {
+    "message": "Matmenys"
+  },
+  "details_dimensions_desc": {
+    "message": "Išlaikyti šakninės SVG žymės atributus width ir height"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Perduoti forward ref šakninei SVG žymei"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Pakeisti visus SVG mazgus didžiosiomis raidėmis ir naudoti konkretų šabloną su react-native-svg importavimu. Visi nepalaikomi mazgai bus pašalinti."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Generuoti TypeScript tipų apibrėžimus"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Apgaubti eksportuojamą komponentą React.memo"
+  },
+  "details_background_color": {
+    "message": "Fono spalva"
+  },
+  "details_svgr_error": {
+    "message": "Kuriant SVGR komponentą įvyko klaida"
+  },
+  "details_are_you_sure": {
+    "message": "Ar tikrai norite išeiti? Jūsų pakeitimai bus prarasti."
+  },
+  "details_edit_svg": {
+    "message": "Redaguoti SVG"
+  },
+  "details_reset_changes": {
+    "message": "Atkurti pakeitimus"
+  },
+  "details_save_changes": {
+    "message": "Išsaugoti pakeitimus"
+  },
+  "onboarding_title": {
+    "message": "Pradžia"
+  },
+  "onboarding_new": {
+    "message": "Kas naujo"
+  },
+  "onboarding_version": {
+    "message": "5 versija"
+  },
+  "onboarding_desc": {
+    "message": "Paleiskite SVG Gobbler spustelėdami plėtinio piktogramą įrankių juostoje arba dešiniuoju pelės mygtuku spustelėdami puslapį ir pasirinkdami meniu elementą SVG Gobbler."
+  },
+  "onboarding_launch": {
+    "message": "Nuskaityti šį puslapį"
+  },
+  "onboarding_visit": {
+    "message": "Apsilankyti GitHub"
+  },
+  "settings_about": {
+    "message": "Apie"
+  },
+  "settings_about_desc": {
+    "message": "Šiek tiek SVG Gobbler plėtinio istorijos ir kaip jį paremti."
+  },
+  "settings_contribute": {
+    "message": "Prisidėti"
+  },
+  "settings_contribute_desc": {
+    "message": "SVG Gobbler plėtinys yra atvirojo kodo, ir prie jo galima"
+  },
+  "settings_contribute_desc_2": {
+    "message": "prisidėti GitHub"
+  },
+  "settings_bug": {
+    "message": "Pranešti apie klaidą"
+  },
+  "settings_bug_desc": {
+    "message": "Radote klaidą arba turite pasiūlymą dėl funkcijos?"
+  },
+  "settings_open_issue": {
+    "message": "Sukurti problemos pranešimą GitHub"
+  },
+  "settings_disclaimer": {
+    "message": "Atsakomybės apribojimas"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Šis atvirojo kodo naršyklės plėtinys sukurtas ir skirtas palengvinti SVG piktogramų atsisiuntimą iš svetainių asmeniniam, mokomajam ar teisėtam profesiniam naudojimui. Tikimasi, kad naudotojai gerbs intelektinės nuosavybės teises ir nenaudos šio įrankio autorių teisėms pažeisti ar komerciniais tikslais be tinkamo leidimo."
+  },
+  "settings_default_svgo": {
+    "message": "Numatytoji SVGO konfigūracija"
+  },
+  "settings_default_svgo_desc": {
+    "message": "Numatytoji SVGO papildinių konfigūracija, kuri bus naudojama paleidžiant SVG Gobbler."
+  },
+  "settings_export": {
+    "message": "Eksportas"
+  },
+  "settings_export_desc": {
+    "message": "Eksporto skydelio konfigūracijos nustatymai."
+  },
+  "settings_general": {
+    "message": "Bendrieji"
+  },
+  "settings_general_desc": {
+    "message": "Tinkinkite, kaip SVG Gobbler veikia jūsų naršyklėje. Šie nustatymai taikomi tik šiam naršyklės profiliui."
+  },
+  "settings_kbd": {
+    "message": "Spartusis klavišas"
+  },
+  "settings_kbd_desc": {
+    "message": "Dabartinis SVG Gobbler paleidimo spartusis klavišas yra"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Norėdami redaguoti ar pašalinti šį spartųjį klavišą,"
+  },
+  "settings_kbd_desc_3": {
+    "message": "apsilankykite plėtinių sparčiųjų klavišų puslapyje"
+  },
+  "settings_settings": {
+    "message": "Nustatymai"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Drobės spalva"
+  },
+  "topbar_canvas": {
+    "message": "Keisti drobės spalvą"
+  },
+  "topbar_upload": {
+    "message": "Įkelti"
+  },
+  "topbar_size": {
+    "message": "Dydis"
+  },
+  "topbar_sort_none": {
+    "message": "Nėra"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Failo dydis: nuo mažiausio iki didžiausio"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Failo dydis: nuo didžiausio iki mažiausio"
+  },
+  "topbar_sort": {
+    "message": "Rikiuoti"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Paskutinį kartą redaguota: naujausi"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Paskutinį kartą redaguota: seniausi"
+  },
+  "topbar_color_tooltip": {
+    "message": "Spalvų režimas"
+  },
+  "topbar_color": {
+    "message": "Perjungti spalvų režimą"
+  },
+  "topbar_view": {
+    "message": "Rodinys"
+  },
+  "topbar_hide_cors": {
+    "message": "Slėpti CORS apribotus"
+  },
+  "topbar_collection": {
+    "message": "Kolekcija"
+  },
+  "sidebar_create_new": {
+    "message": "Kurti naują kolekciją"
+  },
+  "sidebar_name": {
+    "message": "Pavadinimas"
+  },
+  "sidebar_upload_files": {
+    "message": "Įkelti failus"
+  },
+  "sidebar_drag_files": {
+    "message": "arba nutempkite"
+  },
+  "sidebar_file_limit": {
+    "message": "SVG failai iki 10 MB"
+  },
+  "sidebar_item": {
+    "message": "elementas"
+  },
+  "sidebar_uploaded": {
+    "message": "įkeltas"
+  },
+  "sidebar_create_collection": {
+    "message": "Kurti kolekciją"
+  },
+  "sidebar_cancel": {
+    "message": "Atšaukti"
+  },
+  "sidebar_close": {
+    "message": "Uždaryti šoninę juostą"
+  },
+  "sidebar_reset": {
+    "message": "Atkurti aplinką"
+  },
+  "sidebar_review": {
+    "message": "Palikti atsiliepimą"
+  },
+  "sidebar_support": {
+    "message": "Paremti SVG Gobbler"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler yra nemokamas,"
+  },
+  "sidebar_open": {
+    "message": "atvirojo kodo"
+  },
+  "sidebar_support_2": {
+    "message": "ir veikia vien iš geros energijos. Jei susiduriate su problema arba norite trūkstamos funkcijos, prieš palikdami blogą atsiliepimą sukurkite problemos pranešimą arba parašykite el. paštu ross@rossmoody.com, kad tai būtų ištaisyta."
+  },
+  "sidebar_support_3": {
+    "message": "Jei SVG Gobbler jums patinka, apsvarstykite galimybę palikti atsiliepimą, kad padėtumėte kitiems jį atrasti."
+  },
+  "sidebar_support_submit": {
+    "message": "Pateikti atsiliepimą"
+  },
+  "sidebar_new_collection": {
+    "message": "Nauja kolekcija"
+  },
+  "sidebar_settings": {
+    "message": "Nustatymai"
+  },
+  "export_apply": {
+    "message": "Taikyti"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Išvalyti atributus"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Pašalina perteklinius tarpus iš atributų reikšmių. Tai nekeičia atributų raktų ir jų nepašalina, jei po optimizavimo reikšmė tampa tuščia."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "Išvalyti enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Pašalina atributą enable-background, nebent jis naudojamas filtro elemente"
+  },
+  "svgo_cleanupIDs": {
+    "message": "Išvalyti ID"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Pašalina nenaudojamus ID ir sutrumpina ID, į kuriuos nurodo kiti elementai."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Išvalyti skaitines reikšmes"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Suapvalina skaitines reikšmes ir pašalina vienetą, kai jis yra 'px', nes tai numatytasis vienetas."
+  },
+  "svgo_collapsGroups": {
+    "message": "Sutraukti grupes"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Randa grupes, kurios iš esmės nieko nedaro, ir jas išlygina, išsaugodamas grupių turinį."
+  },
+  "svgo_convertColors": {
+    "message": "Konvertuoti spalvas"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Konvertuoja spalvų nuorodas į trumpiausią lygiavertę formą."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Konvertuoti elipsę į apskritimą"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Konvertuoja elipses su vienodais spinduliais į apskritimus."
+  },
+  "svgo_convertPathData": {
+    "message": "Konvertuoti kelio duomenis"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Optimizuoja kelio komandas, esančias elementuose <path>, <glyph> ir <missing-glyph>. Kelio komandos yra atribute d naudojama sintaksė, kurioje kiekvienas simbolis reiškia kelių piešimo instrukciją."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Konvertuoti figūrą į kelią"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Konvertuoja pagrindines figūras į elementus <path>."
+  },
+  "svgo_convertTransform": {
+    "message": "Konvertuoti transformacijas"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Sujungia kelias transformacijas į vieną ir konvertuoja matricas į trumpuosius pseudonimus"
+  },
+  "svgo_inlineStyles": {
+    "message": "Įterpti stilius"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Perkelia stilius iš elementų <style> į atitinkamų elementų atributą style"
+  },
+  "svgo_mergePaths": {
+    "message": "Sujungti kelius"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Sujungia kelis kelius į vieną arba į elementą <g>, jei jų atributai vienodi"
+  },
+  "svgo_mergeStyles": {
+    "message": "Sujungti stilius"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Sujungia kelis style elementus į vieną"
+  },
+  "svgo_minifyStyles": {
+    "message": "Sumažinti stilius"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "Sumažina elementus <style> naudojant CSSO"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Perkelti elementų atributus į grupę"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Perkelia elementų atributus į juos gaubiančią grupę"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Perkelti grupės atributus į elementus"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Perkelia kai kuriuos grupės atributus į joje esančius elementus"
+  },
+  "svgo_removeComments": {
+    "message": "Pašalinti komentarus"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Pašalina XML komentarus iš dokumento. XML komentarai yra turinys tarp sintaksės '<!--' ir '-->' ir neturi įtakos atvaizdavimui"
+  },
+  "svgo_removeDesc": {
+    "message": "Pašalinti aprašą"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Pašalina elementą <desc> iš dokumento, jei elementas <desc> tuščias arba atrodo, kad jame yra tik redaktoriaus nuoroda"
+  },
+  "svgo_removeDoctype": {
+    "message": "Pašalinti doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Pašalina dokumento tipo apibrėžtį, dar vadinamą DOCTYPE, iš svg"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Pašalinti redaktorių vardų srities duomenis"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Pašalina visas XML vardų sritis, elementus ir atributus, susijusius su populiariomis vektorinės grafikos redagavimo programomis"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Pašalinti tuščius atributus"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Pašalina atributus su tuščiomis reikšmėmis"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Pašalinti tuščius konteinerius"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Pašalina dokumento konteinerių elementus, kurie neturi vaikinių elementų ar prasmingų atributų"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Pašalinti tuščią tekstą"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Pašalina teksto elementus, kurie neturi prasmingų atributų"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Pašalinti paslėptus elementus"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Pašalina paslėptus arba nematomus elementus iš dokumento. Tai gali būti elementai, kurių nustatytas plotis ir aukštis yra 0, arba elementai, kurie tiesiog paslėpti naudojant CSS"
+  },
+  "svgo_removeMetadata": {
+    "message": "Pašalinti metaduomenis"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Pašalina elementą <metadata> iš dokumento. Metaduomenys neturi įtakos atvaizdavimui. Optimizavimo požiūriu juos visada galima saugiai pašalinti"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Pašalinti nepaveldimus grupės atributus"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Pašalina nepaveldimus grupių pateikimo atributus iš vaikinių elementų"
+  },
+  "svgo_removeTitle": {
+    "message": "Pašalinti pavadinimą"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Pašalina elementą <title> iš dokumento."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Pašalinti nežinomus ir numatytuosius"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Pašalina nežinomus elementus ir atributus, taip pat atributus, kuriems nustatyta numatytoji reikšmė"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Pašalinti nenaudojamas vardų sritis"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Pašalina nenaudojamų vardų sričių deklaracijas iš dokumento"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Pašalinti nereikalingus defs"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Pašalina elemento <defs> vaikinius elementus, kurie neturi ID, į kurį būtų galima nurodyti."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Pašalinti nereikalingus stroke ir fill"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Pašalina nereikalingus atributus stroke ir fill"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "Pašalinti XML instrukcijas"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Pašalina XML apdorojimo instrukcijas"
+  },
+  "svgo_sortAttrs": {
+    "message": "Rikiuoti atributus"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Surikiuoja visų dokumento elementų atributus. Tai nesumažina SVG dydžio, bet pagerina skaitomumą ir gali pagerinti glaudinimo algoritmų veikimą"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Rikiuoti defs vaikinius elementus"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Surikiuoja visus elemento '<defs>' vaikinius elementus. Tai nesumažina SVG dydžio, bet gali pagerinti glaudinimo algoritmų veikimą"
+  },
+  "svgo_removeViewBox": {
+    "message": "Pašalinti viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Pašalina atributą viewBox, kai aukštis ir plotis sutampa"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Išvalyti reikšmių sąrašą"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Suapvalina skaitines reikšmes atributuose, pavyzdžiui, viewBox, enable-background ir points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Konvertuoti vieno taško gradientus"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Konvertuoja mazgus <linearGradient> ir <radialGradient>, kurie iš esmės yra vientisa spalva, į tą spalvą"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Konvertuoti stilių į atributus"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Konvertuoja elementų stiliuose esančius pateikimo atributus į lygiaverčius XML atributus"
+  },
+  "svgo_prefixIds": {
+    "message": "Pridėti priešdėlį prie ID"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Prie elementų ID ir klasių pavadinimų prideda nurodytą failo pavadinimą kaip priešdėlį. Numatytasis: 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Pašalinti matmenis"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Pašalina atributus width ir height iš aukščiausio lygio elemento <svg>, jei jie nurodyti, ir pakeičia juos atributu viewBox, jei jo nėra"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Pašalinti kelius už drobės ribų"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Pašalina elementus <path>, nupieštus už viewBox ribų"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Pašalinti rastrinius vaizdus"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Pašalina įterptus JPEG, PNG ir GIF vaizdus iš dokumento"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Pašalinti script elementus"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Pašalina elementus <script> iš dokumento"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Pašalinti style elementus"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Pašalina elementus <style> iš dokumento"
+  },
+  "svgo_removeXMLNS": {
+    "message": "Pašalinti XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Pašalina atributą xmlns iš aukščiausio lygio dokumento elemento <svg>"
+  },
+  "svgo_reusePaths": {
+    "message": "Pakartotinai naudoti kelius"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Sukuria panašių kelių apibrėžtį ir pakeičia elementus <path> elementais <use>, kurie nurodo į vieną <path> apibrėžtį"
+  },
+  "zoom_in": {
+    "message": "Priartinti"
+  },
+  "zoom_out": {
+    "message": "Nutolinti"
+  },
+  "name": {
+    "message": "Pavadinimas"
+  },
+  "export_prefix_names": {
+    "message": "Pridėti priešdėlį prie failų pavadinimų"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Pakeisti susietus piktogramų pavadinimus numeruotu priešdėliu"
+  },
+  "settings_merge_label": {
+    "message": "Sujungti kolekcijas su tuo pačiu šaltinio URL"
+  },
+  "settings_merge_tooltip": {
+    "message": "Automatiškai sujungti kolekcijas su identiškais SVG, turinčias tą patį šaltinio URL"
+  },
+  "settings_importing": {
+    "message": "Importavimas"
+  },
+  "settings_importing_desc": {
+    "message": "Numatytieji kolekcijų importavimo konfigūracijos nustatymai."
+  },
+  "settings_collections_title": {
+    "message": "Kolekcijos"
+  },
+  "settings_collections_desc": {
+    "message": "Duomenų ir kolekcijų istorijos nustatymai bei konfigūracijos parinktys"
+  },
+  "settings_reset_title": {
+    "message": "Atkurti SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "Išvalyti visas su SVG Gobbler susijusias kolekcijas ir duomenis iš vietinės saugyklos. SVG Gobbler bus atkurtas į pradinę būseną"
+  },
+  "settings_reset_action": {
+    "message": "Atkurti SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "Eksportuoti duomenis kaip JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "Eksportuoti visas su SVG Gobbler susijusias kolekcijas ir duomenis kaip JSON failą."
+  },
+  "settings_export_all_svg_title": {
+    "message": "Eksportuoti SVG kaip zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Atsisiųsti visus visų kolekcijų duomenis kaip SVG zip faile."
+  },
+  "settings_export_all_svg_button": {
+    "message": "Eksportuoti SVG"
+  },
+  "onboarding_card_color": {
+    "message": "Sunku įžiūrėti baltus SVG? Pakeiskite drobės spalvą 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Ar žinojote, kad čia galite įklijuoti SVG?"
+  },
+  "paste_cue_desc": {
+    "message": "Greitai pridėkite SVG į bet kurią kolekciją įklijuodami juos tiesiai į kolekcijos rodinį."
+  },
+  "paste_cue_action": {
+    "message": "Atlikta"
+  },
+  "view_always_show_size": {
+    "message": "Rodyti SVG failų dydžius"
+  },
+  "download_all": {
+    "message": "Atsisiųsti viską"
+  },
+  "selected": {
+    "message": "pažymėta"
+  },
+  "export_download_sprite": {
+    "message": "Atsisiųsti"
+  },
+  "export_sprite_prefix": {
+    "message": "ID priešdėlis"
+  },
+  "export_sprite_suffix": {
+    "message": "ID priesaga"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Pridėti priešdėlį prie kiekvienos piktogramos ID"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Pridėti priesagą prie kiekvienos piktogramos ID"
+  },
+  "view_show_name": {
+    "message": "Rodyti SVG pavadinimus"
+  },
+  "view_show_feature_notice": {
+    "message": "Nauji rodiniai!"
+  },
+  "sidebar_feedback": {
+    "message": "Siųsti atsiliepimą"
+  },
+  "feedback_email": {
+    "message": "El. paštas"
+  },
+  "feedback_email_optional": {
+    "message": "(neprivaloma)"
+  },
+  "feedback_feedback": {
+    "message": "Atsiliepimas"
+  },
+  "feedback_email_optional_description": {
+    "message": "Jei norite kūrėjo atsakymo ir paminėjimo už atsiliepimą"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Abėcėlės tvarka: nuo A iki Ž"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Abėcėlės tvarka: nuo Ž iki A"
+  },
+  "settings_sort_collections_label": {
+    "message": "Rikiuoti kolekcijas abėcėlės tvarka"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Kiekvieną kartą paleidus SVG Gobbler automatiškai rikiuoti šoninės juostos kolekcijas abėcėlės tvarka"
+  },
+  "settings_export_title": {
+    "message": "Eksportas"
+  },
+  "settings_export__desc": {
+    "message": "Tvarkykite ir eksportuokite duomenis įvairiais formatais tiesiai iš SVG Gobbler."
+  },
+  "edit_apply": {
+    "message": "Taikyti"
+  },
+  "edit_applied": {
+    "message": "Pritaikyta"
+  },
+  "edit_properties": {
+    "message": "Ypatybės"
+  },
+  "edit_custom_name": {
+    "message": "Pasirinktinės ypatybės pavadinimas"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "Ypatybės, kuri bus pritaikyta SVG elementui, pavadinimas"
+  },
+  "edit_custom_value": {
+    "message": "Pasirinktinės ypatybės reikšmė"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "Ypatybės, kuri bus pritaikyta SVG elementui, reikšmė"
+  },
+  "edit_reset": {
+    "message": "Atkurti"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Klasė"
+  },
+  "edit_style": {
+    "message": "Stilius"
+  },
+  "edit_height": {
+    "message": "Aukštis"
+  },
+  "edit_width": {
+    "message": "Plotis"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Užpildas"
+  },
+  "edit_id_tooltip": {
+    "message": "Eilutė, kuri bus pritaikyta pažymėtų SVG ypatybei id. Pakeis esamą id"
+  },
+  "edit_class_tooltip": {
+    "message": "Eilutė, kuri bus pritaikyta pažymėtų SVG ypatybei class. Pakeis esamą class"
+  },
+  "edit_style_tooltip": {
+    "message": "Eilutė, kuri bus pritaikyta pažymėtų SVG ypatybei style. Pakeis esamą style"
+  },
+  "edit_height_tooltip": {
+    "message": "Eilutė, kuri bus pritaikyta pažymėtų SVG ypatybei height. Pakeis esamą height"
+  },
+  "edit_width_tooltip": {
+    "message": "Eilutė, kuri bus pritaikyta pažymėtų SVG ypatybei width. Pakeis esamą width"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "Eilutė, kuri bus pritaikyta pažymėtų SVG ypatybei viewBox. Pakeis esamą viewBox"
+  },
+  "edit_fill_tooltip": {
+    "message": "Eilutė, kuri bus pritaikyta pažymėtų SVG ypatybei fill. Pakeis esamą fill"
+  },
+  "drop_files": {
+    "message": "Numeskite failus"
+  },
+  "to_upload": {
+    "message": "kad įkeltumėte"
+  },
+  "launch_gobbler": {
+    "message": "SVG Gobbler paleidimas"
+  },
+  "launch_gobbler_desc": {
+    "message": "Plėtinio paleidimo nustatymai"
+  },
+  "context_title": {
+    "message": "Rodyti SVG Gobbler kontekstiniame meniu"
+  },
+  "context_desc": {
+    "message": "Spustelėjus puslapį dešiniuoju pelės mygtuku, kontekstiniame meniu rodyti plėtinio paleidimo parinktį"
+  },
+  "storage_warning_title": {
+    "message": "Saugykla beveik pilna"
+  },
+  "storage_warning_desc": {
+    "message": "Ištrinkite kolekcijas, kad išvengtumėte klaidų."
+  },
+  "storage_error_title": {
+    "message": "Nepavyko išsaugoti pakeitimų"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler nepavyko įrašyti į naršyklės saugyklą. Paskutinis pakeitimas gali būti prarastas, kai puslapis bus įkeltas iš naujo."
+  }
+}

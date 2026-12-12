@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Megerősítő párbeszédablak megjelenítése gyűjtemény törlése előtt"
+  },
+  "confirm_delete": {
+    "message": "Gyűjtemény törlésének megerősítése"
+  },
+  "copy_base64_uri": {
+    "message": "Base64 URI másolása"
+  },
+  "copy_uri": {
+    "message": "Data URI másolása"
+  },
+  "you_sure": {
+    "message": "Biztosan el szeretné távolítani ezt a gyűjteményt:"
+  },
+  "undone": {
+    "message": "Ez a művelet nem vonható vissza."
+  },
+  "remove": {
+    "message": "Eltávolítás"
+  },
+  "cancel": {
+    "message": "Mégse"
+  },
+  "optimize": {
+    "message": "Optimalizálás"
+  },
+  "optimized": {
+    "message": "Optimalizált"
+  },
+  "empty_title": {
+    "message": "Nem található SVG"
+  },
+  "empty_desc": {
+    "message": "Jelöljön ki vagy húzzon ide SVG-ket, hogy feltöltse őket ebbe a gyűjteménybe"
+  },
+  "empty_action": {
+    "message": "SVG-k feltöltése"
+  },
+  "error_title": {
+    "message": "Hoppá! Hiba történt"
+  },
+  "error_desc": {
+    "message": "Adjon meg minden hasznos részletet vagy forrásoldal-URL-t, amelyet szívesen megoszt a hiba előfordulásáról, hogy javítani tudjuk"
+  },
+  "error_action": {
+    "message": "Frissítés"
+  },
+  "error_primary_action": {
+    "message": "Küldés"
+  },
+  "error_input_label": {
+    "message": "Hiba részletei"
+  },
+  "feedback_title": {
+    "message": "Csak egy gyors kérdés: milyen funkció hiányzik szerinted az SVG Gobblerből?"
+  },
+  "feedback_placeholder": {
+    "message": "Bárcsak az SVG Gobbler képes lenne..."
+  },
+  "feedback_primary_action": {
+    "message": "Beküldés"
+  },
+  "feedback_secondary_action": {
+    "message": "Mégse"
+  },
+  "no_results_title": {
+    "message": "Nincs megjeleníthető SVG"
+  },
+  "no_results_desc": {
+    "message": "Módosítsa a szűrőt, a keresést vagy a nézetbeállításokat az SVG-k megjelenítéséhez"
+  },
+  "review_title": {
+    "message": "Van ideje egy gyors értékelésre?"
+  },
+  "review_desc": {
+    "message": "Az SVG Gobbler ingyenes és nyílt forráskódú. Segítsen másoknak is megtalálni 5 csillaggal."
+  },
+  "review_primary_action": {
+    "message": "Értékelés"
+  },
+  "review_secondary_action": {
+    "message": "Elvetés"
+  },
+  "card_open": {
+    "message": "Megnyitás"
+  },
+  "card_tooltip_cors": {
+    "message": "Ez az SVG korlátozott a CORS (eltérő eredetű erőforrás-megosztás) miatt, ezért közvetlenül nem szerkeszthető és nem exportálható az SVG Gobblerből"
+  },
+  "card_onboarding_context": {
+    "message": "Kattintson jobb gombbal a helyi menüért"
+  },
+  "card_action_copy": {
+    "message": "Eredeti másolása"
+  },
+  "card_action_copy_optimized": {
+    "message": "Optimalizált másolása"
+  },
+  "card_action_download": {
+    "message": "Eredeti letöltése"
+  },
+  "card_action_duplicate": {
+    "message": "Duplikálás"
+  },
+  "card_action_delete": {
+    "message": "Törlés"
+  },
+  "card_action_original": {
+    "message": "Eredeti"
+  },
+  "card_action_optimized": {
+    "message": "Optimalizált"
+  },
+  "export_size": {
+    "message": "Méret"
+  },
+  "export_quality": {
+    "message": "Minőség"
+  },
+  "export_optimize_exports": {
+    "message": "Exportok optimalizálása"
+  },
+  "export_pretty": {
+    "message": "Formázott kimenet"
+  },
+  "export_floating": {
+    "message": "Lebegőpontos pontosság"
+  },
+  "export_filename": {
+    "message": "Fájlnév"
+  },
+  "export_filetype": {
+    "message": "Fájltípus"
+  },
+  "export_export_filename": {
+    "message": "Zip-fájl neve"
+  },
+  "export_filename_prefix": {
+    "message": "Fájlelőtag"
+  },
+  "export_prefix_tooltip": {
+    "message": "Az előtag, amely minden fájlnév elejére kerül."
+  },
+  "export_copy_clipboard": {
+    "message": "Másolás a vágólapra"
+  },
+  "export_copied": {
+    "message": "Másolva"
+  },
+  "export_download": {
+    "message": "Letöltés"
+  },
+  "export_files": {
+    "message": "fájl"
+  },
+  "export_export": {
+    "message": "Exportálás"
+  },
+  "export_settings": {
+    "message": "Beállítások"
+  },
+  "main_copy": {
+    "message": "Másolás"
+  },
+  "main_copy_collection": {
+    "message": "Elemek másolása gyűjteménybe"
+  },
+  "main_name": {
+    "message": "Név"
+  },
+  "main_submit": {
+    "message": "Beküldés"
+  },
+  "main_cancel": {
+    "message": "Mégse"
+  },
+  "main_delete": {
+    "message": "Törlés"
+  },
+  "main_move": {
+    "message": "Áthelyezés"
+  },
+  "main_move_collection": {
+    "message": "Elemek áthelyezése gyűjteménybe"
+  },
+  "main_showing": {
+    "message": "Megjelenítve:"
+  },
+  "main_of": {
+    "message": "/"
+  },
+  "main_results": {
+    "message": "találat"
+  },
+  "main_select": {
+    "message": "Kijelölés:"
+  },
+  "main_all": {
+    "message": "mind"
+  },
+  "main_none": {
+    "message": "egyik sem"
+  },
+  "main_load_more": {
+    "message": "Továbbiak betöltése"
+  },
+  "upload_upload": {
+    "message": "Feltöltés"
+  },
+  "upload_file": {
+    "message": "Fájl"
+  },
+  "upload_clipboard": {
+    "message": "Vágólap"
+  },
+  "upload_upload_files": {
+    "message": "Fájlok feltöltése"
+  },
+  "upload_drag_files": {
+    "message": "vagy húzza ide őket"
+  },
+  "upload_file_limit": {
+    "message": "SVG-fájlok legfeljebb 10 MB-ig"
+  },
+  "upload_item": {
+    "message": "elem"
+  },
+  "upload_uploaded": {
+    "message": "feltöltve"
+  },
+  "upload_error": {
+    "message": "Érvénytelen SVG, ellenőrizze a szöveget, és próbálja újra"
+  },
+  "details_optimize": {
+    "message": "Optimalizálás"
+  },
+  "details_format": {
+    "message": "Formázás"
+  },
+  "details_live": {
+    "message": "Ez egy élő szerkesztő, próbálja módosítani a kódot"
+  },
+  "details_download": {
+    "message": "Letöltés"
+  },
+  "details_settings": {
+    "message": "Beállítások"
+  },
+  "details_floating_tooltip": {
+    "message": "A lebegőpontos számok pontossága. Minden olyan bővítmény megkapja, amely támogatja ezt a paramétert."
+  },
+  "details_plugin": {
+    "message": "Bővítmények"
+  },
+  "details_set_default": {
+    "message": "Beállítás alapértelmezettként"
+  },
+  "details_default": {
+    "message": "Alapértelmezett beállítások"
+  },
+  "details_svgo_default": {
+    "message": "SVGO alapértelmezés"
+  },
+  "details_deselect_all": {
+    "message": "Összes kijelölés törlése"
+  },
+  "details_preview": {
+    "message": "Előnézet"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Data URI"
+  },
+  "details_svgr": {
+    "message": "SVGR-beállítások"
+  },
+  "details_component_name": {
+    "message": "Komponens neve"
+  },
+  "details_component_desc": {
+    "message": "Az exportált komponens neve"
+  },
+  "details_dimensions": {
+    "message": "Méretek"
+  },
+  "details_dimensions_desc": {
+    "message": "A szélesség és magasság attribútumok megtartása a gyökér SVG-címkén"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Forward ref átadása a gyökér SVG-címkének"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Az összes SVG-csomópont nagybetűssé alakítása és egy react-native-svg importokat használó sablon alkalmazása. Minden nem támogatott csomópont eltávolításra kerül."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Típusdefiníciók generálása TypeScripthez"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Az exportált komponens becsomagolása React.memo-ba"
+  },
+  "details_background_color": {
+    "message": "Háttérszín"
+  },
+  "details_svgr_error": {
+    "message": "Hiba az SVGR-komponens létrehozásakor"
+  },
+  "details_are_you_sure": {
+    "message": "Biztosan kilép? A módosítások elvesznek."
+  },
+  "details_edit_svg": {
+    "message": "SVG szerkesztése"
+  },
+  "details_reset_changes": {
+    "message": "Módosítások visszaállítása"
+  },
+  "details_save_changes": {
+    "message": "Módosítások mentése"
+  },
+  "onboarding_title": {
+    "message": "Első lépések"
+  },
+  "onboarding_new": {
+    "message": "Újdonságok"
+  },
+  "onboarding_version": {
+    "message": "5-ös verzió"
+  },
+  "onboarding_desc": {
+    "message": "Indítsa el az SVG Gobblert a bővítmény ikonjára kattintva az eszköztáron, vagy kattintson jobb gombbal egy oldalon, és válassza az SVG Gobbler menüpontot."
+  },
+  "onboarding_launch": {
+    "message": "Oldal bekebelezése"
+  },
+  "onboarding_visit": {
+    "message": "GitHub megnyitása"
+  },
+  "settings_about": {
+    "message": "Névjegy"
+  },
+  "settings_about_desc": {
+    "message": "Egy kis történelem az SVG Gobbler bővítményről, és hogy hogyan támogathatja."
+  },
+  "settings_contribute": {
+    "message": "Közreműködés"
+  },
+  "settings_contribute_desc": {
+    "message": "Az SVG Gobbler bővítmény nyílt forráskódú, és elérhető"
+  },
+  "settings_contribute_desc_2": {
+    "message": "közreműködésre a GitHubon"
+  },
+  "settings_bug": {
+    "message": "Hiba bejelentése"
+  },
+  "settings_bug_desc": {
+    "message": "Hibába ütközött, vagy új funkciót szeretne kérni?"
+  },
+  "settings_open_issue": {
+    "message": "Issue nyitása a GitHubon"
+  },
+  "settings_disclaimer": {
+    "message": "Jogi nyilatkozat"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Ez a nyílt forráskódú böngészőbővítmény azzal a céllal készült, hogy megkönnyítse SVG-ikonok letöltését weboldalakról személyes, oktatási vagy jogszerű szakmai felhasználásra. A felhasználóktól elvárjuk a szellemi tulajdonjogok tiszteletben tartását; az eszköz nem használható szerzői jogok megsértésére vagy megfelelő engedély nélküli kereskedelmi célokra."
+  },
+  "settings_default_svgo": {
+    "message": "Alapértelmezett SVGO-konfiguráció"
+  },
+  "settings_default_svgo_desc": {
+    "message": "Az alapértelmezett SVGO-bővítménykonfiguráció, amelyet az SVG Gobbler indításakor használ."
+  },
+  "settings_export": {
+    "message": "Exportálás"
+  },
+  "settings_export_desc": {
+    "message": "Az exportálási panel konfigurációs beállításai."
+  },
+  "settings_general": {
+    "message": "Általános"
+  },
+  "settings_general_desc": {
+    "message": "Szabja testre, hogyan működjön az SVG Gobbler a böngészőjében. Ezek a beállítások erre a böngészőprofilra vonatkoznak."
+  },
+  "settings_kbd": {
+    "message": "Billentyűparancs"
+  },
+  "settings_kbd_desc": {
+    "message": "Az SVG Gobbler indításának jelenlegi billentyűparancsa:"
+  },
+  "settings_kbd_desc_2": {
+    "message": "A billentyűparancs módosításához vagy eltávolításához"
+  },
+  "settings_kbd_desc_3": {
+    "message": "nyissa meg a bővítmények billentyűparancsainak oldalát"
+  },
+  "settings_settings": {
+    "message": "Beállítások"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Vászon színe"
+  },
+  "topbar_canvas": {
+    "message": "Vászon színének módosítása"
+  },
+  "topbar_upload": {
+    "message": "Feltöltés"
+  },
+  "topbar_size": {
+    "message": "Méret"
+  },
+  "topbar_sort_none": {
+    "message": "Nincs"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Fájlméret: növekvő"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Fájlméret: csökkenő"
+  },
+  "topbar_sort": {
+    "message": "Rendezés"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Utolsó szerkesztés: legújabb"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Utolsó szerkesztés: legrégebbi"
+  },
+  "topbar_color_tooltip": {
+    "message": "Színmód"
+  },
+  "topbar_color": {
+    "message": "Színmód váltása"
+  },
+  "topbar_view": {
+    "message": "Nézet"
+  },
+  "topbar_hide_cors": {
+    "message": "CORS-korlátozottak elrejtése"
+  },
+  "topbar_collection": {
+    "message": "Gyűjtemény"
+  },
+  "sidebar_create_new": {
+    "message": "Új gyűjtemény létrehozása"
+  },
+  "sidebar_name": {
+    "message": "Név"
+  },
+  "sidebar_upload_files": {
+    "message": "Fájlok feltöltése"
+  },
+  "sidebar_drag_files": {
+    "message": "vagy húzza ide őket"
+  },
+  "sidebar_file_limit": {
+    "message": "SVG-fájlok legfeljebb 10 MB-ig"
+  },
+  "sidebar_item": {
+    "message": "elem"
+  },
+  "sidebar_uploaded": {
+    "message": "feltöltve"
+  },
+  "sidebar_create_collection": {
+    "message": "Gyűjtemény létrehozása"
+  },
+  "sidebar_cancel": {
+    "message": "Mégse"
+  },
+  "sidebar_close": {
+    "message": "Oldalsáv bezárása"
+  },
+  "sidebar_reset": {
+    "message": "Környezet visszaállítása"
+  },
+  "sidebar_review": {
+    "message": "Értékelés írása"
+  },
+  "sidebar_support": {
+    "message": "Az SVG Gobbler támogatása"
+  },
+  "sidebar_free": {
+    "message": "Az SVG Gobbler ingyenes,"
+  },
+  "sidebar_open": {
+    "message": "nyílt forráskódú"
+  },
+  "sidebar_support_2": {
+    "message": "és kizárólag jó hangulatból működik. Ha problémába ütközik, vagy hiányzik egy funkció, kérjük, nyisson egy issue-t, vagy írjon a ross@rossmoody.com címre, hogy javíthassuk, mielőtt rossz értékelést adna."
+  },
+  "sidebar_support_3": {
+    "message": "Ha elégedett az SVG Gobblerrel, kérjük, írjon értékelést, hogy mások is megtalálják."
+  },
+  "sidebar_support_submit": {
+    "message": "Értékelés küldése"
+  },
+  "sidebar_new_collection": {
+    "message": "Új gyűjtemény"
+  },
+  "sidebar_settings": {
+    "message": "Beállítások"
+  },
+  "export_apply": {
+    "message": "Alkalmaz"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Attribútumok tisztítása"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Eltávolítja a felesleges szóközöket az attribútumértékekből. Az attribútumkulcsokat nem módosítja, és akkor sem távolítja el őket, ha az érték az optimalizálás után üressé válik."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "enable-background tisztítása"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Eltávolítja az enable-background attribútumot, kivéve, ha egy filter elemben használják"
+  },
+  "svgo_cleanupIDs": {
+    "message": "ID-k tisztítása"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Eltávolítja a nem használt ID-kat, és lerövidíti azokat, amelyekre más elemek hivatkoznak."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Numerikus értékek tisztítása"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Kerekíti a numerikus értékeket, és eltávolítja a mértékegységet, ha az 'px', mivel ez az alapértelmezett."
+  },
+  "svgo_collapsGroups": {
+    "message": "Csoportok összevonása"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Megkeresi a gyakorlatilag hatástalan csoportokat, és kibontja őket, megőrizve a tartalmukat."
+  },
+  "svgo_convertColors": {
+    "message": "Színek átalakítása"
+  },
+  "svgo_convertColors_desc": {
+    "message": "A színhivatkozásokat a legrövidebb egyenértékű formára alakítja."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Ellipszis átalakítása körré"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Az egyenlő sugarú ellipsziseket körökké alakítja."
+  },
+  "svgo_convertPathData": {
+    "message": "Útvonaladatok átalakítása"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Optimalizálja a <path>, <glyph> és <missing-glyph> elemekben található útvonalparancsokat. Az útvonalparancsok a d attribútumban használt szintaxist jelentik, ahol minden karakter egy útvonalrajzolási utasítást jelöl."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Alakzat átalakítása útvonallá"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Az alapalakzatokat <path> elemekké alakítja."
+  },
+  "svgo_convertTransform": {
+    "message": "Transzformációk átalakítása"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Több transzformációt egyetlenné von össze, és a mátrixokat rövid aliasokká alakítja"
+  },
+  "svgo_inlineStyles": {
+    "message": "Stílusok beágyazása"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "A <style> elemek stílusait beolvasztja az illeszkedő elemek style attribútumába"
+  },
+  "svgo_mergePaths": {
+    "message": "Útvonalak egyesítése"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Több útvonalat egyesít egybe, vagy egy <g> elembe, ha azonos attribútumaik vannak"
+  },
+  "svgo_mergeStyles": {
+    "message": "Stílusok egyesítése"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Több style elemet egyesít egybe"
+  },
+  "svgo_minifyStyles": {
+    "message": "Stílusok minimalizálása"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "A <style> elemek minimalizálása CSSO-val"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Elemattribútumok áthelyezése a csoportba"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Az elemek attribútumait a befoglaló csoportjukba helyezi át"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Csoportattribútumok áthelyezése az elemekre"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Egyes csoportattribútumokat a tartalmazott elemekre helyez át"
+  },
+  "svgo_removeComments": {
+    "message": "Megjegyzések eltávolítása"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Eltávolítja az XML-megjegyzéseket a dokumentumból. Az XML-megjegyzések a '<!--' és '-->' közötti tartalmak, és nem befolyásolják a megjelenítést"
+  },
+  "svgo_removeDesc": {
+    "message": "Leírás eltávolítása"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Eltávolítja a <desc> elemet a dokumentumból, ha üres, vagy látszólag csak a szerkesztőprogram megnevezését tartalmazza"
+  },
+  "svgo_removeDoctype": {
+    "message": "Doctype eltávolítása"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Eltávolítja a dokumentumtípus-definíciót (DOCTYPE) az SVG-ből"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Szerkesztőprogramok névtéradatainak eltávolítása"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Eltávolítja a népszerű vektorgrafikus szerkesztőprogramokhoz kapcsolódó összes XML-névteret, elemet és attribútumot"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Üres attribútumok eltávolítása"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Eltávolítja az üres értékű attribútumokat"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Üres tárolók eltávolítása"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Eltávolítja a dokumentumból azokat a tárolóelemeket, amelyeknek nincs gyermekük vagy érdemi attribútumuk"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Üres szöveg eltávolítása"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Eltávolítja az érdemi attribútumok nélküli szövegelemeket"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Rejtett elemek eltávolítása"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Eltávolítja a rejtett vagy láthatatlan elemeket a dokumentumból. Ezek lehetnek 0 szélességű és magasságú elemek, vagy CSS-sel elrejtett elemek"
+  },
+  "svgo_removeMetadata": {
+    "message": "Metaadatok eltávolítása"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Eltávolítja a <metadata> elemet a dokumentumból. A metaadatok nem befolyásolják a megjelenítést. Optimalizálási szempontból mindig biztonságosan eltávolíthatók"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Nem örökölhető csoportattribútumok eltávolítása"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Eltávolítja a nem örökölhető megjelenítési csoportattribútumokat a gyermekelemekről"
+  },
+  "svgo_removeTitle": {
+    "message": "Cím eltávolítása"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Eltávolítja a <title> elemet a dokumentumból."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Ismeretlenek és alapértékek eltávolítása"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Eltávolítja az ismeretlen elemeket és attribútumokat, valamint az alapértelmezett értékükre állított attribútumokat"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Nem használt névterek eltávolítása"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Eltávolítja a nem használt névtérdeklarációkat a dokumentumból"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Felesleges defs eltávolítása"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Eltávolítja a <defs> elem azon gyermekeit, amelyeknek nincs hivatkozható ID-jük."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Felesleges stroke és fill eltávolítása"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Eltávolítja a felesleges stroke és fill attribútumokat"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "XML-utasítások eltávolítása"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Eltávolítja az XML-feldolgozási utasításokat"
+  },
+  "svgo_sortAttrs": {
+    "message": "Attribútumok rendezése"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Rendezi a dokumentum összes elemének attribútumait. Ez nem csökkenti az SVG méretét, de javítja az olvashatóságot, és javíthatja a tömörítési algoritmusok hatékonyságát"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Defs gyermekeinek rendezése"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Rendezi a '<defs>' elem összes gyermekét. Ez nem csökkenti az SVG méretét, de javíthatja a tömörítési algoritmusok hatékonyságát"
+  },
+  "svgo_removeViewBox": {
+    "message": "viewBox eltávolítása"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Eltávolítja a viewBox attribútumot, ha az megegyezik a magassággal és a szélességgel"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Értéklisták tisztítása"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Kerekíti az attribútumokban lévő numerikus értékeket, például a viewBox, enable-background és points attribútumokban"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Egy színpontos átmenetek átalakítása"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "A gyakorlatilag egyszínű <linearGradient> és <radialGradient> csomópontokat az adott színre alakítja"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Stílus átalakítása attribútumokká"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Az elemstílusokban lévő megjelenítési tulajdonságokat egyenértékű XML-attribútumokká alakítja"
+  },
+  "svgo_prefixIds": {
+    "message": "ID-k előtaggal való ellátása"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Az elemek ID-it és osztályneveit a megadott fájlnévvel látja el előtagként. Alapértelmezés: 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Méretek eltávolítása"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Eltávolítja a width és height attribútumot a legfelső <svg> elemről, ha meg vannak adva, és viewBox attribútummal helyettesíti őket, ha az hiányzik"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Vásznon kívüli útvonalak eltávolítása"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Eltávolítja a viewBoxon kívül rajzolt <path> elemeket"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Raszterképek eltávolítása"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Eltávolítja a beágyazott JPEG, PNG és GIF képeket a dokumentumból"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Script elemek eltávolítása"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Eltávolítja a <script> elemeket a dokumentumból"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Style elemek eltávolítása"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Eltávolítja a <style> elemeket a dokumentumból"
+  },
+  "svgo_removeXMLNS": {
+    "message": "XMLNS eltávolítása"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Eltávolítja az xmlns attribútumot a dokumentum legfelső <svg> eleméről"
+  },
+  "svgo_reusePaths": {
+    "message": "Útvonalak újrafelhasználása"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Definíciót hoz létre a hasonló útvonalakhoz, és a <path> elemeket <use> elemekre cseréli, amelyek egyetlen <path> definícióra hivatkoznak"
+  },
+  "zoom_in": {
+    "message": "Nagyítás"
+  },
+  "zoom_out": {
+    "message": "Kicsinyítés"
+  },
+  "name": {
+    "message": "Név"
+  },
+  "export_prefix_names": {
+    "message": "Fájlnevek előtaggal"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "A társított ikonnevek felülírása sorszámozott előtaggal"
+  },
+  "settings_merge_label": {
+    "message": "Azonos forrás-URL-ű gyűjtemények egyesítése"
+  },
+  "settings_merge_tooltip": {
+    "message": "Az azonos forrás-URL-ről származó, egyező SVG-ket tartalmazó gyűjtemények automatikus egyesítése"
+  },
+  "settings_importing": {
+    "message": "Importálás"
+  },
+  "settings_importing_desc": {
+    "message": "Gyűjtemények importálásának alapértelmezett beállításai."
+  },
+  "settings_collections_title": {
+    "message": "Gyűjtemények"
+  },
+  "settings_collections_desc": {
+    "message": "Adatokkal és gyűjteményelőzményekkel kapcsolatos beállítások"
+  },
+  "settings_reset_title": {
+    "message": "SVG Gobbler visszaállítása"
+  },
+  "settings_reset_desc": {
+    "message": "Az SVG Gobblerhez tartozó összes gyűjtemény és adat törlése a helyi tárhelyről. Ezzel az SVG Gobbler visszaáll a kezdeti állapotba"
+  },
+  "settings_reset_action": {
+    "message": "SVG Gobbler visszaállítása"
+  },
+  "settings_export_data": {
+    "message": "Adatok exportálása JSON-ként"
+  },
+  "settings_export_data_desc": {
+    "message": "Az SVG Gobblerhez tartozó összes gyűjtemény és adat exportálása JSON-fájlként."
+  },
+  "settings_export_all_svg_title": {
+    "message": "SVG-k exportálása zip-fájlként"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Az összes gyűjtemény összes adatának letöltése SVG-ként egy zip-fájlban."
+  },
+  "settings_export_all_svg_button": {
+    "message": "SVG-k exportálása"
+  },
+  "onboarding_card_color": {
+    "message": "Nem látja jól a fehér SVG-ket? Változtassa meg a vászon színét 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Tudta, hogy ide beillesztheti az SVG-ket?"
+  },
+  "paste_cue_desc": {
+    "message": "Gyorsan adhat hozzá SVG-ket bármely gyűjteményhez, ha közvetlenül a gyűjteménynézetbe illeszti be őket."
+  },
+  "paste_cue_action": {
+    "message": "Kész"
+  },
+  "view_always_show_size": {
+    "message": "SVG-fájlméretek megjelenítése"
+  },
+  "download_all": {
+    "message": "Összes letöltése"
+  },
+  "selected": {
+    "message": "kijelölve"
+  },
+  "export_download_sprite": {
+    "message": "Letöltés"
+  },
+  "export_sprite_prefix": {
+    "message": "ID-előtag"
+  },
+  "export_sprite_suffix": {
+    "message": "ID-utótag"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Előtag hozzáadása minden ikon ID-jához"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Utótag hozzáadása minden ikon ID-jához"
+  },
+  "view_show_name": {
+    "message": "SVG-nevek megjelenítése"
+  },
+  "view_show_feature_notice": {
+    "message": "Új nézetek!"
+  },
+  "sidebar_feedback": {
+    "message": "Visszajelzés küldése"
+  },
+  "feedback_email": {
+    "message": "E-mail"
+  },
+  "feedback_email_optional": {
+    "message": "(nem kötelező)"
+  },
+  "feedback_feedback": {
+    "message": "Visszajelzés"
+  },
+  "feedback_email_optional_description": {
+    "message": "Ha választ szeretne a fejlesztőtől, és szeretné, hogy feltüntessük a visszajelzés szerzőjeként"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Betűrend: A–Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Betűrend: Z–A"
+  },
+  "settings_sort_collections_label": {
+    "message": "Gyűjtemények betűrendbe rendezése"
+  },
+  "settings_sort_collections_desc": {
+    "message": "A gyűjtemények automatikus betűrendbe rendezése az oldalsávon az SVG Gobbler minden indításakor"
+  },
+  "settings_export_title": {
+    "message": "Exportálás"
+  },
+  "settings_export__desc": {
+    "message": "Adatok kezelése és exportálása különböző formátumokban az SVG Gobblerből."
+  },
+  "edit_apply": {
+    "message": "Alkalmaz"
+  },
+  "edit_applied": {
+    "message": "Alkalmazva"
+  },
+  "edit_properties": {
+    "message": "Tulajdonságok"
+  },
+  "edit_custom_name": {
+    "message": "Egyéni tulajdonság neve"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "Az SVG-elemre alkalmazandó tulajdonság neve"
+  },
+  "edit_custom_value": {
+    "message": "Egyéni tulajdonság értéke"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "Az SVG-elemre alkalmazandó tulajdonság értéke"
+  },
+  "edit_reset": {
+    "message": "Visszaállítás"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Osztály"
+  },
+  "edit_style": {
+    "message": "Stílus"
+  },
+  "edit_height": {
+    "message": "Magasság"
+  },
+  "edit_width": {
+    "message": "Szélesség"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Kitöltés"
+  },
+  "edit_id_tooltip": {
+    "message": "A kijelölt SVG-k id tulajdonságára alkalmazandó szöveg. Felülírja a meglévő id-t"
+  },
+  "edit_class_tooltip": {
+    "message": "A kijelölt SVG-k class tulajdonságára alkalmazandó szöveg. Felülírja a meglévő class értéket"
+  },
+  "edit_style_tooltip": {
+    "message": "A kijelölt SVG-k style tulajdonságára alkalmazandó szöveg. Felülírja a meglévő style értéket"
+  },
+  "edit_height_tooltip": {
+    "message": "A kijelölt SVG-k height tulajdonságára alkalmazandó szöveg. Felülírja a meglévő height értéket"
+  },
+  "edit_width_tooltip": {
+    "message": "A kijelölt SVG-k width tulajdonságára alkalmazandó szöveg. Felülírja a meglévő width értéket"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "A kijelölt SVG-k viewBox tulajdonságára alkalmazandó szöveg. Felülírja a meglévő viewBox értéket"
+  },
+  "edit_fill_tooltip": {
+    "message": "A kijelölt SVG-k fill tulajdonságára alkalmazandó szöveg. Felülírja a meglévő fill értéket"
+  },
+  "drop_files": {
+    "message": "Engedje el a fájlokat"
+  },
+  "to_upload": {
+    "message": "a feltöltéshez"
+  },
+  "launch_gobbler": {
+    "message": "Az SVG Gobbler indítása"
+  },
+  "launch_gobbler_desc": {
+    "message": "A bővítmény indításának beállításai"
+  },
+  "context_title": {
+    "message": "SVG Gobbler megjelenítése a helyi menüben"
+  },
+  "context_desc": {
+    "message": "Lehetőség megjelenítése a bővítmény indítására a helyi menüben, amikor jobb gombbal kattint az oldalon"
+  },
+  "storage_warning_title": {
+    "message": "A tárhely majdnem megtelt"
+  },
+  "storage_warning_desc": {
+    "message": "Töröljön gyűjteményeket a hibák elkerülése érdekében."
+  },
+  "storage_error_title": {
+    "message": "A módosításokat nem sikerült menteni"
+  },
+  "storage_error_desc": {
+    "message": "Az SVG Gobbler nem tudott írni a böngésző tárhelyére. A legutóbbi módosítás elveszhet az oldal újratöltésekor."
+  }
+}

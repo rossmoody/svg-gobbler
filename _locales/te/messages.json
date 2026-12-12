@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "సేకరణను తొలగించే ముందు నిర్ధారణ డైలాగ్‌ను చూపించు"
+  },
+  "confirm_delete": {
+    "message": "సేకరణ తొలగింపును నిర్ధారించు"
+  },
+  "copy_base64_uri": {
+    "message": "base64 URIని కాపీ చేయి"
+  },
+  "copy_uri": {
+    "message": "డేటా URIని కాపీ చేయి"
+  },
+  "you_sure": {
+    "message": "మీరు ఖచ్చితంగా తీసివేయాలనుకుంటున్నారా"
+  },
+  "undone": {
+    "message": "ఈ చర్యను రద్దు చేయడం సాధ్యం కాదు."
+  },
+  "remove": {
+    "message": "తీసివేయి"
+  },
+  "cancel": {
+    "message": "రద్దు చేయి"
+  },
+  "optimize": {
+    "message": "ఆప్టిమైజ్ చేయి"
+  },
+  "optimized": {
+    "message": "ఆప్టిమైజ్ చేయబడింది"
+  },
+  "empty_title": {
+    "message": "SVGలు ఏవీ కనుగొనబడలేదు"
+  },
+  "empty_desc": {
+    "message": "ఈ సేకరణలోకి అప్‌లోడ్ చేయడానికి SVGలను ఎంచుకోండి లేదా ఈ ప్రాంతంలోకి లాగండి"
+  },
+  "empty_action": {
+    "message": "SVGలను అప్‌లోడ్ చేయి"
+  },
+  "error_title": {
+    "message": "అయ్యో! ఒక లోపం సంభవించింది"
+  },
+  "error_desc": {
+    "message": "ఈ లోపం సంభవించినప్పుడు మీరు పంచుకోవడానికి ఇష్టపడే ఉపయోగకరమైన వివరాలు లేదా మూల పేజీ URLలను అందించండి, తద్వారా మేము దాన్ని సరిచేయగలం"
+  },
+  "error_action": {
+    "message": "రిఫ్రెష్ చేయి"
+  },
+  "error_primary_action": {
+    "message": "పంపు"
+  },
+  "error_input_label": {
+    "message": "లోపం వివరాలు"
+  },
+  "feedback_title": {
+    "message": "త్వరగా చెప్పండి, SVG Gobblerలో లేదని మీరు భావించే ఒక ఫీచర్ ఏమిటి?"
+  },
+  "feedback_placeholder": {
+    "message": "SVG Gobbler ఇది చేయగలిగితే బాగుండు..."
+  },
+  "feedback_primary_action": {
+    "message": "సమర్పించు"
+  },
+  "feedback_secondary_action": {
+    "message": "రద్దు చేయి"
+  },
+  "no_results_title": {
+    "message": "చూపించడానికి SVGలు లేవు"
+  },
+  "no_results_desc": {
+    "message": "SVGలను చూపించడానికి మీ ఫిల్టర్, శోధన లేదా వీక్షణ సెట్టింగ్‌లను మార్చి ప్రయత్నించండి"
+  },
+  "review_title": {
+    "message": "చిన్న సమీక్ష ఇవ్వడానికి సమయం ఉందా?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler ఉచితం మరియు ఓపెన్ సోర్స్. 5 నక్షత్రాలతో ఇతరులు దీన్ని కనుగొనడంలో సహాయపడండి."
+  },
+  "review_primary_action": {
+    "message": "సమీక్షించు"
+  },
+  "review_secondary_action": {
+    "message": "విస్మరించు"
+  },
+  "card_open": {
+    "message": "తెరువు"
+  },
+  "card_tooltip_cors": {
+    "message": "ఈ SVG క్రాస్-ఆరిజిన్ రిసోర్స్ షేరింగ్ (CORS) ద్వారా పరిమితం చేయబడింది, కాబట్టి దీన్ని SVG Gobbler నుండి నేరుగా సవరించడం లేదా ఎగుమతి చేయడం సాధ్యం కాదు"
+  },
+  "card_onboarding_context": {
+    "message": "సందర్భ మెనూ కోసం రైట్ క్లిక్ చేయండి"
+  },
+  "card_action_copy": {
+    "message": "అసలుది కాపీ చేయి"
+  },
+  "card_action_copy_optimized": {
+    "message": "ఆప్టిమైజ్ చేసినది కాపీ చేయి"
+  },
+  "card_action_download": {
+    "message": "అసలుది డౌన్‌లోడ్ చేయి"
+  },
+  "card_action_duplicate": {
+    "message": "నకిలీ చేయి"
+  },
+  "card_action_delete": {
+    "message": "తొలగించు"
+  },
+  "card_action_original": {
+    "message": "అసలు"
+  },
+  "card_action_optimized": {
+    "message": "ఆప్టిమైజ్ చేయబడింది"
+  },
+  "export_size": {
+    "message": "పరిమాణం"
+  },
+  "export_quality": {
+    "message": "నాణ్యత"
+  },
+  "export_optimize_exports": {
+    "message": "ఎగుమతులను ఆప్టిమైజ్ చేయి"
+  },
+  "export_pretty": {
+    "message": "చక్కని అవుట్‌పుట్"
+  },
+  "export_floating": {
+    "message": "దశాంశ ఖచ్చితత్వం"
+  },
+  "export_filename": {
+    "message": "ఫైల్ పేరు"
+  },
+  "export_filetype": {
+    "message": "ఫైల్ రకం"
+  },
+  "export_export_filename": {
+    "message": "Zip ఫైల్ పేరు"
+  },
+  "export_filename_prefix": {
+    "message": "ఫైల్ ఉపసర్గ"
+  },
+  "export_prefix_tooltip": {
+    "message": "ప్రతి ఫైల్ పేరు ప్రారంభంలో జోడించబడే ఉపసర్గ."
+  },
+  "export_copy_clipboard": {
+    "message": "క్లిప్‌బోర్డ్‌కు కాపీ చేయి"
+  },
+  "export_copied": {
+    "message": "కాపీ చేయబడింది"
+  },
+  "export_download": {
+    "message": "డౌన్‌లోడ్ చేయి"
+  },
+  "export_files": {
+    "message": "ఫైల్‌లు"
+  },
+  "export_export": {
+    "message": "ఎగుమతి చేయి"
+  },
+  "export_settings": {
+    "message": "సెట్టింగ్‌లు"
+  },
+  "main_copy": {
+    "message": "కాపీ చేయి"
+  },
+  "main_copy_collection": {
+    "message": "అంశాలను సేకరణకు కాపీ చేయి"
+  },
+  "main_name": {
+    "message": "పేరు"
+  },
+  "main_submit": {
+    "message": "సమర్పించు"
+  },
+  "main_cancel": {
+    "message": "రద్దు చేయి"
+  },
+  "main_delete": {
+    "message": "తొలగించు"
+  },
+  "main_move": {
+    "message": "తరలించు"
+  },
+  "main_move_collection": {
+    "message": "అంశాలను సేకరణకు తరలించు"
+  },
+  "main_showing": {
+    "message": "చూపిస్తోంది"
+  },
+  "main_of": {
+    "message": "/"
+  },
+  "main_results": {
+    "message": "ఫలితాలు"
+  },
+  "main_select": {
+    "message": "ఎంచుకోండి"
+  },
+  "main_all": {
+    "message": "అన్నీ"
+  },
+  "main_none": {
+    "message": "ఏదీ కాదు"
+  },
+  "main_load_more": {
+    "message": "మరిన్ని లోడ్ చేయి"
+  },
+  "upload_upload": {
+    "message": "అప్‌లోడ్ చేయి"
+  },
+  "upload_file": {
+    "message": "ఫైల్"
+  },
+  "upload_clipboard": {
+    "message": "క్లిప్‌బోర్డ్"
+  },
+  "upload_upload_files": {
+    "message": "ఫైల్‌లను అప్‌లోడ్ చేయి"
+  },
+  "upload_drag_files": {
+    "message": "లేదా లాగి వదలండి"
+  },
+  "upload_file_limit": {
+    "message": "10mb వరకు SVG ఫైల్‌లు"
+  },
+  "upload_item": {
+    "message": "అంశం"
+  },
+  "upload_uploaded": {
+    "message": "అప్‌లోడ్ చేయబడింది"
+  },
+  "upload_error": {
+    "message": "చెల్లని SVG, స్ట్రింగ్‌ను మళ్లీ తనిఖీ చేసి మళ్లీ ప్రయత్నించండి"
+  },
+  "details_optimize": {
+    "message": "ఆప్టిమైజ్ చేయి"
+  },
+  "details_format": {
+    "message": "ఫార్మాట్ చేయి"
+  },
+  "details_live": {
+    "message": "ఇది లైవ్ ఎడిటర్, కోడ్‌ను మార్చి చూడండి"
+  },
+  "details_download": {
+    "message": "డౌన్‌లోడ్ చేయి"
+  },
+  "details_settings": {
+    "message": "సెట్టింగ్‌లు"
+  },
+  "details_floating_tooltip": {
+    "message": "దశాంశ సంఖ్యల ఖచ్చితత్వం. ఈ పరామితికి మద్దతిచ్చే ప్రతి ప్లగిన్‌కు పంపబడుతుంది."
+  },
+  "details_plugin": {
+    "message": "ప్లగిన్‌లు"
+  },
+  "details_set_default": {
+    "message": "డిఫాల్ట్‌గా సెట్ చేయి"
+  },
+  "details_default": {
+    "message": "డిఫాల్ట్ సెట్టింగ్‌లు"
+  },
+  "details_svgo_default": {
+    "message": "SVGO డిఫాల్ట్"
+  },
+  "details_deselect_all": {
+    "message": "అన్నింటి ఎంపికను తీసివేయి"
+  },
+  "details_preview": {
+    "message": "ప్రివ్యూ"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "డేటా URI"
+  },
+  "details_svgr": {
+    "message": "SVGR ఎంపికలు"
+  },
+  "details_component_name": {
+    "message": "కాంపోనెంట్ పేరు"
+  },
+  "details_component_desc": {
+    "message": "ఎగుమతి చేయబడే కాంపోనెంట్ పేరు"
+  },
+  "details_dimensions": {
+    "message": "కొలతలు"
+  },
+  "details_dimensions_desc": {
+    "message": "రూట్ SVG ట్యాగ్ నుండి width మరియు height లక్షణాలను ఉంచు"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "రూట్ SVG ట్యాగ్‌కు forward refను అందించు"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "అన్ని SVG నోడ్‌లను పెద్ద అక్షరాలతో మార్చి, react-native-svg ఇంపోర్ట్‌లతో ఒక నిర్దిష్ట టెంప్లేట్‌ను ఉపయోగించు. మద్దతు లేని అన్ని నోడ్‌లు తీసివేయబడతాయి."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "TypeScript కోసం టైప్ నిర్వచనాలను రూపొందించు"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "ఎగుమతి చేయబడే కాంపోనెంట్‌ను React.memoలో చుట్టు"
+  },
+  "details_background_color": {
+    "message": "నేపథ్య రంగు"
+  },
+  "details_svgr_error": {
+    "message": "SVGR కాంపోనెంట్‌ను సృష్టించడంలో లోపం"
+  },
+  "details_are_you_sure": {
+    "message": "మీరు ఖచ్చితంగా నిష్క్రమించాలనుకుంటున్నారా? మీ మార్పులు కోల్పోతారు."
+  },
+  "details_edit_svg": {
+    "message": "SVGని సవరించు"
+  },
+  "details_reset_changes": {
+    "message": "మార్పులను రీసెట్ చేయి"
+  },
+  "details_save_changes": {
+    "message": "మార్పులను సేవ్ చేయి"
+  },
+  "onboarding_title": {
+    "message": "ప్రారంభించడం"
+  },
+  "onboarding_new": {
+    "message": "కొత్తవి ఏమిటి"
+  },
+  "onboarding_version": {
+    "message": "వెర్షన్ 5"
+  },
+  "onboarding_desc": {
+    "message": "టూల్‌బార్‌లోని ఎక్స్‌టెన్షన్ చిహ్నాన్ని క్లిక్ చేయడం ద్వారా లేదా పేజీపై రైట్ క్లిక్ చేసి SVG Gobbler మెనూ అంశాన్ని ఎంచుకోవడం ద్వారా SVG Gobblerను ప్రారంభించండి."
+  },
+  "onboarding_launch": {
+    "message": "ఈ పేజీని Gobble చేయి"
+  },
+  "onboarding_visit": {
+    "message": "GitHubను సందర్శించు"
+  },
+  "settings_about": {
+    "message": "పరిచయం"
+  },
+  "settings_about_desc": {
+    "message": "SVG Gobbler ఎక్స్‌టెన్షన్ యొక్క చిన్న చరిత్ర మరియు దీనికి ఎలా మద్దతు ఇవ్వాలి."
+  },
+  "settings_contribute": {
+    "message": "సహకరించండి"
+  },
+  "settings_contribute_desc": {
+    "message": "SVG Gobbler ఎక్స్‌టెన్షన్ ఓపెన్ సోర్స్, మరియు"
+  },
+  "settings_contribute_desc_2": {
+    "message": "GitHubలో సహకారం కోసం అందుబాటులో ఉంది"
+  },
+  "settings_bug": {
+    "message": "బగ్‌ను నివేదించు"
+  },
+  "settings_bug_desc": {
+    "message": "బగ్ ఎదురైందా లేదా కొత్త ఫీచర్ కావాలా?"
+  },
+  "settings_open_issue": {
+    "message": "GitHubలో ఇష్యూను తెరువు"
+  },
+  "settings_disclaimer": {
+    "message": "నిరాకరణ"
+  },
+  "settings_disclaimer_desc": {
+    "message": "ఈ ఓపెన్ సోర్స్ బ్రౌజర్ ఎక్స్‌టెన్షన్ వ్యక్తిగత, విద్యా లేదా చట్టబద్ధమైన వృత్తిపరమైన ఉపయోగం కోసం వెబ్‌సైట్‌ల నుండి SVG చిహ్నాలను డౌన్‌లోడ్ చేయడాన్ని సులభతరం చేయడానికి రూపొందించబడింది. వినియోగదారులు మేధో సంపత్తి హక్కులను గౌరవించాలి మరియు ఈ సాధనాన్ని కాపీరైట్‌లను ఉల్లంఘించడానికి లేదా సరైన అనుమతి లేకుండా వాణిజ్య ప్రయోజనాల కోసం ఉపయోగించకూడదు."
+  },
+  "settings_default_svgo": {
+    "message": "డిఫాల్ట్ SVGO కాన్ఫిగరేషన్"
+  },
+  "settings_default_svgo_desc": {
+    "message": "SVG Gobblerను ప్రారంభించినప్పుడు ఉపయోగించబడే డిఫాల్ట్ SVGO ప్లగిన్ కాన్ఫిగరేషన్."
+  },
+  "settings_export": {
+    "message": "ఎగుమతి"
+  },
+  "settings_export_desc": {
+    "message": "ఎగుమతి ప్యానెల్ కోసం కాన్ఫిగరేషన్ సెట్టింగ్‌లు."
+  },
+  "settings_general": {
+    "message": "సాధారణం"
+  },
+  "settings_general_desc": {
+    "message": "మీ బ్రౌజర్‌లో SVG Gobbler ఎలా పనిచేస్తుందో అనుకూలీకరించండి. ఈ సెట్టింగ్‌లు ఈ బ్రౌజర్ ప్రొఫైల్‌కు మాత్రమే వర్తిస్తాయి."
+  },
+  "settings_kbd": {
+    "message": "కీబోర్డ్ షార్ట్‌కట్"
+  },
+  "settings_kbd_desc": {
+    "message": "SVG Gobblerను ప్రారంభించడానికి ప్రస్తుత షార్ట్‌కట్"
+  },
+  "settings_kbd_desc_2": {
+    "message": "ఈ షార్ట్‌కట్‌ను సవరించడానికి లేదా తీసివేయడానికి"
+  },
+  "settings_kbd_desc_3": {
+    "message": "ఎక్స్‌టెన్షన్ షార్ట్‌కట్‌ల పేజీని సందర్శించండి"
+  },
+  "settings_settings": {
+    "message": "సెట్టింగ్‌లు"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "కాన్వాస్ రంగు"
+  },
+  "topbar_canvas": {
+    "message": "కాన్వాస్ రంగును మార్చు"
+  },
+  "topbar_upload": {
+    "message": "అప్‌లోడ్ చేయి"
+  },
+  "topbar_size": {
+    "message": "పరిమాణం"
+  },
+  "topbar_sort_none": {
+    "message": "ఏదీ కాదు"
+  },
+  "topbar_sort_size_asc": {
+    "message": "ఫైల్ పరిమాణం: తక్కువ నుండి ఎక్కువ"
+  },
+  "topbar_sort_size_desc": {
+    "message": "ఫైల్ పరిమాణం: ఎక్కువ నుండి తక్కువ"
+  },
+  "topbar_sort": {
+    "message": "క్రమబద్ధీకరించు"
+  },
+  "topbar_sort_last_asc": {
+    "message": "చివరిగా సవరించినవి: ఇటీవలివి"
+  },
+  "topbar_sort_last_desc": {
+    "message": "చివరిగా సవరించినవి: పాతవి"
+  },
+  "topbar_color_tooltip": {
+    "message": "రంగు మోడ్"
+  },
+  "topbar_color": {
+    "message": "రంగు మోడ్‌ను మార్చు"
+  },
+  "topbar_view": {
+    "message": "వీక్షణ"
+  },
+  "topbar_hide_cors": {
+    "message": "CORS పరిమితి ఉన్నవాటిని దాచు"
+  },
+  "topbar_collection": {
+    "message": "సేకరణ"
+  },
+  "sidebar_create_new": {
+    "message": "కొత్త సేకరణను సృష్టించు"
+  },
+  "sidebar_name": {
+    "message": "పేరు"
+  },
+  "sidebar_upload_files": {
+    "message": "ఫైల్‌లను అప్‌లోడ్ చేయి"
+  },
+  "sidebar_drag_files": {
+    "message": "లేదా లాగి వదలండి"
+  },
+  "sidebar_file_limit": {
+    "message": "10mb వరకు SVG ఫైల్‌లు"
+  },
+  "sidebar_item": {
+    "message": "అంశం"
+  },
+  "sidebar_uploaded": {
+    "message": "అప్‌లోడ్ చేయబడింది"
+  },
+  "sidebar_create_collection": {
+    "message": "సేకరణను సృష్టించు"
+  },
+  "sidebar_cancel": {
+    "message": "రద్దు చేయి"
+  },
+  "sidebar_close": {
+    "message": "సైడ్‌బార్‌ను మూసివేయి"
+  },
+  "sidebar_reset": {
+    "message": "వాతావరణాన్ని రీసెట్ చేయి"
+  },
+  "sidebar_review": {
+    "message": "సమీక్ష రాయండి"
+  },
+  "sidebar_support": {
+    "message": "SVG Gobblerకు మద్దతు ఇవ్వండి"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler ఉచితం,"
+  },
+  "sidebar_open": {
+    "message": "ఓపెన్ సోర్స్"
+  },
+  "sidebar_support_2": {
+    "message": "మరియు పూర్తిగా సానుకూల భావనలతోనే నడుస్తుంది. మీకు ఏదైనా సమస్య ఎదురైతే లేదా లేని ఫీచర్ కావాలంటే, చెడు సమీక్ష ఇచ్చే ముందు దయచేసి ఒక ఇష్యూను నమోదు చేయండి లేదా ross@rossmoody.comకు ఇమెయిల్ చేయండి, దాన్ని సరిచేస్తాము."
+  },
+  "sidebar_support_3": {
+    "message": "మీకు SVG Gobbler నచ్చితే, ఇతరులు దీన్ని కనుగొనడంలో సహాయపడటానికి దయచేసి ఒక సమీక్ష రాయడాన్ని పరిగణించండి."
+  },
+  "sidebar_support_submit": {
+    "message": "సమీక్షను సమర్పించు"
+  },
+  "sidebar_new_collection": {
+    "message": "కొత్త సేకరణ"
+  },
+  "sidebar_settings": {
+    "message": "సెట్టింగ్‌లు"
+  },
+  "export_apply": {
+    "message": "వర్తింపజేయి"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "లక్షణాలను శుభ్రపరచు"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "లక్షణ విలువల నుండి అనవసరమైన ఖాళీలను తీసివేస్తుంది. ఇది లక్షణ కీలను మార్చదు, ఆప్టిమైజేషన్ తర్వాత విలువ ఖాళీ అయినా వాటిని తీసివేయదు."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "enable-backgroundను శుభ్రపరచు"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "filter మూలకంలో ఉపయోగించబడకపోతే enable-background లక్షణాన్ని తీసివేస్తుంది"
+  },
+  "svgo_cleanupIDs": {
+    "message": "IDలను శుభ్రపరచు"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "ఉపయోగించని IDలను తీసివేస్తుంది మరియు ఇతర మూలకాల ద్వారా సూచించబడే IDలను కుదిస్తుంది."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "సంఖ్యా విలువలను శుభ్రపరచు"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "సంఖ్యా విలువలను రౌండ్ చేస్తుంది, మరియు యూనిట్ 'px' అయితే అది డిఫాల్ట్ కాబట్టి దాన్ని తీసివేస్తుంది."
+  },
+  "svgo_collapsGroups": {
+    "message": "సమూహాలను కుదించు"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "వాస్తవంగా ఏమీ చేయని సమూహాలను కనుగొని, వాటి కంటెంట్‌ను భద్రపరుస్తూ వాటిని చదును చేస్తుంది."
+  },
+  "svgo_convertColors": {
+    "message": "రంగులను మార్చు"
+  },
+  "svgo_convertColors_desc": {
+    "message": "రంగు సూచనలను వాటి అతి చిన్న సమానమైన రూపానికి మారుస్తుంది."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "దీర్ఘవృత్తాన్ని వృత్తంగా మార్చు"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "సమాన వ్యాసార్ధాలు ఉన్న దీర్ఘవృత్తాలను వృత్తాలుగా మారుస్తుంది."
+  },
+  "svgo_convertPathData": {
+    "message": "పాత్ డేటాను మార్చు"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "<path>, <glyph> మరియు <missing-glyph> మూలకాలలోని పాత్ కమాండ్‌లను ఆప్టిమైజ్ చేస్తుంది. పాత్ కమాండ్‌లు d లక్షణంలో ఉపయోగించే సింటాక్స్; ప్రతి అక్షరం పాత్‌లను గీయడానికి ఒక సూచనను సూచిస్తుంది."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "ఆకారాన్ని పాత్‌గా మార్చు"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "ప్రాథమిక ఆకారాలను <path> మూలకాలుగా మారుస్తుంది."
+  },
+  "svgo_convertTransform": {
+    "message": "ట్రాన్స్‌ఫార్మ్‌ను మార్చు"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "బహుళ ట్రాన్స్‌ఫార్మ్‌లను ఒకటిగా కలిపి, మ్యాట్రిక్స్‌లను చిన్న మారుపేర్లుగా మారుస్తుంది"
+  },
+  "svgo_inlineStyles": {
+    "message": "స్టైల్‌లను ఇన్‌లైన్ చేయి"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "<style> మూలకాల నుండి స్టైల్‌లను సరిపోలే మూలకాల style లక్షణంలోకి విలీనం చేస్తుంది"
+  },
+  "svgo_mergePaths": {
+    "message": "పాత్‌లను విలీనం చేయి"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "ఒకే లక్షణాలు ఉన్న బహుళ పాత్‌లను ఒకటిగా లేదా ఒక <g> మూలకంగా విలీనం చేస్తుంది"
+  },
+  "svgo_mergeStyles": {
+    "message": "స్టైల్‌లను విలీనం చేయి"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "బహుళ style మూలకాలను ఒకటిగా విలీనం చేస్తుంది"
+  },
+  "svgo_minifyStyles": {
+    "message": "స్టైల్‌లను కుదించు"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "CSSOతో <style> మూలకాలను కుదిస్తుంది"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "మూలకాల లక్షణాలను సమూహానికి తరలించు"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "మూలకాల లక్షణాలను వాటిని కలిగి ఉన్న సమూహానికి తరలిస్తుంది"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "సమూహ లక్షణాలను మూలకాలకు తరలించు"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "కొన్ని సమూహ లక్షణాలను అందులో ఉన్న మూలకాలకు తరలిస్తుంది"
+  },
+  "svgo_removeComments": {
+    "message": "వ్యాఖ్యలను తీసివేయి"
+  },
+  "svgo_removeComments_desc": {
+    "message": "డాక్యుమెంట్ నుండి XML వ్యాఖ్యలను తీసివేస్తుంది. XML వ్యాఖ్యలు '<!--' మరియు '-->' సింటాక్స్ మధ్య ఉండే కంటెంట్, ఇవి రెండరింగ్‌ను ప్రభావితం చేయవు"
+  },
+  "svgo_removeDesc": {
+    "message": "వివరణను తీసివేయి"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "<desc> మూలకం ఖాళీగా ఉంటే లేదా ఎడిటర్ ఆపాదింపును మాత్రమే కలిగి ఉన్నట్లు కనిపిస్తే దాన్ని డాక్యుమెంట్ నుండి తీసివేస్తుంది"
+  },
+  "svgo_removeDoctype": {
+    "message": "doctypeను తీసివేయి"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "DOCTYPE అని కూడా పిలువబడే డాక్యుమెంట్ టైప్ డెఫినిషన్‌ను svg నుండి తీసివేస్తుంది"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "ఎడిటర్ నేమ్‌స్పేస్ డేటాను తీసివేయి"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "ప్రముఖ వెక్టర్ ఎడిటింగ్ సాఫ్ట్‌వేర్‌తో అనుబంధించబడిన అన్ని XML నేమ్‌స్పేస్‌లు, మూలకాలు మరియు లక్షణాలను తీసివేస్తుంది"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "ఖాళీ లక్షణాలను తీసివేయి"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "ఖాళీ విలువలు ఉన్న లక్షణాలను తీసివేస్తుంది"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "ఖాళీ కంటైనర్‌లను తీసివేయి"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "చైల్డ్‌లు లేదా అర్థవంతమైన లక్షణాలు లేని కంటైనర్ మూలకాలను డాక్యుమెంట్ నుండి తీసివేస్తుంది"
+  },
+  "svgo_removeEmptyText": {
+    "message": "ఖాళీ టెక్స్ట్‌ను తీసివేయి"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "అర్థవంతమైన లక్షణాలు లేని టెక్స్ట్ మూలకాలను తీసివేస్తుంది"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "దాచిన మూలకాలను తీసివేయి"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "డాక్యుమెంట్ నుండి దాచిన లేదా కనిపించని మూలకాలను తీసివేస్తుంది. ఇవి 0 వెడల్పు మరియు ఎత్తు నిర్వచించబడిన మూలకాలు కావచ్చు, లేదా CSSతో దాచబడిన మూలకాలు కావచ్చు"
+  },
+  "svgo_removeMetadata": {
+    "message": "మెటాడేటాను తీసివేయి"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "డాక్యుమెంట్ నుండి <metadata> మూలకాన్ని తీసివేస్తుంది. మెటాడేటా రెండరింగ్‌ను ప్రభావితం చేయదు. ఆప్టిమైజేషన్ దృష్టితో, వీటిని ఎల్లప్పుడూ సురక్షితంగా తీసివేయవచ్చు"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "వారసత్వంగా పొందలేని సమూహ లక్షణాలను తీసివేయి"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "చైల్డ్‌లకు వారసత్వంగా రాని సమూహ ప్రెజెంటేషన్ లక్షణాలను తీసివేస్తుంది"
+  },
+  "svgo_removeTitle": {
+    "message": "శీర్షికను తీసివేయి"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "డాక్యుమెంట్ నుండి <title> మూలకాన్ని తీసివేస్తుంది."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "తెలియనివి మరియు డిఫాల్ట్‌లను తీసివేయి"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "తెలియని మూలకాలు మరియు లక్షణాలను, అలాగే వాటి డిఫాల్ట్ విలువకు సెట్ చేయబడిన లక్షణాలను తీసివేస్తుంది"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "ఉపయోగించని నేమ్‌స్పేస్‌లను తీసివేయి"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "డాక్యుమెంట్ నుండి ఉపయోగించని నేమ్‌స్పేస్ ప్రకటనలను తీసివేస్తుంది"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "అనవసరమైన defsను తీసివేయి"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "సూచించడానికి ID లేని <defs> మూలకం యొక్క చైల్డ్‌లను తీసివేస్తుంది."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "అనవసరమైన stroke మరియు fillను తీసివేయి"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "అనవసరమైన stroke మరియు fill లక్షణాలను తీసివేస్తుంది"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "XML సూచనలను తీసివేయి"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "XML ప్రాసెసింగ్ సూచనలను తీసివేస్తుంది"
+  },
+  "svgo_sortAttrs": {
+    "message": "లక్షణాలను క్రమబద్ధీకరించు"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "డాక్యుమెంట్‌లోని అన్ని మూలకాలలో లక్షణాలను క్రమబద్ధీకరిస్తుంది. ఇది SVG పరిమాణాన్ని తగ్గించదు, కానీ చదవడాన్ని మెరుగుపరుస్తుంది మరియు కంప్రెషన్ అల్గారిథమ్‌ల పనితీరును మెరుగుపరచవచ్చు"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "defs చైల్డ్‌లను క్రమబద్ధీకరించు"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "'<defs>' మూలకంలోని అన్ని చైల్డ్‌లను క్రమబద్ధీకరిస్తుంది. ఇది SVG పరిమాణాన్ని తగ్గించదు, కానీ కంప్రెషన్ అల్గారిథమ్‌ల పనితీరును మెరుగుపరచవచ్చు"
+  },
+  "svgo_removeViewBox": {
+    "message": "viewBoxను తీసివేయి"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "ఎత్తు మరియు వెడల్పు సమానంగా ఉన్నప్పుడు viewBox లక్షణాన్ని తీసివేస్తుంది"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "విలువల జాబితాను శుభ్రపరచు"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "viewBox, enable-background మరియు points వంటి లక్షణాలలోని సంఖ్యా విలువలను రౌండ్ చేస్తుంది"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "ఒకే స్టాప్ గ్రేడియంట్‌లను మార్చు"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "వాస్తవంగా ఒకే ఘన రంగుగా ఉండే <linearGradient> మరియు <radialGradient> నోడ్‌లను ఆ రంగుగా మారుస్తుంది"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "స్టైల్‌ను లక్షణాలుగా మార్చు"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "మూలకాల స్టైల్‌లలోని ప్రెజెంటేషన్ లక్షణాలను సమానమైన XML లక్షణంగా మారుస్తుంది"
+  },
+  "svgo_prefixIds": {
+    "message": "IDలకు ఉపసర్గ జోడించు"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "మూలకాల IDలు మరియు class పేర్లకు అందించిన ఫైల్ పేరును ఉపసర్గగా జోడిస్తుంది. డిఫాల్ట్ 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "కొలతలను తీసివేయి"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "అగ్రస్థాయి <svg> మూలకంలో width మరియు height లక్షణాలు ఉంటే వాటిని తీసివేసి, viewBox లక్షణం లేకపోతే దాన్ని జోడిస్తుంది"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "కాన్వాస్ వెలుపలి పాత్‌లను తీసివేయి"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "viewBox వెలుపల గీయబడిన <path> మూలకాలను తీసివేస్తుంది"
+  },
+  "svgo_removeRasterImages": {
+    "message": "రాస్టర్ చిత్రాలను తీసివేయి"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "డాక్యుమెంట్ నుండి ఇన్‌లైన్ JPEG, PNG మరియు GIF చిత్రాలను తీసివేస్తుంది"
+  },
+  "svgo_removeScriptElement": {
+    "message": "script మూలకాలను తీసివేయి"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "డాక్యుమెంట్ నుండి <script> మూలకాలను తీసివేస్తుంది"
+  },
+  "svgo_removeStyleElement": {
+    "message": "style మూలకాలను తీసివేయి"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "డాక్యుమెంట్ నుండి <style> మూలకాలను తీసివేస్తుంది"
+  },
+  "svgo_removeXMLNS": {
+    "message": "XMLNSను తీసివేయి"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "డాక్యుమెంట్‌లోని అగ్రస్థాయి <svg> మూలకం నుండి xmlns లక్షణాన్ని తీసివేస్తుంది"
+  },
+  "svgo_reusePaths": {
+    "message": "పాత్‌లను తిరిగి ఉపయోగించు"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "సారూప్య పాత్‌ల కోసం ఒక నిర్వచనాన్ని సృష్టించి, <path> మూలకాలను ఒకే <path> నిర్వచనాన్ని సూచించే <use> మూలకాలుగా మారుస్తుంది"
+  },
+  "zoom_in": {
+    "message": "జూమ్ ఇన్"
+  },
+  "zoom_out": {
+    "message": "జూమ్ అవుట్"
+  },
+  "name": {
+    "message": "పేరు"
+  },
+  "export_prefix_names": {
+    "message": "ఫైల్ పేర్లకు ఉపసర్గ జోడించు"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "సంబంధిత చిహ్నాల పేర్లను సంఖ్యా ఉపసర్గతో భర్తీ చేయి"
+  },
+  "settings_merge_label": {
+    "message": "ఒకే మూల URL ఉన్న సేకరణలను విలీనం చేయి"
+  },
+  "settings_merge_tooltip": {
+    "message": "ఒకే మూల URLను పంచుకునే ఒకే రకమైన SVGలు ఉన్న సేకరణలను స్వయంచాలకంగా విలీనం చేయి"
+  },
+  "settings_importing": {
+    "message": "దిగుమతి"
+  },
+  "settings_importing_desc": {
+    "message": "సేకరణలను దిగుమతి చేయడానికి డిఫాల్ట్ కాన్ఫిగరేషన్ సెట్టింగ్‌లు."
+  },
+  "settings_collections_title": {
+    "message": "సేకరణలు"
+  },
+  "settings_collections_desc": {
+    "message": "డేటా మరియు సేకరణ చరిత్ర కోసం సెట్టింగ్‌లు మరియు కాన్ఫిగరేషన్ ఎంపికలు"
+  },
+  "settings_reset_title": {
+    "message": "SVG Gobblerను రీసెట్ చేయి"
+  },
+  "settings_reset_desc": {
+    "message": "SVG Gobblerకు సంబంధించిన అన్ని సేకరణలు మరియు డేటాను లోకల్ స్టోరేజ్ నుండి క్లియర్ చేయండి. ఇది SVG Gobblerను ప్రారంభ స్థితికి రీసెట్ చేస్తుంది"
+  },
+  "settings_reset_action": {
+    "message": "SVG Gobblerను రీసెట్ చేయి"
+  },
+  "settings_export_data": {
+    "message": "డేటాను JSONగా ఎగుమతి చేయి"
+  },
+  "settings_export_data_desc": {
+    "message": "SVG Gobblerకు సంబంధించిన అన్ని సేకరణలు మరియు డేటాను JSON ఫైల్‌గా ఎగుమతి చేయండి."
+  },
+  "settings_export_all_svg_title": {
+    "message": "SVGలను zipగా ఎగుమతి చేయి"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "అన్ని సేకరణల నుండి మొత్తం డేటాను SVGగా ఒక zip ఫైల్‌లో డౌన్‌లోడ్ చేయండి."
+  },
+  "settings_export_all_svg_button": {
+    "message": "SVGలను ఎగుమతి చేయి"
+  },
+  "onboarding_card_color": {
+    "message": "తెల్లని SVGలను చూడటంలో ఇబ్బందిగా ఉందా? కాన్వాస్ రంగును మార్చండి 🎨"
+  },
+  "paste_cue_title": {
+    "message": "మీరు ఇక్కడ SVGలను పేస్ట్ చేయవచ్చని మీకు తెలుసా?"
+  },
+  "paste_cue_desc": {
+    "message": "సేకరణ వీక్షణలో నేరుగా పేస్ట్ చేయడం ద్వారా ఏ సేకరణకైనా SVGలను త్వరగా జోడించండి."
+  },
+  "paste_cue_action": {
+    "message": "పూర్తయింది"
+  },
+  "view_always_show_size": {
+    "message": "SVG ఫైల్ పరిమాణాలను చూపించు"
+  },
+  "download_all": {
+    "message": "అన్నీ డౌన్‌లోడ్ చేయి"
+  },
+  "selected": {
+    "message": "ఎంచుకోబడ్డాయి"
+  },
+  "export_download_sprite": {
+    "message": "డౌన్‌లోడ్ చేయి"
+  },
+  "export_sprite_prefix": {
+    "message": "ID ఉపసర్గ"
+  },
+  "export_sprite_suffix": {
+    "message": "ID ప్రత్యయం"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "ప్రతి చిహ్నం IDకి ఉపసర్గను జోడించు"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "ప్రతి చిహ్నం IDకి ప్రత్యయాన్ని జోడించు"
+  },
+  "view_show_name": {
+    "message": "SVG పేర్లను చూపించు"
+  },
+  "view_show_feature_notice": {
+    "message": "కొత్త వీక్షణలు!"
+  },
+  "sidebar_feedback": {
+    "message": "అభిప్రాయం పంపండి"
+  },
+  "feedback_email": {
+    "message": "ఇమెయిల్"
+  },
+  "feedback_email_optional": {
+    "message": "(ఐచ్ఛికం)"
+  },
+  "feedback_feedback": {
+    "message": "అభిప్రాయం"
+  },
+  "feedback_email_optional_description": {
+    "message": "డెవలపర్ నుండి సమాధానం మరియు అభిప్రాయానికి క్రెడిట్ కావాలనుకుంటే"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "అక్షర క్రమం: A నుండి Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "అక్షర క్రమం: Z నుండి A"
+  },
+  "settings_sort_collections_label": {
+    "message": "సేకరణలను అక్షర క్రమంలో అమర్చు"
+  },
+  "settings_sort_collections_desc": {
+    "message": "SVG Gobblerను ప్రారంభించిన ప్రతిసారీ సైడ్‌బార్‌లోని సేకరణలను స్వయంచాలకంగా అక్షర క్రమంలో అమర్చు"
+  },
+  "settings_export_title": {
+    "message": "ఎగుమతి"
+  },
+  "settings_export__desc": {
+    "message": "SVG Gobbler నుండే డేటాను వివిధ ఫార్మాట్‌లలో నిర్వహించండి మరియు ఎగుమతి చేయండి."
+  },
+  "edit_apply": {
+    "message": "వర్తింపజేయి"
+  },
+  "edit_applied": {
+    "message": "వర్తింపజేయబడింది"
+  },
+  "edit_properties": {
+    "message": "గుణాలు"
+  },
+  "edit_custom_name": {
+    "message": "అనుకూల గుణం పేరు"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "SVG మూలకానికి వర్తింపజేయాల్సిన గుణం పేరు"
+  },
+  "edit_custom_value": {
+    "message": "అనుకూల గుణం విలువ"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "SVG మూలకానికి వర్తింపజేయాల్సిన గుణం విలువ"
+  },
+  "edit_reset": {
+    "message": "రీసెట్ చేయి"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Class"
+  },
+  "edit_style": {
+    "message": "Style"
+  },
+  "edit_height": {
+    "message": "ఎత్తు"
+  },
+  "edit_width": {
+    "message": "వెడల్పు"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Fill"
+  },
+  "edit_id_tooltip": {
+    "message": "ఎంచుకున్న SVGల id గుణానికి వర్తింపజేయాల్సిన స్ట్రింగ్. ఇప్పటికే ఉన్న id భర్తీ చేయబడుతుంది"
+  },
+  "edit_class_tooltip": {
+    "message": "ఎంచుకున్న SVGల class గుణానికి వర్తింపజేయాల్సిన స్ట్రింగ్. ఇప్పటికే ఉన్న class భర్తీ చేయబడుతుంది"
+  },
+  "edit_style_tooltip": {
+    "message": "ఎంచుకున్న SVGల style గుణానికి వర్తింపజేయాల్సిన స్ట్రింగ్. ఇప్పటికే ఉన్న style భర్తీ చేయబడుతుంది"
+  },
+  "edit_height_tooltip": {
+    "message": "ఎంచుకున్న SVGల height గుణానికి వర్తింపజేయాల్సిన స్ట్రింగ్. ఇప్పటికే ఉన్న height భర్తీ చేయబడుతుంది"
+  },
+  "edit_width_tooltip": {
+    "message": "ఎంచుకున్న SVGల width గుణానికి వర్తింపజేయాల్సిన స్ట్రింగ్. ఇప్పటికే ఉన్న width భర్తీ చేయబడుతుంది"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "ఎంచుకున్న SVGల viewBox గుణానికి వర్తింపజేయాల్సిన స్ట్రింగ్. ఇప్పటికే ఉన్న viewBox భర్తీ చేయబడుతుంది"
+  },
+  "edit_fill_tooltip": {
+    "message": "ఎంచుకున్న SVGల fill గుణానికి వర్తింపజేయాల్సిన స్ట్రింగ్. ఇప్పటికే ఉన్న fill భర్తీ చేయబడుతుంది"
+  },
+  "drop_files": {
+    "message": "ఫైల్‌లను వదలండి"
+  },
+  "to_upload": {
+    "message": "అప్‌లోడ్ చేయడానికి"
+  },
+  "launch_gobbler": {
+    "message": "SVG Gobblerను ప్రారంభించడం"
+  },
+  "launch_gobbler_desc": {
+    "message": "ఎక్స్‌టెన్షన్ ఎలా ప్రారంభించబడుతుందో దానికి సంబంధించిన సెట్టింగ్‌లు"
+  },
+  "context_title": {
+    "message": "సందర్భ మెనూలో SVG Gobblerను చూపించు"
+  },
+  "context_desc": {
+    "message": "పేజీపై రైట్ క్లిక్ చేసినప్పుడు సందర్భ మెనూలో ఎక్స్‌టెన్షన్‌ను ప్రారంభించే ఎంపికను చూపించు"
+  },
+  "storage_warning_title": {
+    "message": "నిల్వ దాదాపు నిండిపోయింది"
+  },
+  "storage_warning_desc": {
+    "message": "లోపాలను నివారించడానికి సేకరణలను తొలగించండి."
+  },
+  "storage_error_title": {
+    "message": "మార్పులను సేవ్ చేయడం సాధ్యం కాలేదు"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler బ్రౌజర్ నిల్వలో వ్రాయలేకపోయింది. పేజీ మళ్లీ లోడ్ అయినప్పుడు మీ తాజా మార్పు కోల్పోవచ్చు."
+  }
+}

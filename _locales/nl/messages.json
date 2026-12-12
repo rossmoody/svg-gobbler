@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Een bevestigingsvenster tonen voordat een collectie wordt verwijderd"
+  },
+  "confirm_delete": {
+    "message": "Verwijderen van collectie bevestigen"
+  },
+  "copy_base64_uri": {
+    "message": "Base64-URI kopiëren"
+  },
+  "copy_uri": {
+    "message": "Data-URI kopiëren"
+  },
+  "you_sure": {
+    "message": "Weet je zeker dat je deze collectie wilt verwijderen:"
+  },
+  "undone": {
+    "message": "Deze actie kan niet ongedaan worden gemaakt."
+  },
+  "remove": {
+    "message": "Verwijderen"
+  },
+  "cancel": {
+    "message": "Annuleren"
+  },
+  "optimize": {
+    "message": "Optimaliseren"
+  },
+  "optimized": {
+    "message": "Geoptimaliseerd"
+  },
+  "empty_title": {
+    "message": "Geen SVG's gevonden"
+  },
+  "empty_desc": {
+    "message": "Selecteer of sleep SVG's naar dit gebied om ze naar deze collectie te uploaden"
+  },
+  "empty_action": {
+    "message": "SVG's uploaden"
+  },
+  "error_title": {
+    "message": "Oeps! Er is een fout opgetreden"
+  },
+  "error_desc": {
+    "message": "Geef nuttige details of URL's van bronpagina's die je wilt delen over het moment waarop deze fout optrad, zodat we het kunnen oplossen"
+  },
+  "error_action": {
+    "message": "Vernieuwen"
+  },
+  "error_primary_action": {
+    "message": "Versturen"
+  },
+  "error_input_label": {
+    "message": "Foutdetails"
+  },
+  "feedback_title": {
+    "message": "Even snel: welke functie mist SVG Gobbler volgens jou?"
+  },
+  "feedback_placeholder": {
+    "message": "Ik zou willen dat SVG Gobbler..."
+  },
+  "feedback_primary_action": {
+    "message": "Versturen"
+  },
+  "feedback_secondary_action": {
+    "message": "Annuleren"
+  },
+  "no_results_title": {
+    "message": "Geen SVG's om te tonen"
+  },
+  "no_results_desc": {
+    "message": "Pas je filter, zoekopdracht of weergave-instellingen aan om SVG's te tonen"
+  },
+  "review_title": {
+    "message": "Tijd voor een snelle review?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler is gratis en open source. Help anderen het te ontdekken met 5 sterren."
+  },
+  "review_primary_action": {
+    "message": "Beoordelen"
+  },
+  "review_secondary_action": {
+    "message": "Sluiten"
+  },
+  "card_open": {
+    "message": "Openen"
+  },
+  "card_tooltip_cors": {
+    "message": "Deze SVG is beperkt door cross-origin resource sharing (CORS) en kan niet rechtstreeks vanuit SVG Gobbler worden bewerkt of geëxporteerd"
+  },
+  "card_onboarding_context": {
+    "message": "Klik met rechts voor het contextmenu"
+  },
+  "card_action_copy": {
+    "message": "Origineel kopiëren"
+  },
+  "card_action_copy_optimized": {
+    "message": "Geoptimaliseerd kopiëren"
+  },
+  "card_action_download": {
+    "message": "Origineel downloaden"
+  },
+  "card_action_duplicate": {
+    "message": "Dupliceren"
+  },
+  "card_action_delete": {
+    "message": "Verwijderen"
+  },
+  "card_action_original": {
+    "message": "Origineel"
+  },
+  "card_action_optimized": {
+    "message": "Geoptimaliseerd"
+  },
+  "export_size": {
+    "message": "Grootte"
+  },
+  "export_quality": {
+    "message": "Kwaliteit"
+  },
+  "export_optimize_exports": {
+    "message": "Exports optimaliseren"
+  },
+  "export_pretty": {
+    "message": "Opgemaakte uitvoer"
+  },
+  "export_floating": {
+    "message": "Drijvendekommaprecisie"
+  },
+  "export_filename": {
+    "message": "Bestandsnaam"
+  },
+  "export_filetype": {
+    "message": "Bestandstype"
+  },
+  "export_export_filename": {
+    "message": "Naam zipbestand"
+  },
+  "export_filename_prefix": {
+    "message": "Bestandsvoorvoegsel"
+  },
+  "export_prefix_tooltip": {
+    "message": "Het voorvoegsel dat aan het begin van elke bestandsnaam wordt toegevoegd."
+  },
+  "export_copy_clipboard": {
+    "message": "Kopiëren naar klembord"
+  },
+  "export_copied": {
+    "message": "Gekopieerd"
+  },
+  "export_download": {
+    "message": "Downloaden"
+  },
+  "export_files": {
+    "message": "bestanden"
+  },
+  "export_export": {
+    "message": "Exporteren"
+  },
+  "export_settings": {
+    "message": "Instellingen"
+  },
+  "main_copy": {
+    "message": "Kopiëren"
+  },
+  "main_copy_collection": {
+    "message": "Items naar collectie kopiëren"
+  },
+  "main_name": {
+    "message": "Naam"
+  },
+  "main_submit": {
+    "message": "Versturen"
+  },
+  "main_cancel": {
+    "message": "Annuleren"
+  },
+  "main_delete": {
+    "message": "Verwijderen"
+  },
+  "main_move": {
+    "message": "Verplaatsen"
+  },
+  "main_move_collection": {
+    "message": "Items naar collectie verplaatsen"
+  },
+  "main_showing": {
+    "message": "Toont"
+  },
+  "main_of": {
+    "message": "van"
+  },
+  "main_results": {
+    "message": "resultaten"
+  },
+  "main_select": {
+    "message": "Selecteer"
+  },
+  "main_all": {
+    "message": "alles"
+  },
+  "main_none": {
+    "message": "niets"
+  },
+  "main_load_more": {
+    "message": "Meer laden"
+  },
+  "upload_upload": {
+    "message": "Uploaden"
+  },
+  "upload_file": {
+    "message": "Bestand"
+  },
+  "upload_clipboard": {
+    "message": "Klembord"
+  },
+  "upload_upload_files": {
+    "message": "Bestanden uploaden"
+  },
+  "upload_drag_files": {
+    "message": "of sleep ze hierheen"
+  },
+  "upload_file_limit": {
+    "message": "SVG-bestanden tot 10 MB"
+  },
+  "upload_item": {
+    "message": "item"
+  },
+  "upload_uploaded": {
+    "message": "geüpload"
+  },
+  "upload_error": {
+    "message": "Ongeldige SVG, controleer de tekst en probeer het opnieuw"
+  },
+  "details_optimize": {
+    "message": "Optimaliseren"
+  },
+  "details_format": {
+    "message": "Opmaken"
+  },
+  "details_live": {
+    "message": "Dit is een live-editor, probeer de code aan te passen"
+  },
+  "details_download": {
+    "message": "Downloaden"
+  },
+  "details_settings": {
+    "message": "Instellingen"
+  },
+  "details_floating_tooltip": {
+    "message": "Precisie van drijvendekommagetallen. Wordt doorgegeven aan elke plug-in die deze parameter ondersteunt."
+  },
+  "details_plugin": {
+    "message": "Plug-ins"
+  },
+  "details_set_default": {
+    "message": "Als standaard instellen"
+  },
+  "details_default": {
+    "message": "Standaardinstellingen"
+  },
+  "details_svgo_default": {
+    "message": "SVGO-standaard"
+  },
+  "details_deselect_all": {
+    "message": "Alles deselecteren"
+  },
+  "details_preview": {
+    "message": "Voorbeeld"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Data-URI"
+  },
+  "details_svgr": {
+    "message": "SVGR-opties"
+  },
+  "details_component_name": {
+    "message": "Componentnaam"
+  },
+  "details_component_desc": {
+    "message": "De naam van de geëxporteerde component"
+  },
+  "details_dimensions": {
+    "message": "Afmetingen"
+  },
+  "details_dimensions_desc": {
+    "message": "De attributen width en height van de root-SVG-tag behouden"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Een forward ref doorgeven aan de root-SVG-tag"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Alle SVG-nodes met hoofdletters aanpassen en een specifieke template met react-native-svg-imports gebruiken. Alle niet-ondersteunde nodes worden verwijderd."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Typedefinities voor TypeScript genereren"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "De geëxporteerde component in React.memo verpakken"
+  },
+  "details_background_color": {
+    "message": "Achtergrondkleur"
+  },
+  "details_svgr_error": {
+    "message": "Fout bij het maken van de SVGR-component"
+  },
+  "details_are_you_sure": {
+    "message": "Weet je zeker dat je wilt vertrekken? Je wijzigingen gaan verloren."
+  },
+  "details_edit_svg": {
+    "message": "SVG bewerken"
+  },
+  "details_reset_changes": {
+    "message": "Wijzigingen herstellen"
+  },
+  "details_save_changes": {
+    "message": "Wijzigingen opslaan"
+  },
+  "onboarding_title": {
+    "message": "Aan de slag"
+  },
+  "onboarding_new": {
+    "message": "Wat is er nieuw"
+  },
+  "onboarding_version": {
+    "message": "Versie 5"
+  },
+  "onboarding_desc": {
+    "message": "Start SVG Gobbler door op het extensiepictogram in de werkbalk te klikken, of door met rechts op een pagina te klikken en het menu-item SVG Gobbler te kiezen."
+  },
+  "onboarding_launch": {
+    "message": "Deze pagina verslinden"
+  },
+  "onboarding_visit": {
+    "message": "Naar GitHub"
+  },
+  "settings_about": {
+    "message": "Over"
+  },
+  "settings_about_desc": {
+    "message": "Een stukje geschiedenis van de SVG Gobbler-extensie en hoe je kunt steunen."
+  },
+  "settings_contribute": {
+    "message": "Bijdragen"
+  },
+  "settings_contribute_desc": {
+    "message": "De SVG Gobbler-extensie is open source en staat open voor"
+  },
+  "settings_contribute_desc_2": {
+    "message": "bijdragen op GitHub"
+  },
+  "settings_bug": {
+    "message": "Een bug melden"
+  },
+  "settings_bug_desc": {
+    "message": "Een bug gevonden of heb je een functieverzoek?"
+  },
+  "settings_open_issue": {
+    "message": "Een issue openen op GitHub"
+  },
+  "settings_disclaimer": {
+    "message": "Disclaimer"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Deze opensource-browserextensie is gemaakt om het downloaden van SVG-pictogrammen van websites te vergemakkelijken voor persoonlijk, educatief of legitiem professioneel gebruik. Van gebruikers wordt verwacht dat ze intellectuele-eigendomsrechten respecteren en deze tool niet gebruiken om auteursrechten te schenden of voor commerciële doeleinden zonder de juiste toestemming."
+  },
+  "settings_default_svgo": {
+    "message": "Standaard SVGO-configuratie"
+  },
+  "settings_default_svgo_desc": {
+    "message": "De standaard SVGO-pluginconfiguratie die wordt gebruikt bij het starten van SVG Gobbler."
+  },
+  "settings_export": {
+    "message": "Exporteren"
+  },
+  "settings_export_desc": {
+    "message": "Configuratie-instellingen voor het exportpaneel."
+  },
+  "settings_general": {
+    "message": "Algemeen"
+  },
+  "settings_general_desc": {
+    "message": "Pas aan hoe SVG Gobbler werkt in je browser. Deze instellingen gelden alleen voor dit browserprofiel."
+  },
+  "settings_kbd": {
+    "message": "Sneltoets"
+  },
+  "settings_kbd_desc": {
+    "message": "De huidige sneltoets om SVG Gobbler te starten is"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Om deze sneltoets te bewerken of te verwijderen"
+  },
+  "settings_kbd_desc_3": {
+    "message": "ga je naar de pagina met sneltoetsen voor extensies"
+  },
+  "settings_settings": {
+    "message": "Instellingen"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Canvaskleur"
+  },
+  "topbar_canvas": {
+    "message": "Canvaskleur wijzigen"
+  },
+  "topbar_upload": {
+    "message": "Uploaden"
+  },
+  "topbar_size": {
+    "message": "Grootte"
+  },
+  "topbar_sort_none": {
+    "message": "Geen"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Bestandsgrootte: klein naar groot"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Bestandsgrootte: groot naar klein"
+  },
+  "topbar_sort": {
+    "message": "Sorteren"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Laatst bewerkt: recent"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Laatst bewerkt: oudste"
+  },
+  "topbar_color_tooltip": {
+    "message": "Kleurmodus"
+  },
+  "topbar_color": {
+    "message": "Kleurmodus wisselen"
+  },
+  "topbar_view": {
+    "message": "Weergave"
+  },
+  "topbar_hide_cors": {
+    "message": "CORS-beperkte verbergen"
+  },
+  "topbar_collection": {
+    "message": "Collectie"
+  },
+  "sidebar_create_new": {
+    "message": "Een nieuwe collectie maken"
+  },
+  "sidebar_name": {
+    "message": "Naam"
+  },
+  "sidebar_upload_files": {
+    "message": "Bestanden uploaden"
+  },
+  "sidebar_drag_files": {
+    "message": "of sleep ze hierheen"
+  },
+  "sidebar_file_limit": {
+    "message": "SVG-bestanden tot 10 MB"
+  },
+  "sidebar_item": {
+    "message": "item"
+  },
+  "sidebar_uploaded": {
+    "message": "geüpload"
+  },
+  "sidebar_create_collection": {
+    "message": "Collectie maken"
+  },
+  "sidebar_cancel": {
+    "message": "Annuleren"
+  },
+  "sidebar_close": {
+    "message": "Zijbalk sluiten"
+  },
+  "sidebar_reset": {
+    "message": "Omgeving resetten"
+  },
+  "sidebar_review": {
+    "message": "Een review schrijven"
+  },
+  "sidebar_support": {
+    "message": "SVG Gobbler steunen"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler is gratis,"
+  },
+  "sidebar_open": {
+    "message": "open source"
+  },
+  "sidebar_support_2": {
+    "message": "en draait volledig op positieve vibes. Als je een probleem ondervindt of een functie mist, open dan een issue of mail naar ross@rossmoody.com zodat het opgelost kan worden voordat je een slechte review geeft."
+  },
+  "sidebar_support_3": {
+    "message": "Als je SVG Gobbler fijn vindt, overweeg dan een review te schrijven om anderen te helpen het te ontdekken."
+  },
+  "sidebar_support_submit": {
+    "message": "Een review plaatsen"
+  },
+  "sidebar_new_collection": {
+    "message": "Nieuwe collectie"
+  },
+  "sidebar_settings": {
+    "message": "Instellingen"
+  },
+  "export_apply": {
+    "message": "Toepassen"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Attributen opschonen"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Verwijdert overbodige witruimte uit attribuutwaarden. Attribuutnamen worden niet gewijzigd en niet verwijderd als de waarde na optimalisatie leeg wordt."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "enable-background opschonen"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Verwijdert het attribuut enable-background, tenzij het in een filter-element wordt gebruikt"
+  },
+  "svgo_cleanupIDs": {
+    "message": "ID's opschonen"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Verwijdert ongebruikte ID's en verkort ID's waarnaar andere elementen verwijzen."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Numerieke waarden opschonen"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Rondt numerieke waarden af en verwijdert de eenheid als die 'px' is, omdat dat de standaard is."
+  },
+  "svgo_collapsGroups": {
+    "message": "Groepen samenvouwen"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Zoekt groepen die in feite niets doen en maakt ze plat, met behoud van de inhoud van de groepen."
+  },
+  "svgo_convertColors": {
+    "message": "Kleuren converteren"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Converteert kleurverwijzingen naar het kortste equivalent."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Ellips naar cirkel converteren"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Converteert ellipsen met gelijke stralen naar cirkels."
+  },
+  "svgo_convertPathData": {
+    "message": "Padgegevens converteren"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Optimaliseert padopdrachten in <path>-, <glyph>- en <missing-glyph>-elementen. Padopdrachten zijn de syntaxis die in het d-attribuut wordt gebruikt; elk teken staat voor een instructie om paden te tekenen."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Vorm naar pad converteren"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Converteert basisvormen naar <path>-elementen."
+  },
+  "svgo_convertTransform": {
+    "message": "Transformaties converteren"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Voegt meerdere transformaties samen tot één en converteert matrices naar de korte aliassen"
+  },
+  "svgo_inlineStyles": {
+    "message": "Stijlen inline maken"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Voegt stijlen uit <style>-elementen samen in het style-attribuut van overeenkomende elementen"
+  },
+  "svgo_mergePaths": {
+    "message": "Paden samenvoegen"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Voegt meerdere paden samen tot één, of tot een <g>-element als ze dezelfde attributen hebben"
+  },
+  "svgo_mergeStyles": {
+    "message": "Stijlen samenvoegen"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Voegt meerdere style-elementen samen tot één"
+  },
+  "svgo_minifyStyles": {
+    "message": "Stijlen verkleinen"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "<style>-elementen verkleinen met CSSO"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Elementattributen naar groep verplaatsen"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Verplaatst de attributen van elementen naar hun omsluitende groep"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Groepsattributen naar elementen verplaatsen"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Verplaatst sommige groepsattributen naar de onderliggende elementen"
+  },
+  "svgo_removeComments": {
+    "message": "Opmerkingen verwijderen"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Verwijdert XML-opmerkingen uit het document. XML-opmerkingen zijn de inhoud tussen '<!--' en '-->' en hebben geen invloed op de weergave"
+  },
+  "svgo_removeDesc": {
+    "message": "Beschrijving verwijderen"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Verwijdert het <desc>-element uit het document als het <desc>-element leeg is of alleen een vermelding van de editor lijkt te bevatten"
+  },
+  "svgo_removeDoctype": {
+    "message": "Doctype verwijderen"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Verwijdert de Document Type Definition, ook wel DOCTYPE genoemd, uit de SVG"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Naamruimtegegevens van editors verwijderen"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Verwijdert alle XML-naamruimten, elementen en attributen die horen bij populaire vectorbewerkingssoftware"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Lege attributen verwijderen"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Verwijdert attributen met lege waarden"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Lege containers verwijderen"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Verwijdert containerelementen uit het document die geen onderliggende elementen of betekenisvolle attributen hebben"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Lege tekst verwijderen"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Verwijdert tekstelementen die geen betekenisvolle attributen hebben"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Verborgen elementen verwijderen"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Verwijdert verborgen of onzichtbare elementen uit het document. Dit kunnen elementen zijn met een breedte en hoogte van 0, of elementen die alleen met CSS zijn verborgen"
+  },
+  "svgo_removeMetadata": {
+    "message": "Metadata verwijderen"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Verwijdert het <metadata>-element uit het document. Metadata heeft geen invloed op de weergave. Vanuit optimalisatieoogpunt kan het altijd veilig worden verwijderd"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Niet-overerfbare groepsattributen verwijderen"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Verwijdert niet-overerfbare presentatieattributen van groepen bij onderliggende elementen"
+  },
+  "svgo_removeTitle": {
+    "message": "Titel verwijderen"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Verwijdert het <title>-element uit het document."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Onbekende en standaardwaarden verwijderen"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Verwijdert onbekende elementen en attributen, en attributen die op hun standaardwaarde zijn ingesteld"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Ongebruikte naamruimten verwijderen"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Verwijdert ongebruikte naamruimtedeclaraties uit het document"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Nutteloze defs verwijderen"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Verwijdert onderliggende elementen van <defs> die geen ID hebben om naar te verwijzen."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Nutteloze stroke en fill verwijderen"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Verwijdert nutteloze stroke- en fill-attributen"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "XML-instructies verwijderen"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Verwijdert XML-verwerkingsinstructies"
+  },
+  "svgo_sortAttrs": {
+    "message": "Attributen sorteren"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Sorteert attributen in alle elementen van het document. Dit verkleint de SVG niet, maar verbetert de leesbaarheid en kan de prestaties van compressiealgoritmen verbeteren"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Onderliggende defs sorteren"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Sorteert alle onderliggende elementen in het '<defs>'-element. Dit verkleint de SVG niet, maar kan de prestaties van compressiealgoritmen verbeteren"
+  },
+  "svgo_removeViewBox": {
+    "message": "viewBox verwijderen"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Verwijdert het viewBox-attribuut als het overeenkomt met de hoogte en breedte"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Waardelijsten opschonen"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Rondt numerieke waarden in attributen af, zoals in viewBox, enable-background en points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Verlopen met één stop converteren"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Converteert <linearGradient>- en <radialGradient>-nodes die feitelijk een effen kleur zijn naar die kleur"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Stijl naar attributen converteren"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Converteert presentatieattributen in elementstijlen naar het equivalente XML-attribuut"
+  },
+  "svgo_prefixIds": {
+    "message": "Voorvoegsel voor ID's"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Voorziet element-ID's en klassenamen van een voorvoegsel met de opgegeven bestandsnaam. Standaard 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Afmetingen verwijderen"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Verwijdert de attributen width en height van het bovenste <svg>-element indien opgegeven, en vervangt ze door het viewBox-attribuut als dat ontbreekt"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Paden buiten het canvas verwijderen"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Verwijdert <path>-elementen die buiten een viewBox worden getekend"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Rasterafbeeldingen verwijderen"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Verwijdert inline JPEG's, PNG's en GIF's uit het document"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Script-elementen verwijderen"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Verwijdert <script>-elementen uit het document"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Style-elementen verwijderen"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Verwijdert <style>-elementen uit het document"
+  },
+  "svgo_removeXMLNS": {
+    "message": "XMLNS verwijderen"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Verwijdert het xmlns-attribuut van het bovenste <svg>-element in het document"
+  },
+  "svgo_reusePaths": {
+    "message": "Paden hergebruiken"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Maakt een definitie voor vergelijkbare paden en vervangt de <path>-elementen door <use>-elementen die naar één <path>-definitie verwijzen"
+  },
+  "zoom_in": {
+    "message": "Inzoomen"
+  },
+  "zoom_out": {
+    "message": "Uitzoomen"
+  },
+  "name": {
+    "message": "Naam"
+  },
+  "export_prefix_names": {
+    "message": "Voorvoegsel voor bestandsnamen"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Bijbehorende pictogramnamen vervangen door een genummerd voorvoegsel"
+  },
+  "settings_merge_label": {
+    "message": "Collecties met dezelfde bron-URL samenvoegen"
+  },
+  "settings_merge_tooltip": {
+    "message": "Collecties met identieke SVG's die dezelfde bron-URL delen automatisch samenvoegen"
+  },
+  "settings_importing": {
+    "message": "Importeren"
+  },
+  "settings_importing_desc": {
+    "message": "Standaardinstellingen voor het importeren van collecties."
+  },
+  "settings_collections_title": {
+    "message": "Collecties"
+  },
+  "settings_collections_desc": {
+    "message": "Instellingen en configuratieopties voor gegevens en collectiegeschiedenis"
+  },
+  "settings_reset_title": {
+    "message": "SVG Gobbler resetten"
+  },
+  "settings_reset_desc": {
+    "message": "Alle collecties en gegevens van SVG Gobbler uit de lokale opslag wissen. Hiermee wordt SVG Gobbler teruggezet naar de begintoestand"
+  },
+  "settings_reset_action": {
+    "message": "SVG Gobbler resetten"
+  },
+  "settings_export_data": {
+    "message": "Gegevens exporteren als JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "Alle collecties en gegevens van SVG Gobbler exporteren als JSON-bestand."
+  },
+  "settings_export_all_svg_title": {
+    "message": "SVG's exporteren als zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Alle gegevens uit alle collecties als SVG downloaden in een zipbestand."
+  },
+  "settings_export_all_svg_button": {
+    "message": "SVG's exporteren"
+  },
+  "onboarding_card_color": {
+    "message": "Moeite met het zien van witte SVG's? Wijzig de canvaskleur 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Wist je dat je hier SVG's kunt plakken?"
+  },
+  "paste_cue_desc": {
+    "message": "Voeg snel SVG's toe aan een collectie door ze rechtstreeks in de collectieweergave te plakken."
+  },
+  "paste_cue_action": {
+    "message": "Klaar"
+  },
+  "view_always_show_size": {
+    "message": "SVG-bestandsgroottes tonen"
+  },
+  "download_all": {
+    "message": "Alles downloaden"
+  },
+  "selected": {
+    "message": "geselecteerd"
+  },
+  "export_download_sprite": {
+    "message": "Downloaden"
+  },
+  "export_sprite_prefix": {
+    "message": "Voorvoegsel ID's"
+  },
+  "export_sprite_suffix": {
+    "message": "Achtervoegsel ID's"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Een voorvoegsel toevoegen aan de ID van elk pictogram"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Een achtervoegsel toevoegen aan de ID van elk pictogram"
+  },
+  "view_show_name": {
+    "message": "SVG-namen tonen"
+  },
+  "view_show_feature_notice": {
+    "message": "Nieuwe weergaven!"
+  },
+  "sidebar_feedback": {
+    "message": "Feedback sturen"
+  },
+  "feedback_email": {
+    "message": "E-mail"
+  },
+  "feedback_email_optional": {
+    "message": "(optioneel)"
+  },
+  "feedback_feedback": {
+    "message": "Feedback"
+  },
+  "feedback_email_optional_description": {
+    "message": "Als je een reactie van de ontwikkelaar wilt en vermeld wilt worden voor je feedback"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Alfabetisch: A tot Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Alfabetisch: Z tot A"
+  },
+  "settings_sort_collections_label": {
+    "message": "Collecties alfabetisch sorteren"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Collecties in de zijbalk automatisch alfabetisch sorteren bij elke start van SVG Gobbler"
+  },
+  "settings_export_title": {
+    "message": "Exporteren"
+  },
+  "settings_export__desc": {
+    "message": "Gegevens beheren en exporteren in verschillende formaten vanuit SVG Gobbler."
+  },
+  "edit_apply": {
+    "message": "Toepassen"
+  },
+  "edit_applied": {
+    "message": "Toegepast"
+  },
+  "edit_properties": {
+    "message": "Eigenschappen"
+  },
+  "edit_custom_name": {
+    "message": "Naam aangepaste eigenschap"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "De naam van de eigenschap die op het SVG-element wordt toegepast"
+  },
+  "edit_custom_value": {
+    "message": "Waarde aangepaste eigenschap"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "De waarde van de eigenschap die op het SVG-element wordt toegepast"
+  },
+  "edit_reset": {
+    "message": "Resetten"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Klasse"
+  },
+  "edit_style": {
+    "message": "Stijl"
+  },
+  "edit_height": {
+    "message": "Hoogte"
+  },
+  "edit_width": {
+    "message": "Breedte"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Vulling"
+  },
+  "edit_id_tooltip": {
+    "message": "De tekst die op de id-eigenschap van de geselecteerde SVG's wordt toegepast. Vervangt de bestaande id"
+  },
+  "edit_class_tooltip": {
+    "message": "De tekst die op de class-eigenschap van de geselecteerde SVG's wordt toegepast. Vervangt de bestaande class"
+  },
+  "edit_style_tooltip": {
+    "message": "De tekst die op de style-eigenschap van de geselecteerde SVG's wordt toegepast. Vervangt de bestaande style"
+  },
+  "edit_height_tooltip": {
+    "message": "De tekst die op de height-eigenschap van de geselecteerde SVG's wordt toegepast. Vervangt de bestaande height"
+  },
+  "edit_width_tooltip": {
+    "message": "De tekst die op de width-eigenschap van de geselecteerde SVG's wordt toegepast. Vervangt de bestaande width"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "De tekst die op de viewBox-eigenschap van de geselecteerde SVG's wordt toegepast. Vervangt de bestaande viewBox"
+  },
+  "edit_fill_tooltip": {
+    "message": "De tekst die op de fill-eigenschap van de geselecteerde SVG's wordt toegepast. Vervangt de bestaande fill"
+  },
+  "drop_files": {
+    "message": "Zet bestanden neer"
+  },
+  "to_upload": {
+    "message": "om te uploaden"
+  },
+  "launch_gobbler": {
+    "message": "SVG Gobbler starten"
+  },
+  "launch_gobbler_desc": {
+    "message": "Instellingen voor hoe de extensie wordt gestart"
+  },
+  "context_title": {
+    "message": "SVG Gobbler tonen in contextmenu"
+  },
+  "context_desc": {
+    "message": "Een optie tonen om de extensie te starten in het contextmenu bij rechtsklikken op de pagina"
+  },
+  "storage_warning_title": {
+    "message": "Opslag bijna vol"
+  },
+  "storage_warning_desc": {
+    "message": "Verwijder collecties om fouten te voorkomen."
+  },
+  "storage_error_title": {
+    "message": "Wijzigingen konden niet worden opgeslagen"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler kon niet naar de browseropslag schrijven. Je laatste wijziging kan verloren gaan wanneer de pagina opnieuw wordt geladen."
+  }
+}

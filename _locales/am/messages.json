@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "ስብስብ ከመሰረዝዎ በፊት የማረጋገጫ መገናኛ አሳይ"
+  },
+  "confirm_delete": {
+    "message": "ስብስብ መሰረዝን አረጋግጥ"
+  },
+  "copy_base64_uri": {
+    "message": "base64 URI ቅዳ"
+  },
+  "copy_uri": {
+    "message": "የውሂብ URI ቅዳ"
+  },
+  "you_sure": {
+    "message": "እርግጠኛ ነዎት ማስወገድ ይፈልጋሉ"
+  },
+  "undone": {
+    "message": "ይህ እርምጃ ሊቀለበስ አይችልም።"
+  },
+  "remove": {
+    "message": "አስወግድ"
+  },
+  "cancel": {
+    "message": "ይቅር"
+  },
+  "optimize": {
+    "message": "አመቻች"
+  },
+  "optimized": {
+    "message": "የተመቻቸ"
+  },
+  "empty_title": {
+    "message": "ምንም SVG አልተገኘም"
+  },
+  "empty_desc": {
+    "message": "ወደዚህ ስብስብ ለመስቀል SVGዎችን ይምረጡ ወይም ወደዚህ ቦታ ይጎትቱ"
+  },
+  "empty_action": {
+    "message": "SVGዎችን ስቀል"
+  },
+  "error_title": {
+    "message": "ውይ! ስህተት ተፈጥሯል"
+  },
+  "error_desc": {
+    "message": "ይህ ስህተት ሲከሰት ለማጋራት የሚመችዎትን ማንኛውንም ጠቃሚ ዝርዝር ወይም የምንጭ ገጽ URLዎችን ያቅርቡ፣ ስለዚህ ልናስተካክለው እንችላለን"
+  },
+  "error_action": {
+    "message": "አድስ"
+  },
+  "error_primary_action": {
+    "message": "ላክ"
+  },
+  "error_input_label": {
+    "message": "የስህተት ዝርዝሮች"
+  },
+  "feedback_title": {
+    "message": "በአጭሩ፣ SVG Gobbler ይጎድለዋል ብለው የሚያስቡት አንድ ባህሪ ምንድን ነው?"
+  },
+  "feedback_placeholder": {
+    "message": "SVG Gobbler ቢችል ደስ ይለኛል..."
+  },
+  "feedback_primary_action": {
+    "message": "አስገባ"
+  },
+  "feedback_secondary_action": {
+    "message": "ይቅር"
+  },
+  "no_results_title": {
+    "message": "የሚታዩ SVGዎች የሉም"
+  },
+  "no_results_desc": {
+    "message": "SVGዎችን ለማሳየት ማጣሪያዎን፣ ፍለጋዎን ወይም የእይታ ቅንብሮችዎን ለመቀየር ይሞክሩ"
+  },
+  "review_title": {
+    "message": "ለአጭር ግምገማ ጊዜ አለዎት?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler ነፃ እና ክፍት ምንጭ ነው። ሌሎች እንዲያገኙት በ5 ኮከቦች ያግዙ።"
+  },
+  "review_primary_action": {
+    "message": "ገምግም"
+  },
+  "review_secondary_action": {
+    "message": "አሰናብት"
+  },
+  "card_open": {
+    "message": "ክፈት"
+  },
+  "card_tooltip_cors": {
+    "message": "ይህ SVG በተሻጋሪ-መነሻ ሀብት ማጋራት (CORS) የተገደበ ስለሆነ በቀጥታ ከSVG Gobbler ሊስተካከል ወይም ወደ ውጭ ሊላክ አይችልም"
+  },
+  "card_onboarding_context": {
+    "message": "ለአውድ ምናሌ በቀኝ ጠቅ ያድርጉ"
+  },
+  "card_action_copy": {
+    "message": "ኦሪጅናሉን ቅዳ"
+  },
+  "card_action_copy_optimized": {
+    "message": "የተመቻቸውን ቅዳ"
+  },
+  "card_action_download": {
+    "message": "ኦሪጅናሉን አውርድ"
+  },
+  "card_action_duplicate": {
+    "message": "አባዛ"
+  },
+  "card_action_delete": {
+    "message": "ሰርዝ"
+  },
+  "card_action_original": {
+    "message": "ኦሪጅናል"
+  },
+  "card_action_optimized": {
+    "message": "የተመቻቸ"
+  },
+  "export_size": {
+    "message": "መጠን"
+  },
+  "export_quality": {
+    "message": "ጥራት"
+  },
+  "export_optimize_exports": {
+    "message": "ወደ ውጭ የሚላኩትን አመቻች"
+  },
+  "export_pretty": {
+    "message": "የተዋበ ውጤት"
+  },
+  "export_floating": {
+    "message": "የአስርዮሽ ትክክለኛነት"
+  },
+  "export_filename": {
+    "message": "የፋይል ስም"
+  },
+  "export_filetype": {
+    "message": "የፋይል አይነት"
+  },
+  "export_export_filename": {
+    "message": "የzip ፋይል ስም"
+  },
+  "export_filename_prefix": {
+    "message": "የፋይል ቅድመ ቅጥያ"
+  },
+  "export_prefix_tooltip": {
+    "message": "በእያንዳንዱ የፋይል ስም መጀመሪያ ላይ የሚታከለው ቅድመ ቅጥያ።"
+  },
+  "export_copy_clipboard": {
+    "message": "ወደ ቅንጥብ ሰሌዳ ቅዳ"
+  },
+  "export_copied": {
+    "message": "ተቀድቷል"
+  },
+  "export_download": {
+    "message": "አውርድ"
+  },
+  "export_files": {
+    "message": "ፋይሎች"
+  },
+  "export_export": {
+    "message": "ወደ ውጭ ላክ"
+  },
+  "export_settings": {
+    "message": "ቅንብሮች"
+  },
+  "main_copy": {
+    "message": "ቅዳ"
+  },
+  "main_copy_collection": {
+    "message": "ንጥሎችን ወደ ስብስብ ቅዳ"
+  },
+  "main_name": {
+    "message": "ስም"
+  },
+  "main_submit": {
+    "message": "አስገባ"
+  },
+  "main_cancel": {
+    "message": "ይቅር"
+  },
+  "main_delete": {
+    "message": "ሰርዝ"
+  },
+  "main_move": {
+    "message": "አንቀሳቅስ"
+  },
+  "main_move_collection": {
+    "message": "ንጥሎችን ወደ ስብስብ አንቀሳቅስ"
+  },
+  "main_showing": {
+    "message": "በማሳየት ላይ"
+  },
+  "main_of": {
+    "message": "ከ"
+  },
+  "main_results": {
+    "message": "ውጤቶች"
+  },
+  "main_select": {
+    "message": "ምረጥ"
+  },
+  "main_all": {
+    "message": "ሁሉንም"
+  },
+  "main_none": {
+    "message": "ምንም"
+  },
+  "main_load_more": {
+    "message": "ተጨማሪ ጫን"
+  },
+  "upload_upload": {
+    "message": "ስቀል"
+  },
+  "upload_file": {
+    "message": "ፋይል"
+  },
+  "upload_clipboard": {
+    "message": "ቅንጥብ ሰሌዳ"
+  },
+  "upload_upload_files": {
+    "message": "ፋይሎችን ስቀል"
+  },
+  "upload_drag_files": {
+    "message": "ወይም ጎትተው ይጣሉ"
+  },
+  "upload_file_limit": {
+    "message": "እስከ 10 ሜባ የሚደርሱ የSVG ፋይሎች"
+  },
+  "upload_item": {
+    "message": "ንጥል"
+  },
+  "upload_uploaded": {
+    "message": "ተሰቅሏል"
+  },
+  "upload_error": {
+    "message": "ልክ ያልሆነ SVG፣ ሕብረቁምፊውን እንደገና ያረጋግጡና እንደገና ይሞክሩ"
+  },
+  "details_optimize": {
+    "message": "አመቻች"
+  },
+  "details_format": {
+    "message": "ቅርጸት አስተካክል"
+  },
+  "details_live": {
+    "message": "ይህ የቀጥታ አርታዒ ነው፣ ኮዱን ለመቀየር ይሞክሩ"
+  },
+  "details_download": {
+    "message": "አውርድ"
+  },
+  "details_settings": {
+    "message": "ቅንብሮች"
+  },
+  "details_floating_tooltip": {
+    "message": "የአስርዮሽ ቁጥሮች ትክክለኛነት። ይህን ግቤት ለሚደግፍ ለእያንዳንዱ ተሰኪ ይተላለፋል።"
+  },
+  "details_plugin": {
+    "message": "ተሰኪዎች"
+  },
+  "details_set_default": {
+    "message": "እንደ ነባሪ አዘጋጅ"
+  },
+  "details_default": {
+    "message": "ነባሪ ቅንብሮች"
+  },
+  "details_svgo_default": {
+    "message": "የSVGO ነባሪ"
+  },
+  "details_deselect_all": {
+    "message": "ሁሉንም አትምረጥ"
+  },
+  "details_preview": {
+    "message": "ቅድመ እይታ"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "የውሂብ URI"
+  },
+  "details_svgr": {
+    "message": "የSVGR አማራጮች"
+  },
+  "details_component_name": {
+    "message": "የክፍለ አካል ስም"
+  },
+  "details_component_desc": {
+    "message": "ወደ ውጭ የሚላከው ክፍለ አካል ስም"
+  },
+  "details_dimensions": {
+    "message": "ልኬቶች"
+  },
+  "details_dimensions_desc": {
+    "message": "ከስር SVG መለያ የስፋት እና ቁመት አይነታዎችን አቆይ"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "ለስር SVG መለያ forward ref ያቅርቡ"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "ሁሉንም የSVG ኖዶች በአቢይ ሆሄ ያሻሽሉ እና react-native-svg ማስመጣቶች ያሉት የተወሰነ አብነት ይጠቀሙ። ሁሉም የማይደገፉ ኖዶች ይወገዳሉ።"
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "ለTypeScript የአይነት ፍቺዎችን ፍጠር"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "ወደ ውጭ የሚላከውን ክፍለ አካል በReact.memo ጠቅልል"
+  },
+  "details_background_color": {
+    "message": "የዳራ ቀለም"
+  },
+  "details_svgr_error": {
+    "message": "የSVGR ክፍለ አካልን በመፍጠር ላይ ስህተት"
+  },
+  "details_are_you_sure": {
+    "message": "እርግጠኛ ነዎት መውጣት ይፈልጋሉ? ለውጦችዎ ይጠፋሉ።"
+  },
+  "details_edit_svg": {
+    "message": "SVG አርትዕ"
+  },
+  "details_reset_changes": {
+    "message": "ለውጦችን ዳግም አስጀምር"
+  },
+  "details_save_changes": {
+    "message": "ለውጦችን አስቀምጥ"
+  },
+  "onboarding_title": {
+    "message": "መጀመር"
+  },
+  "onboarding_new": {
+    "message": "ምን አዲስ ነገር አለ"
+  },
+  "onboarding_version": {
+    "message": "ስሪት 5"
+  },
+  "onboarding_desc": {
+    "message": "በመሳሪያ አሞሌው ላይ ያለውን የቅጥያ አዶ ጠቅ በማድረግ ወይም በገጹ ላይ በቀኝ ጠቅ አድርገው የSVG Gobbler ምናሌ ንጥሉን በመምረጥ SVG Gobblerን ያስጀምሩ።"
+  },
+  "onboarding_launch": {
+    "message": "ይህን ገጽ Gobble አድርግ"
+  },
+  "onboarding_visit": {
+    "message": "GitHubን ይጎብኙ"
+  },
+  "settings_about": {
+    "message": "ስለ"
+  },
+  "settings_about_desc": {
+    "message": "ስለ SVG Gobbler ቅጥያ ትንሽ ታሪክ እና እንዴት መደገፍ እንደሚቻል።"
+  },
+  "settings_contribute": {
+    "message": "አስተዋጽዖ ያድርጉ"
+  },
+  "settings_contribute_desc": {
+    "message": "የSVG Gobbler ቅጥያ ክፍት ምንጭ ሲሆን"
+  },
+  "settings_contribute_desc_2": {
+    "message": "በGitHub ላይ ለአስተዋጽዖ ክፍት ነው"
+  },
+  "settings_bug": {
+    "message": "ሳንካ ሪፖርት አድርግ"
+  },
+  "settings_bug_desc": {
+    "message": "ሳንካ አጋጥሞዎታል ወይም የባህሪ ጥያቄ አለዎት?"
+  },
+  "settings_open_issue": {
+    "message": "በGitHub ላይ ጉዳይ ክፈት"
+  },
+  "settings_disclaimer": {
+    "message": "የኃላፊነት ማስተባበያ"
+  },
+  "settings_disclaimer_desc": {
+    "message": "ይህ ክፍት ምንጭ የአሳሽ ቅጥያ የተሠራው ለግል፣ ለትምህርታዊ ወይም ለሕጋዊ ሙያዊ አገልግሎት የSVG አዶዎችን ከድር ጣቢያዎች ማውረድን ለማመቻቸት ነው። ተጠቃሚዎች የአእምሯዊ ንብረት መብቶችን እንዲያከብሩ ይጠበቃል፣ እና ይህን መሳሪያ የቅጂ መብትን ለመጣስ ወይም ያለ ተገቢ ፈቃድ ለንግድ ዓላማዎች መጠቀም የለባቸውም።"
+  },
+  "settings_default_svgo": {
+    "message": "ነባሪ የSVGO ውቅር"
+  },
+  "settings_default_svgo_desc": {
+    "message": "SVG Gobbler ሲጀመር ጥቅም ላይ የሚውለው ነባሪ የSVGO ተሰኪ ውቅር።"
+  },
+  "settings_export": {
+    "message": "ወደ ውጭ ላክ"
+  },
+  "settings_export_desc": {
+    "message": "ለወደ ውጭ መላኪያ ፓነል የውቅር ቅንብሮች።"
+  },
+  "settings_general": {
+    "message": "አጠቃላይ"
+  },
+  "settings_general_desc": {
+    "message": "SVG Gobbler በአሳሽዎ ውስጥ እንዴት እንደሚሠራ ያብጁ። እነዚህ ቅንብሮች ለዚህ የአሳሽ መገለጫ ብቻ የተወሰኑ ናቸው።"
+  },
+  "settings_kbd": {
+    "message": "የቁልፍ ሰሌዳ አቋራጭ"
+  },
+  "settings_kbd_desc": {
+    "message": "SVG Gobblerን ለማስጀመር የአሁኑ አቋራጭ"
+  },
+  "settings_kbd_desc_2": {
+    "message": "ይህን አቋራጭ ለማርትዕ ወይም ለማስወገድ"
+  },
+  "settings_kbd_desc_3": {
+    "message": "የቅጥያ አቋራጮች ገጹን ይጎብኙ"
+  },
+  "settings_settings": {
+    "message": "ቅንብሮች"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "የሸራ ቀለም"
+  },
+  "topbar_canvas": {
+    "message": "የሸራ ቀለም ቀይር"
+  },
+  "topbar_upload": {
+    "message": "ስቀል"
+  },
+  "topbar_size": {
+    "message": "መጠን"
+  },
+  "topbar_sort_none": {
+    "message": "ምንም"
+  },
+  "topbar_sort_size_asc": {
+    "message": "የፋይል መጠን፦ ከትንሽ ወደ ትልቅ"
+  },
+  "topbar_sort_size_desc": {
+    "message": "የፋይል መጠን፦ ከትልቅ ወደ ትንሽ"
+  },
+  "topbar_sort": {
+    "message": "ደርድር"
+  },
+  "topbar_sort_last_asc": {
+    "message": "መጨረሻ የተስተካከለ፦ የቅርብ ጊዜ"
+  },
+  "topbar_sort_last_desc": {
+    "message": "መጨረሻ የተስተካከለ፦ በጣም የቆየ"
+  },
+  "topbar_color_tooltip": {
+    "message": "የቀለም ሁነታ"
+  },
+  "topbar_color": {
+    "message": "የቀለም ሁነታ ቀያይር"
+  },
+  "topbar_view": {
+    "message": "እይታ"
+  },
+  "topbar_hide_cors": {
+    "message": "በCORS የተገደቡትን ደብቅ"
+  },
+  "topbar_collection": {
+    "message": "ስብስብ"
+  },
+  "sidebar_create_new": {
+    "message": "አዲስ ስብስብ ፍጠር"
+  },
+  "sidebar_name": {
+    "message": "ስም"
+  },
+  "sidebar_upload_files": {
+    "message": "ፋይሎችን ስቀል"
+  },
+  "sidebar_drag_files": {
+    "message": "ወይም ጎትተው ይጣሉ"
+  },
+  "sidebar_file_limit": {
+    "message": "እስከ 10 ሜባ የሚደርሱ የSVG ፋይሎች"
+  },
+  "sidebar_item": {
+    "message": "ንጥል"
+  },
+  "sidebar_uploaded": {
+    "message": "ተሰቅሏል"
+  },
+  "sidebar_create_collection": {
+    "message": "ስብስብ ፍጠር"
+  },
+  "sidebar_cancel": {
+    "message": "ይቅር"
+  },
+  "sidebar_close": {
+    "message": "የጎን አሞሌን ዝጋ"
+  },
+  "sidebar_reset": {
+    "message": "አካባቢን ዳግም አስጀምር"
+  },
+  "sidebar_review": {
+    "message": "ግምገማ ይተዉ"
+  },
+  "sidebar_support": {
+    "message": "SVG Gobblerን ይደግፉ"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler ነፃ ነው"
+  },
+  "sidebar_open": {
+    "message": "ክፍት ምንጭ"
+  },
+  "sidebar_support_2": {
+    "message": "እና ሙሉ በሙሉ በአዎንታዊ መንፈስ ይሠራል። ችግር ካጋጠመዎት ወይም የጎደለ ተግባር ከፈለጉ፣ እባክዎ መጥፎ ግምገማ ከማስገባትዎ በፊት እንዲስተካከል ጉዳይ ይክፈቱ ወይም ወደ ross@rossmoody.com ኢሜይል ይላኩ።"
+  },
+  "sidebar_support_3": {
+    "message": "SVG Gobblerን እየተደሰቱበት ከሆነ፣ ሌሎች እንዲያገኙት ለማገዝ እባክዎ ግምገማ መተውን ያስቡበት።"
+  },
+  "sidebar_support_submit": {
+    "message": "ግምገማ አስገባ"
+  },
+  "sidebar_new_collection": {
+    "message": "አዲስ ስብስብ"
+  },
+  "sidebar_settings": {
+    "message": "ቅንብሮች"
+  },
+  "export_apply": {
+    "message": "ተግብር"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "አይነታዎችን አጽዳ"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "ከአይነታ እሴቶች አላስፈላጊ ባዶ ቦታዎችን ያስወግዳል። ይህ የአይነታ ቁልፎችን አይቀይርም፣ እንዲሁም ከማመቻቸት በኋላ እሴቱ ባዶ ቢሆን አያስወግዳቸውም።"
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "enable-backgroundን አጽዳ"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "በfilter አባል ውስጥ ጥቅም ላይ ካልዋለ በስተቀር የenable-background አይነታን ያስወግዳል"
+  },
+  "svgo_cleanupIDs": {
+    "message": "IDዎችን አጽዳ"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "ጥቅም ላይ ያልዋሉ IDዎችን ያስወግዳል፣ እና በሌሎች አባላት የሚጠቀሱ IDዎችን ያሳጥራል።"
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "የቁጥር እሴቶችን አጽዳ"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "የቁጥር እሴቶችን ያጠጋጋል፣ እና አሃዱ 'px' ሲሆን ነባሪ ስለሆነ ያስወግደዋል።"
+  },
+  "svgo_collapsGroups": {
+    "message": "ቡድኖችን ሰብስብ"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "ምንም የማይሠሩ ቡድኖችን አግኝቶ ያጠፋቸዋል፣ የቡድኖቹን ይዘት ግን ይጠብቃል።"
+  },
+  "svgo_convertColors": {
+    "message": "ቀለሞችን ቀይር"
+  },
+  "svgo_convertColors_desc": {
+    "message": "የቀለም ማጣቀሻዎችን ወደ አጭሩ ተመጣጣኝ ይቀይራል።"
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "ሞላላን ወደ ክብ ቀይር"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "እኩል ራዲየስ ያላቸውን ሞላላዎች ወደ ክቦች ይቀይራል።"
+  },
+  "svgo_convertPathData": {
+    "message": "የመንገድ ውሂብን ቀይር"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "በ<path>፣ <glyph> እና <missing-glyph> አባላት ውስጥ የሚገኙ የመንገድ ትዕዛዞችን አመቻች። የመንገድ ትዕዛዞች በd አይነታ ውስጥ ጥቅም ላይ የሚውሉ አገባቦች ሲሆኑ፣ እያንዳንዱ ቁምፊ መንገዶችን ለመሳል መመሪያን ይወክላል።"
+  },
+  "svgo_convertShapeToPath": {
+    "message": "ቅርጽን ወደ መንገድ ቀይር"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "መሠረታዊ ቅርጾችን ወደ <path> አባላት ቀይር።"
+  },
+  "svgo_convertTransform": {
+    "message": "ለውጥን (transform) ቀይር"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "በርካታ transformዎችን ወደ አንድ አዋህድ እና ማትሪክሶችን ወደ አጭር ተለዋጭ ስሞች ቀይር"
+  },
+  "svgo_inlineStyles": {
+    "message": "የመስመር ውስጥ ቅጦች"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "ከ<style> አባላት የሚገኙ ቅጦችን ወደ ተዛማጅ አባላት የstyle አይነታ ያዋህዳል"
+  },
+  "svgo_mergePaths": {
+    "message": "መንገዶችን አዋህድ"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "ተመሳሳይ አይነታዎች ካሏቸው በርካታ መንገዶችን ወደ አንድ ወይም ወደ <g> አባል ያዋህዳል"
+  },
+  "svgo_mergeStyles": {
+    "message": "ቅጦችን አዋህድ"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "በርካታ የstyle አባላትን ወደ አንድ ያዋህዳል"
+  },
+  "svgo_minifyStyles": {
+    "message": "ቅጦችን አሳንስ"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "<style> አባላትን በCSSO አሳንስ"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "የአባላት አይነታዎችን ወደ ቡድን አንቀሳቅስ"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "የአባላትን አይነታዎች ወደሚያቅፋቸው ቡድን አንቀሳቅስ"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "የቡድን አይነታዎችን ወደ አባላት አንቀሳቅስ"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "አንዳንድ የቡድን አይነታዎችን ወደ ውስጣዊ አባላቱ አንቀሳቅስ"
+  },
+  "svgo_removeComments": {
+    "message": "አስተያየቶችን አስወግድ"
+  },
+  "svgo_removeComments_desc": {
+    "message": "የXML አስተያየቶችን ከሰነዱ ያስወግዳል። የXML አስተያየቶች በ'<!--' እና '-->' አገባብ መካከል ያለ ይዘት ናቸው፣ እና አቀራረብን አይነኩም"
+  },
+  "svgo_removeDesc": {
+    "message": "መግለጫን አስወግድ"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "የ<desc> አባሉ ባዶ ከሆነ ወይም የአርታዒ ምንጭ መጠቀሻ ብቻ የያዘ መስሎ ከታየ የ<desc> አባሉን ከሰነዱ ያስወግዳል"
+  },
+  "svgo_removeDoctype": {
+    "message": "doctypeን አስወግድ"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "DOCTYPE በመባልም የሚታወቀውን የሰነድ አይነት ፍቺ ከsvg ያስወግዳል"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "የአርታዒ namespace ውሂብን አስወግድ"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "ከታዋቂ የቬክተር ማርትዕ ሶፍትዌሮች ጋር የተያያዙ ሁሉንም የXML namespaceዎች፣ አባላት እና አይነታዎች ያስወግዳል"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "ባዶ አይነታዎችን አስወግድ"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "ባዶ እሴት ያላቸውን አይነታዎች ያስወግዳል"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "ባዶ መያዣዎችን አስወግድ"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "በሰነዱ ውስጥ ልጆች ወይም ትርጉም ያላቸው አይነታዎች የሌሏቸውን የመያዣ አባላት አስወግድ"
+  },
+  "svgo_removeEmptyText": {
+    "message": "ባዶ ጽሑፍን አስወግድ"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "ትርጉም ያላቸው አይነታዎች የሌሏቸውን የጽሑፍ አባላት ያስወግዳል"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "የተደበቁ አባላትን አስወግድ"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "የተደበቁ ወይም የማይታዩ አባላትን ከሰነዱ አስወግድ። እነዚህ 0 ስፋት እና ቁመት የተገለጸላቸው አባላት ወይም በCSS ብቻ የተደበቁ አባላት ሊሆኑ ይችላሉ"
+  },
+  "svgo_removeMetadata": {
+    "message": "ሜታዳታን አስወግድ"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "የ<metadata> አባሉን ከሰነዱ ያስወግዳል። ሜታዳታ አቀራረብን አይነካም። ከማመቻቸት አንጻር እነዚህ ሁልጊዜ ደህንነቱ በተጠበቀ ሁኔታ ሊወገዱ ይችላሉ"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "ሊወረሱ የማይችሉ የቡድን አይነታዎችን አስወግድ"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "ሊወረሱ የማይችሉ የቡድን የአቀራረብ አይነታዎችን ከልጆች ያስወግዳል"
+  },
+  "svgo_removeTitle": {
+    "message": "ርዕስን አስወግድ"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "የ<title> አባሉን ከሰነዱ ያስወግዳል።"
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "ያልታወቁትን እና ነባሪዎችን አስወግድ"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "ያልታወቁ አባላትን እና አይነታዎችን፣ እንዲሁም ወደ ነባሪ እሴታቸው የተቀናበሩ አይነታዎችን ያስወግዳል"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "ጥቅም ላይ ያልዋሉ namespaceዎችን አስወግድ"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "ጥቅም ላይ ያልዋሉ የnamespace መግለጫዎችን ከሰነዱ ያስወግዳል"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "የማይጠቅሙ defsን አስወግድ"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "የሚጠቀስ ID የሌላቸውን የ<defs> አባል ልጆች ያስወግዳል።"
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "የማይጠቅሙ stroke እና fillን አስወግድ"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "የማይጠቅሙ የstroke እና fill አይነታዎችን ያስወግዳል"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "የXML መመሪያዎችን አስወግድ"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "የXML ማቀናበሪያ መመሪያዎችን አስወግድ"
+  },
+  "svgo_sortAttrs": {
+    "message": "አይነታዎችን ደርድር"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "በሰነዱ ውስጥ ባሉ ሁሉም አባላት ውስጥ ያሉ አይነታዎችን ይደረድራል። ይህ የSVGን መጠን አይቀንስም፣ ነገር ግን ተነባቢነትን ያሻሽላል እና የመጨመቂያ ስልተ-ቀመሮች በእሱ ላይ የሚሠሩበትን መንገድ ሊያሻሽል ይችላል"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "የdefs ልጆችን ደርድር"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "በ'<defs>' አባል ውስጥ ያሉ ሁሉንም ልጆች ይደረድራል። ይህ የSVGን መጠን አይቀንስም፣ ነገር ግን የመጨመቂያ ስልተ-ቀመሮች በእሱ ላይ የሚሠሩበትን መንገድ ሊያሻሽል ይችላል"
+  },
+  "svgo_removeViewBox": {
+    "message": "viewBoxን አስወግድ"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "ቁመት እና ስፋት ተመሳሳይ ሲሆኑ የviewBox አይነታን ያስወግዳል"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "የእሴቶች ዝርዝርን አጽዳ"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "እንደ viewBox፣ enable-background እና points ውስጥ እንደሚገኙት ባሉ አይነታዎች ውስጥ ያሉ የቁጥር እሴቶችን ያጠጋጋል"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "ባለ አንድ ማቆሚያ ቅልመቶችን ቀይር"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "በተግባር አንድ ወጥ ቀለም የሆኑትን የ<linearGradient> እና <radialGradient> ኖዶች ወደዚያ ቀለም ይቀይራል"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "ቅጥን ወደ አይነታዎች ቀይር"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "በአባል ቅጦች ውስጥ ያሉ የአቀራረብ አይነታዎችን ወደ ተመጣጣኝ የXML አይነታ ይቀይራል"
+  },
+  "svgo_prefixIds": {
+    "message": "ለIDዎች ቅድመ ቅጥያ አክል"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "ለአባል IDዎች እና ለclass ስሞች በተሰጠው የፋይል ስም ቅድመ ቅጥያ ያክላል። ነባሪው 'prefix__' ነው"
+  },
+  "svgo_removeDimensions": {
+    "message": "ልኬቶችን አስወግድ"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "ከተገለጹ የwidth እና height አይነታዎችን ከከፍተኛው <svg> አባል ያስወግዳል፣ እና viewBox አይነታ ከሌለ በእሱ ይተካቸዋል"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "ከሸራ ውጭ ያሉ መንገዶችን አስወግድ"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "ከviewBox ውጭ የተሳሉ <path> አባላትን ያስወግዳል"
+  },
+  "svgo_removeRasterImages": {
+    "message": "የራስተር ምስሎችን አስወግድ"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "የመስመር ውስጥ JPEG፣ PNG እና GIF ምስሎችን ከሰነዱ ያስወግዳል"
+  },
+  "svgo_removeScriptElement": {
+    "message": "የscript አባላትን አስወግድ"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "<script> አባላትን ከሰነዱ ያስወግዳል"
+  },
+  "svgo_removeStyleElement": {
+    "message": "የstyle አባላትን አስወግድ"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "<style> አባላትን ከሰነዱ ያስወግዳል"
+  },
+  "svgo_removeXMLNS": {
+    "message": "XMLNSን አስወግድ"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "በሰነዱ ውስጥ ካለው ከፍተኛው <svg> አባል የxmlns አይነታን ያስወግዳል"
+  },
+  "svgo_reusePaths": {
+    "message": "መንገዶችን እንደገና ተጠቀም"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "ለተመሳሳይ መንገዶች ፍቺ ይፈጥራል፣ እና <path> አባላትን አንድ የ<path> ፍቺን በሚጠቅሱ <use> አባላት ይተካል"
+  },
+  "zoom_in": {
+    "message": "አጉላ"
+  },
+  "zoom_out": {
+    "message": "አሳንስ"
+  },
+  "name": {
+    "message": "ስም"
+  },
+  "export_prefix_names": {
+    "message": "ለፋይል ስሞች ቅድመ ቅጥያ አክል"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "ተዛማጅ የአዶ ስሞችን በቁጥር ቅደም ተከተል ቅድመ ቅጥያ ተካ"
+  },
+  "settings_merge_label": {
+    "message": "ተመሳሳይ የምንጭ URL ያላቸውን ስብስቦች አዋህድ"
+  },
+  "settings_merge_tooltip": {
+    "message": "ተመሳሳይ የምንጭ URL የሚጋሩ ተመሳሳይ SVGዎች ያሏቸውን ስብስቦች በራስ-ሰር አዋህድ"
+  },
+  "settings_importing": {
+    "message": "ማስመጣት"
+  },
+  "settings_importing_desc": {
+    "message": "ስብስቦችን ለማስመጣት ነባሪ የውቅር ቅንብሮች።"
+  },
+  "settings_collections_title": {
+    "message": "ስብስቦች"
+  },
+  "settings_collections_desc": {
+    "message": "ለውሂብ እና ለስብስብ ታሪክ ቅንብሮች እና የውቅር አማራጮች"
+  },
+  "settings_reset_title": {
+    "message": "SVG Gobblerን ዳግም አስጀምር"
+  },
+  "settings_reset_desc": {
+    "message": "ከSVG Gobbler ጋር የተያያዙ ሁሉንም ስብስቦች እና ውሂብ ከአካባቢያዊ ማከማቻ አጽዳ። ይህ SVG Gobblerን ወደ መጀመሪያው ሁኔታ ይመልሰዋል"
+  },
+  "settings_reset_action": {
+    "message": "SVG Gobblerን ዳግም አስጀምር"
+  },
+  "settings_export_data": {
+    "message": "ውሂብን እንደ JSON ወደ ውጭ ላክ"
+  },
+  "settings_export_data_desc": {
+    "message": "ከSVG Gobbler ጋር የተያያዙ ሁሉንም ስብስቦች እና ውሂብ እንደ JSON ፋይል ወደ ውጭ ላክ።"
+  },
+  "settings_export_all_svg_title": {
+    "message": "SVGዎችን እንደ zip ወደ ውጭ ላክ"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "ከሁሉም ስብስቦች ሁሉንም ውሂብ እንደ SVG በzip ፋይል አውርድ።"
+  },
+  "settings_export_all_svg_button": {
+    "message": "SVGዎችን ወደ ውጭ ላክ"
+  },
+  "onboarding_card_color": {
+    "message": "ነጭ SVGዎችን ማየት ተቸግረዋል? የሸራውን ቀለም ይቀይሩ 🎨"
+  },
+  "paste_cue_title": {
+    "message": "SVGዎችን እዚህ መለጠፍ እንደሚችሉ ያውቃሉ?"
+  },
+  "paste_cue_desc": {
+    "message": "SVGዎችን በቀጥታ ወደ ስብስብ እይታው በመለጠፍ ወደ ማንኛውም ስብስብ በፍጥነት ያክሉ።"
+  },
+  "paste_cue_action": {
+    "message": "ተከናውኗል"
+  },
+  "view_always_show_size": {
+    "message": "የSVG ፋይል መጠኖችን አሳይ"
+  },
+  "download_all": {
+    "message": "ሁሉንም አውርድ"
+  },
+  "selected": {
+    "message": "ተመርጠዋል"
+  },
+  "export_download_sprite": {
+    "message": "አውርድ"
+  },
+  "export_sprite_prefix": {
+    "message": "የID ቅድመ ቅጥያዎች"
+  },
+  "export_sprite_suffix": {
+    "message": "የID ድኅረ ቅጥያዎች"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "ለእያንዳንዱ አዶ ID ቅድመ ቅጥያ አክል"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "ለእያንዳንዱ አዶ ID ድኅረ ቅጥያ አክል"
+  },
+  "view_show_name": {
+    "message": "የSVG ስሞችን አሳይ"
+  },
+  "view_show_feature_notice": {
+    "message": "አዲስ እይታዎች!"
+  },
+  "sidebar_feedback": {
+    "message": "ግብረመልስ ላክ"
+  },
+  "feedback_email": {
+    "message": "ኢሜይል"
+  },
+  "feedback_email_optional": {
+    "message": "(አማራጭ)"
+  },
+  "feedback_feedback": {
+    "message": "ግብረመልስ"
+  },
+  "feedback_email_optional_description": {
+    "message": "ከገንቢው ምላሽ እና ለግብረመልሱ እውቅና ከፈለጉ"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "በፊደል ቅደም ተከተል፦ ከA እስከ Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "በፊደል ቅደም ተከተል፦ ከZ እስከ A"
+  },
+  "settings_sort_collections_label": {
+    "message": "ስብስቦችን በፊደል ቅደም ተከተል ደርድር"
+  },
+  "settings_sort_collections_desc": {
+    "message": "SVG Gobbler በተጀመረ ቁጥር በጎን አሞሌው ውስጥ ያሉ ስብስቦችን በራስ-ሰር በፊደል ቅደም ተከተል ደርድር"
+  },
+  "settings_export_title": {
+    "message": "ወደ ውጭ ላክ"
+  },
+  "settings_export__desc": {
+    "message": "ከSVG Gobbler ውስጥ ሆነው ውሂብን በተለያዩ ቅርጸቶች ያስተዳድሩ እና ወደ ውጭ ይላኩ።"
+  },
+  "edit_apply": {
+    "message": "ተግብር"
+  },
+  "edit_applied": {
+    "message": "ተተግብሯል"
+  },
+  "edit_properties": {
+    "message": "ባሕሪያት"
+  },
+  "edit_custom_name": {
+    "message": "ብጁ የባሕሪ ስም"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "በSVG አባሉ ላይ የሚተገበረው ባሕሪ ስም"
+  },
+  "edit_custom_value": {
+    "message": "ብጁ የባሕሪ እሴት"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "በSVG አባሉ ላይ የሚተገበረው ባሕሪ እሴት"
+  },
+  "edit_reset": {
+    "message": "ዳግም አስጀምር"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "ክፍል (class)"
+  },
+  "edit_style": {
+    "message": "ቅጥ"
+  },
+  "edit_height": {
+    "message": "ቁመት"
+  },
+  "edit_width": {
+    "message": "ስፋት"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "ሙሌት"
+  },
+  "edit_id_tooltip": {
+    "message": "በተመረጡት SVGዎች የid ባሕሪ ላይ የሚተገበረው ሕብረቁምፊ። ያለውን id ይተካል"
+  },
+  "edit_class_tooltip": {
+    "message": "በተመረጡት SVGዎች የclass ባሕሪ ላይ የሚተገበረው ሕብረቁምፊ። ያለውን class ይተካል"
+  },
+  "edit_style_tooltip": {
+    "message": "በተመረጡት SVGዎች የstyle ባሕሪ ላይ የሚተገበረው ሕብረቁምፊ። ያለውን style ይተካል"
+  },
+  "edit_height_tooltip": {
+    "message": "በተመረጡት SVGዎች የheight ባሕሪ ላይ የሚተገበረው ሕብረቁምፊ። ያለውን height ይተካል"
+  },
+  "edit_width_tooltip": {
+    "message": "በተመረጡት SVGዎች የwidth ባሕሪ ላይ የሚተገበረው ሕብረቁምፊ። ያለውን width ይተካል"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "በተመረጡት SVGዎች የviewBox ባሕሪ ላይ የሚተገበረው ሕብረቁምፊ። ያለውን viewBox ይተካል"
+  },
+  "edit_fill_tooltip": {
+    "message": "በተመረጡት SVGዎች የfill ባሕሪ ላይ የሚተገበረው ሕብረቁምፊ። ያለውን fill ይተካል"
+  },
+  "drop_files": {
+    "message": "ፋይሎችን ይጣሉ"
+  },
+  "to_upload": {
+    "message": "ለመስቀል"
+  },
+  "launch_gobbler": {
+    "message": "SVG Gobblerን ማስጀመር"
+  },
+  "launch_gobbler_desc": {
+    "message": "ቅጥያው እንዴት እንደሚጀመር የሚገልጹ ቅንብሮች"
+  },
+  "context_title": {
+    "message": "SVG Gobblerን በአውድ ምናሌ ውስጥ አሳይ"
+  },
+  "context_desc": {
+    "message": "በገጹ ላይ በቀኝ ጠቅ ሲያደርጉ ቅጥያውን ለማስጀመር አማራጭን በአውድ ምናሌው ውስጥ አሳይ"
+  },
+  "storage_warning_title": {
+    "message": "ማከማቻው ሊሞላ ተቃርቧል"
+  },
+  "storage_warning_desc": {
+    "message": "ስህተቶችን ለመከላከል ስብስቦችን ይሰርዙ።"
+  },
+  "storage_error_title": {
+    "message": "ለውጦች ሊቀመጡ አልቻሉም"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler ወደ አሳሽ ማከማቻ መጻፍ አልቻለም። ገጹ እንደገና ሲጫን የቅርብ ጊዜ ለውጥዎ ሊጠፋ ይችላል።"
+  }
+}

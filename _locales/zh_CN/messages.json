@@ -113,6 +113,9 @@
   "card_action_copy": {
     "message": "复制到剪贴板"
   },
+  "card_action_copy_optimized": {
+    "message": "复制优化版本"
+  },
   "card_action_download": {
     "message": "下载"
   },
@@ -358,9 +361,6 @@
   },
   "onboarding_desc": {
     "message": "SVG Gobbler 是由"
-  },
-  "onboarding_desc_2": {
-    "message": "在阳光明媚的旧金山创建的开源浏览器扩展。为项目做贡献，分享您的功能想法或在 GitHub 上提交错误。"
   },
   "onboarding_launch": {
     "message": "启动 SVG Gobbler"
@@ -830,7 +830,6 @@
   "export_prefix_names_tooltip": {
     "message": "将添加到每个导出文件名的前缀。"
   },
-
   "settings_merge_label": {
     "message": "合并具有相同源 URL 的集合"
   },
@@ -893,6 +892,9 @@
   },
   "selected": {
     "message": "已选择"
+  },
+  "export_download_sprite": {
+    "message": "下载"
   },
   "export_sprite_prefix": {
     "message": "前缀 ID"

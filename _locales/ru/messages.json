@@ -113,6 +113,9 @@
   "card_action_copy": {
     "message": "Копировать в буфер"
   },
+  "card_action_copy_optimized": {
+    "message": "Копировать оптимизированный"
+  },
   "card_action_download": {
     "message": "Скачать"
   },
@@ -358,9 +361,6 @@
   },
   "onboarding_desc": {
     "message": "SVG Gobbler - это расширение для браузера с открытым исходным кодом, созданное"
-  },
-  "onboarding_desc_2": {
-    "message": "в солнечном Сан-Франциско. Внесите вклад в проект, поделитесь своими идеями для функций или сообщите об ошибках на GitHub."
   },
   "onboarding_launch": {
     "message": "Запустить SVG Gobbler"
@@ -892,6 +892,9 @@
   },
   "selected": {
     "message": "Выбрано"
+  },
+  "export_download_sprite": {
+    "message": "Скачать"
   },
   "export_sprite_prefix": {
     "message": "Префикс ID"

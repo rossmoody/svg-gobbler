@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Před smazáním kolekce zobrazit potvrzovací dialog"
+  },
+  "confirm_delete": {
+    "message": "Potvrzovat smazání kolekce"
+  },
+  "copy_base64_uri": {
+    "message": "Kopírovat base64 URI"
+  },
+  "copy_uri": {
+    "message": "Kopírovat data URI"
+  },
+  "you_sure": {
+    "message": "Opravdu chcete odstranit"
+  },
+  "undone": {
+    "message": "Tuto akci nelze vrátit zpět."
+  },
+  "remove": {
+    "message": "Odstranit"
+  },
+  "cancel": {
+    "message": "Zrušit"
+  },
+  "optimize": {
+    "message": "Optimalizovat"
+  },
+  "optimized": {
+    "message": "Optimalizováno"
+  },
+  "empty_title": {
+    "message": "Nebyla nalezena žádná SVG"
+  },
+  "empty_desc": {
+    "message": "Vyberte nebo přetáhněte SVG do této oblasti a nahrajte je do této kolekce"
+  },
+  "empty_action": {
+    "message": "Nahrát SVG"
+  },
+  "error_title": {
+    "message": "Jejda! Došlo k chybě"
+  },
+  "error_desc": {
+    "message": "Uveďte jakékoli užitečné podrobnosti nebo URL zdrojových stránek, které jste ochotni sdílet, kde k chybě došlo, abychom ji mohli opravit"
+  },
+  "error_action": {
+    "message": "Obnovit"
+  },
+  "error_primary_action": {
+    "message": "Odeslat"
+  },
+  "error_input_label": {
+    "message": "Podrobnosti o chybě"
+  },
+  "feedback_title": {
+    "message": "Rychlá otázka: jaká jedna funkce podle vás SVG Gobbleru chybí?"
+  },
+  "feedback_placeholder": {
+    "message": "Přál bych si, aby SVG Gobbler uměl..."
+  },
+  "feedback_primary_action": {
+    "message": "Odeslat"
+  },
+  "feedback_secondary_action": {
+    "message": "Zrušit"
+  },
+  "no_results_title": {
+    "message": "Žádná SVG k zobrazení"
+  },
+  "no_results_desc": {
+    "message": "Zkuste změnit filtr, vyhledávání nebo nastavení zobrazení, aby se SVG zobrazila"
+  },
+  "review_title": {
+    "message": "Máte chvilku na hodnocení?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler je zdarma a open source. Pomozte ostatním ho objevit hodnocením 5 hvězdičkami."
+  },
+  "review_primary_action": {
+    "message": "Ohodnotit"
+  },
+  "review_secondary_action": {
+    "message": "Zavřít"
+  },
+  "card_open": {
+    "message": "Otevřít"
+  },
+  "card_tooltip_cors": {
+    "message": "Toto SVG je omezeno sdílením zdrojů mezi různými původy (CORS) a nelze ho v SVG Gobbleru přímo upravit ani exportovat"
+  },
+  "card_onboarding_context": {
+    "message": "Kliknutím pravým tlačítkem otevřete kontextovou nabídku"
+  },
+  "card_action_copy": {
+    "message": "Kopírovat originál"
+  },
+  "card_action_copy_optimized": {
+    "message": "Kopírovat optimalizované"
+  },
+  "card_action_download": {
+    "message": "Stáhnout originál"
+  },
+  "card_action_duplicate": {
+    "message": "Duplikovat"
+  },
+  "card_action_delete": {
+    "message": "Smazat"
+  },
+  "card_action_original": {
+    "message": "Originál"
+  },
+  "card_action_optimized": {
+    "message": "Optimalizované"
+  },
+  "export_size": {
+    "message": "Velikost"
+  },
+  "export_quality": {
+    "message": "Kvalita"
+  },
+  "export_optimize_exports": {
+    "message": "Optimalizovat exporty"
+  },
+  "export_pretty": {
+    "message": "Formátovaný výstup"
+  },
+  "export_floating": {
+    "message": "Přesnost desetinných čísel"
+  },
+  "export_filename": {
+    "message": "Název souboru"
+  },
+  "export_filetype": {
+    "message": "Typ souboru"
+  },
+  "export_export_filename": {
+    "message": "Název souboru zip"
+  },
+  "export_filename_prefix": {
+    "message": "Předpona souboru"
+  },
+  "export_prefix_tooltip": {
+    "message": "Předpona, která bude přidána na začátek názvu každého souboru."
+  },
+  "export_copy_clipboard": {
+    "message": "Kopírovat do schránky"
+  },
+  "export_copied": {
+    "message": "Zkopírováno"
+  },
+  "export_download": {
+    "message": "Stáhnout"
+  },
+  "export_files": {
+    "message": "souborů"
+  },
+  "export_export": {
+    "message": "Exportovat"
+  },
+  "export_settings": {
+    "message": "Nastavení"
+  },
+  "main_copy": {
+    "message": "Kopírovat"
+  },
+  "main_copy_collection": {
+    "message": "Kopírovat položky do kolekce"
+  },
+  "main_name": {
+    "message": "Název"
+  },
+  "main_submit": {
+    "message": "Odeslat"
+  },
+  "main_cancel": {
+    "message": "Zrušit"
+  },
+  "main_delete": {
+    "message": "Smazat"
+  },
+  "main_move": {
+    "message": "Přesunout"
+  },
+  "main_move_collection": {
+    "message": "Přesunout položky do kolekce"
+  },
+  "main_showing": {
+    "message": "Zobrazeno"
+  },
+  "main_of": {
+    "message": "z"
+  },
+  "main_results": {
+    "message": "výsledků"
+  },
+  "main_select": {
+    "message": "Vybrat"
+  },
+  "main_all": {
+    "message": "vše"
+  },
+  "main_none": {
+    "message": "nic"
+  },
+  "main_load_more": {
+    "message": "Načíst další"
+  },
+  "upload_upload": {
+    "message": "Nahrát"
+  },
+  "upload_file": {
+    "message": "Soubor"
+  },
+  "upload_clipboard": {
+    "message": "Schránka"
+  },
+  "upload_upload_files": {
+    "message": "Nahrát soubory"
+  },
+  "upload_drag_files": {
+    "message": "nebo přetáhněte sem"
+  },
+  "upload_file_limit": {
+    "message": "Soubory SVG do 10 MB"
+  },
+  "upload_item": {
+    "message": "položka"
+  },
+  "upload_uploaded": {
+    "message": "nahráno"
+  },
+  "upload_error": {
+    "message": "Neplatné SVG, zkontrolujte řetězec a zkuste to znovu"
+  },
+  "details_optimize": {
+    "message": "Optimalizovat"
+  },
+  "details_format": {
+    "message": "Formátovat"
+  },
+  "details_live": {
+    "message": "Toto je živý editor, zkuste změnit kód"
+  },
+  "details_download": {
+    "message": "Stáhnout"
+  },
+  "details_settings": {
+    "message": "Nastavení"
+  },
+  "details_floating_tooltip": {
+    "message": "Přesnost desetinných čísel. Bude předána každému pluginu, který tento parametr podporuje."
+  },
+  "details_plugin": {
+    "message": "Pluginy"
+  },
+  "details_set_default": {
+    "message": "Nastavit jako výchozí"
+  },
+  "details_default": {
+    "message": "Výchozí nastavení"
+  },
+  "details_svgo_default": {
+    "message": "Výchozí SVGO"
+  },
+  "details_deselect_all": {
+    "message": "Zrušit výběr všech"
+  },
+  "details_preview": {
+    "message": "Náhled"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Data URI"
+  },
+  "details_svgr": {
+    "message": "Možnosti SVGR"
+  },
+  "details_component_name": {
+    "message": "Název komponenty"
+  },
+  "details_component_desc": {
+    "message": "Název exportované komponenty"
+  },
+  "details_dimensions": {
+    "message": "Rozměry"
+  },
+  "details_dimensions_desc": {
+    "message": "Zachovat atributy width a height z kořenové značky SVG"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Předat forward ref kořenové značce SVG"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Upravit všechny uzly SVG na velká písmena a použít specifickou šablonu s importy react-native-svg. Všechny nepodporované uzly budou odstraněny."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Generovat definice typů pro TypeScript"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Zabalit exportovanou komponentu do React.memo"
+  },
+  "details_background_color": {
+    "message": "Barva pozadí"
+  },
+  "details_svgr_error": {
+    "message": "Chyba při vytváření komponenty SVGR"
+  },
+  "details_are_you_sure": {
+    "message": "Opravdu chcete odejít? Vaše změny budou ztraceny."
+  },
+  "details_edit_svg": {
+    "message": "Upravit SVG"
+  },
+  "details_reset_changes": {
+    "message": "Zahodit změny"
+  },
+  "details_save_changes": {
+    "message": "Uložit změny"
+  },
+  "onboarding_title": {
+    "message": "Začínáme"
+  },
+  "onboarding_new": {
+    "message": "Co je nového"
+  },
+  "onboarding_version": {
+    "message": "Verze 5"
+  },
+  "onboarding_desc": {
+    "message": "Spusťte SVG Gobbler kliknutím na ikonu rozšíření na panelu nástrojů nebo kliknutím pravým tlačítkem na stránku a výběrem položky SVG Gobbler v nabídce."
+  },
+  "onboarding_launch": {
+    "message": "Zpracovat tuto stránku"
+  },
+  "onboarding_visit": {
+    "message": "Navštívit GitHub"
+  },
+  "settings_about": {
+    "message": "O rozšíření"
+  },
+  "settings_about_desc": {
+    "message": "Trocha historie rozšíření SVG Gobbler a jak ho podpořit."
+  },
+  "settings_contribute": {
+    "message": "Přispět"
+  },
+  "settings_contribute_desc": {
+    "message": "Rozšíření SVG Gobbler je open source a je k dispozici pro"
+  },
+  "settings_contribute_desc_2": {
+    "message": "příspěvky na GitHubu"
+  },
+  "settings_bug": {
+    "message": "Nahlásit chybu"
+  },
+  "settings_bug_desc": {
+    "message": "Narazili jste na chybu nebo máte návrh na novou funkci?"
+  },
+  "settings_open_issue": {
+    "message": "Založit issue na GitHubu"
+  },
+  "settings_disclaimer": {
+    "message": "Prohlášení o odpovědnosti"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Toto open source rozšíření prohlížeče bylo vytvořeno a je určeno k usnadnění stahování ikon SVG z webových stránek pro osobní, vzdělávací nebo legitimní profesní použití. Od uživatelů se očekává, že budou respektovat práva duševního vlastnictví a nebudou tento nástroj používat k porušování autorských práv ani ke komerčním účelům bez řádného oprávnění."
+  },
+  "settings_default_svgo": {
+    "message": "Výchozí konfigurace SVGO"
+  },
+  "settings_default_svgo_desc": {
+    "message": "Výchozí konfigurace pluginů SVGO, která se použije při spuštění SVG Gobbleru."
+  },
+  "settings_export": {
+    "message": "Export"
+  },
+  "settings_export_desc": {
+    "message": "Nastavení konfigurace panelu exportu."
+  },
+  "settings_general": {
+    "message": "Obecné"
+  },
+  "settings_general_desc": {
+    "message": "Přizpůsobte si, jak SVG Gobbler funguje ve vašem prohlížeči. Tato nastavení platí pouze pro tento profil prohlížeče."
+  },
+  "settings_kbd": {
+    "message": "Klávesová zkratka"
+  },
+  "settings_kbd_desc": {
+    "message": "Aktuální zkratka pro spuštění SVG Gobbleru je"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Chcete-li tuto zkratku upravit nebo odstranit"
+  },
+  "settings_kbd_desc_3": {
+    "message": "navštivte stránku se zkratkami rozšíření"
+  },
+  "settings_settings": {
+    "message": "Nastavení"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Barva plátna"
+  },
+  "topbar_canvas": {
+    "message": "Změnit barvu plátna"
+  },
+  "topbar_upload": {
+    "message": "Nahrát"
+  },
+  "topbar_size": {
+    "message": "Velikost"
+  },
+  "topbar_sort_none": {
+    "message": "Žádné"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Velikost souboru: od nejmenšího"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Velikost souboru: od největšího"
+  },
+  "topbar_sort": {
+    "message": "Řadit"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Poslední úprava: nejnovější"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Poslední úprava: nejstarší"
+  },
+  "topbar_color_tooltip": {
+    "message": "Barevný režim"
+  },
+  "topbar_color": {
+    "message": "Přepnout barevný režim"
+  },
+  "topbar_view": {
+    "message": "Zobrazení"
+  },
+  "topbar_hide_cors": {
+    "message": "Skrýt omezená CORS"
+  },
+  "topbar_collection": {
+    "message": "Kolekce"
+  },
+  "sidebar_create_new": {
+    "message": "Vytvořit novou kolekci"
+  },
+  "sidebar_name": {
+    "message": "Název"
+  },
+  "sidebar_upload_files": {
+    "message": "Nahrát soubory"
+  },
+  "sidebar_drag_files": {
+    "message": "nebo přetáhněte sem"
+  },
+  "sidebar_file_limit": {
+    "message": "Soubory SVG do 10 MB"
+  },
+  "sidebar_item": {
+    "message": "položka"
+  },
+  "sidebar_uploaded": {
+    "message": "nahráno"
+  },
+  "sidebar_create_collection": {
+    "message": "Vytvořit kolekci"
+  },
+  "sidebar_cancel": {
+    "message": "Zrušit"
+  },
+  "sidebar_close": {
+    "message": "Zavřít postranní panel"
+  },
+  "sidebar_reset": {
+    "message": "Resetovat prostředí"
+  },
+  "sidebar_review": {
+    "message": "Napsat hodnocení"
+  },
+  "sidebar_support": {
+    "message": "Podpořit SVG Gobbler"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler je zdarma"
+  },
+  "sidebar_open": {
+    "message": "open source"
+  },
+  "sidebar_support_2": {
+    "message": "a běží výhradně na pozitivní energii. Pokud máte problém nebo vám chybí nějaká funkce, založte prosím issue nebo napište na ross@rossmoody.com, abychom to mohli opravit, než napíšete špatné hodnocení."
+  },
+  "sidebar_support_3": {
+    "message": "Pokud vás SVG Gobbler baví, zvažte prosím napsání hodnocení, které pomůže ostatním ho objevit."
+  },
+  "sidebar_support_submit": {
+    "message": "Napsat hodnocení"
+  },
+  "sidebar_new_collection": {
+    "message": "Nová kolekce"
+  },
+  "sidebar_settings": {
+    "message": "Nastavení"
+  },
+  "export_apply": {
+    "message": "Použít"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Vyčistit atributy"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Odstraňuje nadbytečné mezery z hodnot atributů. Nemění klíče atributů ani je neodstraňuje, pokud hodnota po optimalizaci zůstane prázdná."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "Vyčistit enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Odstraňuje atribut enable-background, pokud není použit v prvku filter"
+  },
+  "svgo_cleanupIDs": {
+    "message": "Vyčistit ID"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Odstraňuje nepoužívaná ID a zkracuje ID, na která odkazují jiné prvky."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Vyčistit číselné hodnoty"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Zaokrouhluje číselné hodnoty a odstraňuje jednotku, pokud je 'px', protože ta je výchozí."
+  },
+  "svgo_collapsGroups": {
+    "message": "Sloučit skupiny"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Vyhledává skupiny, které ve skutečnosti nic nedělají, a zplošťuje je při zachování jejich obsahu."
+  },
+  "svgo_convertColors": {
+    "message": "Převést barvy"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Převádí odkazy na barvy na nejkratší ekvivalent."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Převést elipsu na kruh"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Převádí elipsy se stejnými poloměry na kruhy."
+  },
+  "svgo_convertPathData": {
+    "message": "Převést data cest"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Optimalizuje příkazy cest v prvcích <path>, <glyph> a <missing-glyph>. Příkazy cest jsou syntaxí používanou v atributu d, kde každý znak představuje instrukci pro kreslení cest."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Převést tvar na cestu"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Převádí základní tvary na prvky <path>."
+  },
+  "svgo_convertTransform": {
+    "message": "Převést transformace"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Slučuje více transformací do jedné a převádí matice na krátké aliasy"
+  },
+  "svgo_inlineStyles": {
+    "message": "Vložit styly do prvků"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Slučuje styly z prvků <style> do atributu style odpovídajících prvků"
+  },
+  "svgo_mergePaths": {
+    "message": "Sloučit cesty"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Slučuje více cest do jedné nebo do prvku <g>, pokud mají stejné atributy"
+  },
+  "svgo_mergeStyles": {
+    "message": "Sloučit styly"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Slučuje více prvků style do jednoho"
+  },
+  "svgo_minifyStyles": {
+    "message": "Minifikovat styly"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "Minifikuje prvky <style> pomocí CSSO"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Přesunout atributy prvků do skupiny"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Přesouvá atributy prvků do jejich nadřazené skupiny"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Přesunout atributy skupiny do prvků"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Přesouvá některé atributy skupiny do obsažených prvků"
+  },
+  "svgo_removeComments": {
+    "message": "Odstranit komentáře"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Odstraňuje z dokumentu komentáře XML. Komentáře XML jsou obsah mezi syntaxí '<!--' a '-->' a nemají vliv na vykreslování"
+  },
+  "svgo_removeDesc": {
+    "message": "Odstranit popis"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Odstraňuje z dokumentu prvek <desc>, pokud je prázdný nebo zřejmě obsahuje pouze informace o editoru"
+  },
+  "svgo_removeDoctype": {
+    "message": "Odstranit doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Odstraňuje ze SVG definici typu dokumentu, známou také jako DOCTYPE"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Odstranit data jmenných prostorů editorů"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Odstraňuje všechny jmenné prostory XML, prvky a atributy spojené s oblíbenými vektorovými editory"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Odstranit prázdné atributy"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Odstraňuje atributy s prázdnými hodnotami"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Odstranit prázdné kontejnery"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Odstraňuje z dokumentu kontejnerové prvky, které nemají potomky ani smysluplné atributy"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Odstranit prázdný text"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Odstraňuje textové prvky, které nemají smysluplné atributy"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Odstranit skryté prvky"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Odstraňuje z dokumentu skryté nebo neviditelné prvky. Může jít o prvky s nulovou šířkou a výškou nebo o prvky skryté pomocí CSS"
+  },
+  "svgo_removeMetadata": {
+    "message": "Odstranit metadata"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Odstraňuje z dokumentu prvek <metadata>. Metadata nemají vliv na vykreslování. Z hlediska optimalizace je lze vždy bezpečně odstranit"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Odstranit nedědičné atributy skupin"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Odstraňuje nedědičné prezentační atributy skupin z potomků"
+  },
+  "svgo_removeTitle": {
+    "message": "Odstranit titulek"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Odstraňuje z dokumentu prvek <title>."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Odstranit neznámé a výchozí hodnoty"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Odstraňuje neznámé prvky a atributy a také atributy nastavené na svou výchozí hodnotu"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Odstranit nepoužívané jmenné prostory"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Odstraňuje z dokumentu nepoužívané deklarace jmenných prostorů"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Odstranit zbytečné defs"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Odstraňuje potomky prvku <defs>, které nemají ID, na které by se dalo odkázat."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Odstranit zbytečné stroke a fill"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Odstraňuje zbytečné atributy stroke a fill"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "Odstranit instrukce XML"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Odstraňuje instrukce pro zpracování XML"
+  },
+  "svgo_sortAttrs": {
+    "message": "Seřadit atributy"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Seřadí atributy ve všech prvcích dokumentu. Nezmenšuje velikost SVG, ale zlepšuje čitelnost a může zlepšit účinnost kompresních algoritmů"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Seřadit potomky defs"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Seřadí všechny potomky prvku '<defs>'. Nezmenšuje velikost SVG, ale může zlepšit účinnost kompresních algoritmů"
+  },
+  "svgo_removeViewBox": {
+    "message": "Odstranit viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Odstraňuje atribut viewBox, pokud se výška a šířka shodují"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Vyčistit seznamy hodnot"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Zaokrouhluje číselné hodnoty v atributech, například ve viewBox, enable-background a points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Převést jednobodové přechody"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Převádí uzly <linearGradient> a <radialGradient>, které jsou ve skutečnosti jednolitou barvou, na tuto barvu"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Převést styly na atributy"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Převádí prezentační vlastnosti ve stylech prvků na ekvivalentní atributy XML"
+  },
+  "svgo_prefixIds": {
+    "message": "Přidat předponu k ID"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Přidává k ID prvků a názvům tříd předponu podle zadaného názvu souboru. Výchozí je 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Odstranit rozměry"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Odstraňuje atributy width a height z nejvyššího prvku <svg>, pokud jsou zadány, a nahrazuje je atributem viewBox, pokud chybí"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Odstranit cesty mimo plátno"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Odstraňuje prvky <path>, které jsou vykresleny mimo viewBox"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Odstranit rastrové obrázky"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Odstraňuje z dokumentu vložené obrázky JPEG, PNG a GIF"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Odstranit prvky script"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Odstraňuje z dokumentu prvky <script>"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Odstranit prvky style"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Odstraňuje z dokumentu prvky <style>"
+  },
+  "svgo_removeXMLNS": {
+    "message": "Odstranit XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Odstraňuje atribut xmlns z nejvyššího prvku <svg> v dokumentu"
+  },
+  "svgo_reusePaths": {
+    "message": "Znovu použít cesty"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Vytváří definici pro podobné cesty a nahrazuje prvky <path> prvky <use>, které odkazují na jedinou definici <path>"
+  },
+  "zoom_in": {
+    "message": "Přiblížit"
+  },
+  "zoom_out": {
+    "message": "Oddálit"
+  },
+  "name": {
+    "message": "Název"
+  },
+  "export_prefix_names": {
+    "message": "Předpona názvů souborů"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Nahradit přidružené názvy ikon číslovanou předponou"
+  },
+  "settings_merge_label": {
+    "message": "Sloučit kolekce se stejnou zdrojovou URL"
+  },
+  "settings_merge_tooltip": {
+    "message": "Automaticky slučovat kolekce se shodnými SVG, které sdílejí stejnou zdrojovou URL"
+  },
+  "settings_importing": {
+    "message": "Import"
+  },
+  "settings_importing_desc": {
+    "message": "Výchozí nastavení konfigurace pro import kolekcí."
+  },
+  "settings_collections_title": {
+    "message": "Kolekce"
+  },
+  "settings_collections_desc": {
+    "message": "Nastavení a možnosti konfigurace dat a historie kolekcí"
+  },
+  "settings_reset_title": {
+    "message": "Resetovat SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "Vymaže z místního úložiště všechny kolekce a data související se SVG Gobblerem. SVG Gobbler se tím vrátí do výchozího stavu"
+  },
+  "settings_reset_action": {
+    "message": "Resetovat SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "Exportovat data jako JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "Exportovat všechny kolekce a data související se SVG Gobblerem jako soubor JSON."
+  },
+  "settings_export_all_svg_title": {
+    "message": "Exportovat SVG jako zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Stáhnout všechna data jako SVG ze všech kolekcí v souboru zip."
+  },
+  "settings_export_all_svg_button": {
+    "message": "Exportovat SVG"
+  },
+  "onboarding_card_color": {
+    "message": "Nevidíte dobře bílá SVG? Změňte barvu plátna 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Věděli jste, že sem můžete SVG vložit?"
+  },
+  "paste_cue_desc": {
+    "message": "Rychle přidávejte SVG do libovolné kolekce jejich vložením přímo do zobrazení kolekce."
+  },
+  "paste_cue_action": {
+    "message": "Hotovo"
+  },
+  "view_always_show_size": {
+    "message": "Zobrazit velikosti souborů SVG"
+  },
+  "download_all": {
+    "message": "Stáhnout vše"
+  },
+  "selected": {
+    "message": "vybráno"
+  },
+  "export_download_sprite": {
+    "message": "Stáhnout"
+  },
+  "export_sprite_prefix": {
+    "message": "Předpona ID"
+  },
+  "export_sprite_suffix": {
+    "message": "Přípona ID"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Přidat předponu k ID každé ikony"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Přidat příponu k ID každé ikony"
+  },
+  "view_show_name": {
+    "message": "Zobrazit názvy SVG"
+  },
+  "view_show_feature_notice": {
+    "message": "Nová zobrazení!"
+  },
+  "sidebar_feedback": {
+    "message": "Odeslat zpětnou vazbu"
+  },
+  "feedback_email": {
+    "message": "E-mail"
+  },
+  "feedback_email_optional": {
+    "message": "(nepovinné)"
+  },
+  "feedback_feedback": {
+    "message": "Zpětná vazba"
+  },
+  "feedback_email_optional_description": {
+    "message": "Pokud chcete od vývojáře odpověď a uznání za zpětnou vazbu"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Abecedně: A až Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Abecedně: Z až A"
+  },
+  "settings_sort_collections_label": {
+    "message": "Řadit kolekce abecedně"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Při každém spuštění SVG Gobbleru automaticky seřadit kolekce v postranním panelu abecedně"
+  },
+  "settings_export_title": {
+    "message": "Export"
+  },
+  "settings_export__desc": {
+    "message": "Spravujte a exportujte data v různých formátech přímo ze SVG Gobbleru."
+  },
+  "edit_apply": {
+    "message": "Použít"
+  },
+  "edit_applied": {
+    "message": "Použito"
+  },
+  "edit_properties": {
+    "message": "Vlastnosti"
+  },
+  "edit_custom_name": {
+    "message": "Název vlastní vlastnosti"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "Název vlastnosti, která se použije na prvek SVG"
+  },
+  "edit_custom_value": {
+    "message": "Hodnota vlastní vlastnosti"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "Hodnota vlastnosti, která se použije na prvek SVG"
+  },
+  "edit_reset": {
+    "message": "Resetovat"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Třída"
+  },
+  "edit_style": {
+    "message": "Styl"
+  },
+  "edit_height": {
+    "message": "Výška"
+  },
+  "edit_width": {
+    "message": "Šířka"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Výplň"
+  },
+  "edit_id_tooltip": {
+    "message": "Řetězec, který se použije pro vlastnost id u vybraných SVG. Nahradí stávající id"
+  },
+  "edit_class_tooltip": {
+    "message": "Řetězec, který se použije pro vlastnost class u vybraných SVG. Nahradí stávající class"
+  },
+  "edit_style_tooltip": {
+    "message": "Řetězec, který se použije pro vlastnost style u vybraných SVG. Nahradí stávající style"
+  },
+  "edit_height_tooltip": {
+    "message": "Řetězec, který se použije pro vlastnost height u vybraných SVG. Nahradí stávající height"
+  },
+  "edit_width_tooltip": {
+    "message": "Řetězec, který se použije pro vlastnost width u vybraných SVG. Nahradí stávající width"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "Řetězec, který se použije pro vlastnost viewBox u vybraných SVG. Nahradí stávající viewBox"
+  },
+  "edit_fill_tooltip": {
+    "message": "Řetězec, který se použije pro vlastnost fill u vybraných SVG. Nahradí stávající fill"
+  },
+  "drop_files": {
+    "message": "Pusťte soubory"
+  },
+  "to_upload": {
+    "message": "pro nahrání"
+  },
+  "launch_gobbler": {
+    "message": "Spouštění SVG Gobbleru"
+  },
+  "launch_gobbler_desc": {
+    "message": "Nastavení způsobu spouštění rozšíření"
+  },
+  "context_title": {
+    "message": "Zobrazit SVG Gobbler v kontextové nabídce"
+  },
+  "context_desc": {
+    "message": "Zobrazit možnost spuštění rozšíření v kontextové nabídce při kliknutí pravým tlačítkem na stránku"
+  },
+  "storage_warning_title": {
+    "message": "Úložiště je téměř plné"
+  },
+  "storage_warning_desc": {
+    "message": "Smažte kolekce, abyste předešli chybám."
+  },
+  "storage_error_title": {
+    "message": "Změny se nepodařilo uložit"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler nemohl zapisovat do úložiště prohlížeče. Vaše poslední změna se může po opětovném načtení stránky ztratit."
+  }
+}
