@@ -1,6 +1,7 @@
 {
   "name": "server",
   "version": "1.0.0",
+  "packageManager": "pnpm@10.15.1",
   "description": "",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
