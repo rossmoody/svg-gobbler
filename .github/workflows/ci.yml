@@ -18,9 +18,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # pnpm's version comes from "packageManager" in package.json, which
+      # Dependabot also reads, so both resolve the lockfile the same way.
       - uses: pnpm/action-setup@v4
-        with:
-          version: 10
 
       - uses: actions/setup-node@v4
         with:
