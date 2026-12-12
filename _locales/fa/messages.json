@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "نمایش پنجره تأیید پیش از حذف یک مجموعه"
+  },
+  "confirm_delete": {
+    "message": "تأیید حذف مجموعه"
+  },
+  "copy_base64_uri": {
+    "message": "کپی URI از نوع base64"
+  },
+  "copy_uri": {
+    "message": "کپی data URI"
+  },
+  "you_sure": {
+    "message": "آیا مطمئن هستید که می‌خواهید حذف کنید"
+  },
+  "undone": {
+    "message": "این عمل قابل بازگشت نیست."
+  },
+  "remove": {
+    "message": "حذف"
+  },
+  "cancel": {
+    "message": "لغو"
+  },
+  "optimize": {
+    "message": "بهینه‌سازی"
+  },
+  "optimized": {
+    "message": "بهینه‌شده"
+  },
+  "empty_title": {
+    "message": "هیچ SVGای یافت نشد"
+  },
+  "empty_desc": {
+    "message": "SVGها را انتخاب کنید یا به این ناحیه بکشید تا در این مجموعه بارگذاری شوند"
+  },
+  "empty_action": {
+    "message": "بارگذاری SVG"
+  },
+  "error_title": {
+    "message": "اوه! خطایی رخ داد"
+  },
+  "error_desc": {
+    "message": "هر جزئیات مفید یا نشانی صفحه مبدأ را که هنگام بروز این خطا مایل به اشتراک‌گذاری آن هستید ارائه دهید تا بتوانیم آن را برطرف کنیم"
+  },
+  "error_action": {
+    "message": "بارگذاری مجدد"
+  },
+  "error_primary_action": {
+    "message": "ارسال"
+  },
+  "error_input_label": {
+    "message": "جزئیات خطا"
+  },
+  "feedback_title": {
+    "message": "خیلی کوتاه، به نظر شما SVG Gobbler چه قابلیتی کم دارد؟"
+  },
+  "feedback_placeholder": {
+    "message": "ای کاش SVG Gobbler می‌توانست..."
+  },
+  "feedback_primary_action": {
+    "message": "ارسال"
+  },
+  "feedback_secondary_action": {
+    "message": "لغو"
+  },
+  "no_results_title": {
+    "message": "SVGای برای نمایش وجود ندارد"
+  },
+  "no_results_desc": {
+    "message": "برای نمایش SVGها، فیلتر، جستجو یا تنظیمات نمایش را تغییر دهید"
+  },
+  "review_title": {
+    "message": "وقت یک نقد کوتاه است؟"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler رایگان و متن‌باز است. با دادن ۵ ستاره به دیگران کمک کنید آن را پیدا کنند."
+  },
+  "review_primary_action": {
+    "message": "ثبت نظر"
+  },
+  "review_secondary_action": {
+    "message": "بستن"
+  },
+  "card_open": {
+    "message": "باز کردن"
+  },
+  "card_tooltip_cors": {
+    "message": "این SVG به دلیل محدودیت اشتراک‌گذاری منابع بین‌مبدأ (CORS) قابل ویرایش یا خروجی گرفتن مستقیم از SVG Gobbler نیست"
+  },
+  "card_onboarding_context": {
+    "message": "برای منوی زمینه راست‌کلیک کنید"
+  },
+  "card_action_copy": {
+    "message": "کپی نسخه اصلی"
+  },
+  "card_action_copy_optimized": {
+    "message": "کپی نسخه بهینه‌شده"
+  },
+  "card_action_download": {
+    "message": "دانلود نسخه اصلی"
+  },
+  "card_action_duplicate": {
+    "message": "تکثیر"
+  },
+  "card_action_delete": {
+    "message": "حذف"
+  },
+  "card_action_original": {
+    "message": "اصلی"
+  },
+  "card_action_optimized": {
+    "message": "بهینه‌شده"
+  },
+  "export_size": {
+    "message": "اندازه"
+  },
+  "export_quality": {
+    "message": "کیفیت"
+  },
+  "export_optimize_exports": {
+    "message": "بهینه‌سازی خروجی‌ها"
+  },
+  "export_pretty": {
+    "message": "خروجی خوانا"
+  },
+  "export_floating": {
+    "message": "دقت اعشار"
+  },
+  "export_filename": {
+    "message": "نام فایل"
+  },
+  "export_filetype": {
+    "message": "نوع فایل"
+  },
+  "export_export_filename": {
+    "message": "نام فایل zip"
+  },
+  "export_filename_prefix": {
+    "message": "پیشوند فایل"
+  },
+  "export_prefix_tooltip": {
+    "message": "پیشوندی که به ابتدای نام هر فایل افزوده می‌شود."
+  },
+  "export_copy_clipboard": {
+    "message": "کپی در کلیپ‌بورد"
+  },
+  "export_copied": {
+    "message": "کپی شد"
+  },
+  "export_download": {
+    "message": "دانلود"
+  },
+  "export_files": {
+    "message": "فایل"
+  },
+  "export_export": {
+    "message": "خروجی گرفتن"
+  },
+  "export_settings": {
+    "message": "تنظیمات"
+  },
+  "main_copy": {
+    "message": "کپی"
+  },
+  "main_copy_collection": {
+    "message": "کپی موارد به مجموعه"
+  },
+  "main_name": {
+    "message": "نام"
+  },
+  "main_submit": {
+    "message": "ثبت"
+  },
+  "main_cancel": {
+    "message": "لغو"
+  },
+  "main_delete": {
+    "message": "حذف"
+  },
+  "main_move": {
+    "message": "انتقال"
+  },
+  "main_move_collection": {
+    "message": "انتقال موارد به مجموعه"
+  },
+  "main_showing": {
+    "message": "نمایش"
+  },
+  "main_of": {
+    "message": "از"
+  },
+  "main_results": {
+    "message": "نتیجه"
+  },
+  "main_select": {
+    "message": "انتخاب"
+  },
+  "main_all": {
+    "message": "همه"
+  },
+  "main_none": {
+    "message": "هیچ‌کدام"
+  },
+  "main_load_more": {
+    "message": "بارگذاری بیشتر"
+  },
+  "upload_upload": {
+    "message": "بارگذاری"
+  },
+  "upload_file": {
+    "message": "فایل"
+  },
+  "upload_clipboard": {
+    "message": "کلیپ‌بورد"
+  },
+  "upload_upload_files": {
+    "message": "بارگذاری فایل‌ها"
+  },
+  "upload_drag_files": {
+    "message": "یا بکشید و رها کنید"
+  },
+  "upload_file_limit": {
+    "message": "فایل‌های SVG تا ۱۰ مگابایت"
+  },
+  "upload_item": {
+    "message": "مورد"
+  },
+  "upload_uploaded": {
+    "message": "بارگذاری شد"
+  },
+  "upload_error": {
+    "message": "SVG نامعتبر است، متن را بررسی کرده و دوباره تلاش کنید"
+  },
+  "details_optimize": {
+    "message": "بهینه‌سازی"
+  },
+  "details_format": {
+    "message": "قالب‌بندی"
+  },
+  "details_live": {
+    "message": "این یک ویرایشگر زنده است، کد را تغییر دهید"
+  },
+  "details_download": {
+    "message": "دانلود"
+  },
+  "details_settings": {
+    "message": "تنظیمات"
+  },
+  "details_floating_tooltip": {
+    "message": "دقت اعداد اعشاری. به هر افزونه‌ای که از این پارامتر پشتیبانی کند ارسال می‌شود."
+  },
+  "details_plugin": {
+    "message": "افزونه‌ها"
+  },
+  "details_set_default": {
+    "message": "تنظیم به‌عنوان پیش‌فرض"
+  },
+  "details_default": {
+    "message": "تنظیمات پیش‌فرض"
+  },
+  "details_svgo_default": {
+    "message": "پیش‌فرض SVGO"
+  },
+  "details_deselect_all": {
+    "message": "لغو انتخاب همه"
+  },
+  "details_preview": {
+    "message": "پیش‌نمایش"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Data URI"
+  },
+  "details_svgr": {
+    "message": "گزینه‌های SVGR"
+  },
+  "details_component_name": {
+    "message": "نام کامپوننت"
+  },
+  "details_component_desc": {
+    "message": "نام کامپوننت خروجی"
+  },
+  "details_dimensions": {
+    "message": "ابعاد"
+  },
+  "details_dimensions_desc": {
+    "message": "حفظ ویژگی‌های width و height در تگ ریشه SVG"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "ارائه یک forward ref به تگ ریشه SVG"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "همه گره‌های SVG را با حروف بزرگ تغییر می‌دهد و از قالبی ویژه با importهای react-native-svg استفاده می‌کند. همه گره‌های پشتیبانی‌نشده حذف می‌شوند."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "ایجاد تعاریف نوع برای TypeScript"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "قرار دادن کامپوننت خروجی درون React.memo"
+  },
+  "details_background_color": {
+    "message": "رنگ پس‌زمینه"
+  },
+  "details_svgr_error": {
+    "message": "خطا در ایجاد کامپوننت SVGR"
+  },
+  "details_are_you_sure": {
+    "message": "آیا مطمئن هستید که می‌خواهید خارج شوید؟ تغییرات شما از بین خواهد رفت."
+  },
+  "details_edit_svg": {
+    "message": "ویرایش SVG"
+  },
+  "details_reset_changes": {
+    "message": "بازنشانی تغییرات"
+  },
+  "details_save_changes": {
+    "message": "ذخیره تغییرات"
+  },
+  "onboarding_title": {
+    "message": "شروع به کار"
+  },
+  "onboarding_new": {
+    "message": "چه چیزهایی جدید است"
+  },
+  "onboarding_version": {
+    "message": "نسخه ۵"
+  },
+  "onboarding_desc": {
+    "message": "SVG Gobbler را با کلیک روی نماد افزونه در نوار ابزار، یا با راست‌کلیک روی صفحه و انتخاب گزینه SVG Gobbler از منو اجرا کنید."
+  },
+  "onboarding_launch": {
+    "message": "جمع‌آوری SVGهای این صفحه"
+  },
+  "onboarding_visit": {
+    "message": "مشاهده GitHub"
+  },
+  "settings_about": {
+    "message": "درباره"
+  },
+  "settings_about_desc": {
+    "message": "کمی از تاریخچه افزونه SVG Gobbler و روش‌های حمایت از آن."
+  },
+  "settings_contribute": {
+    "message": "مشارکت"
+  },
+  "settings_contribute_desc": {
+    "message": "افزونه SVG Gobbler متن‌باز است و برای"
+  },
+  "settings_contribute_desc_2": {
+    "message": "مشارکت در GitHub در دسترس است"
+  },
+  "settings_bug": {
+    "message": "گزارش اشکال"
+  },
+  "settings_bug_desc": {
+    "message": "با اشکالی روبه‌رو شده‌اید یا درخواست قابلیتی دارید؟"
+  },
+  "settings_open_issue": {
+    "message": "ثبت issue در GitHub"
+  },
+  "settings_disclaimer": {
+    "message": "سلب مسئولیت"
+  },
+  "settings_disclaimer_desc": {
+    "message": "این افزونه مرورگر متن‌باز برای تسهیل دانلود نمادهای SVG از وب‌سایت‌ها به منظور استفاده شخصی، آموزشی یا حرفه‌ای مشروع ساخته شده است. از کاربران انتظار می‌رود به حقوق مالکیت فکری احترام بگذارند و از این ابزار برای نقض حق نشر یا اهداف تجاری بدون مجوز مناسب استفاده نکنند."
+  },
+  "settings_default_svgo": {
+    "message": "پیکربندی پیش‌فرض SVGO"
+  },
+  "settings_default_svgo_desc": {
+    "message": "پیکربندی پیش‌فرض افزونه‌های SVGO که هنگام اجرای SVG Gobbler استفاده می‌شود."
+  },
+  "settings_export": {
+    "message": "خروجی"
+  },
+  "settings_export_desc": {
+    "message": "تنظیمات پیکربندی برای پنل خروجی."
+  },
+  "settings_general": {
+    "message": "عمومی"
+  },
+  "settings_general_desc": {
+    "message": "نحوه کار SVG Gobbler را در مرورگر خود سفارشی کنید. این تنظیمات مختص همین نمایه مرورگر است."
+  },
+  "settings_kbd": {
+    "message": "میان‌بر صفحه‌کلید"
+  },
+  "settings_kbd_desc": {
+    "message": "میان‌بر فعلی برای اجرای SVG Gobbler:"
+  },
+  "settings_kbd_desc_2": {
+    "message": "برای ویرایش یا حذف این میان‌بر"
+  },
+  "settings_kbd_desc_3": {
+    "message": "به صفحه میان‌برهای افزونه بروید"
+  },
+  "settings_settings": {
+    "message": "تنظیمات"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "رنگ بوم"
+  },
+  "topbar_canvas": {
+    "message": "تغییر رنگ بوم"
+  },
+  "topbar_upload": {
+    "message": "بارگذاری"
+  },
+  "topbar_size": {
+    "message": "اندازه"
+  },
+  "topbar_sort_none": {
+    "message": "هیچ‌کدام"
+  },
+  "topbar_sort_size_asc": {
+    "message": "اندازه فایل: کم به زیاد"
+  },
+  "topbar_sort_size_desc": {
+    "message": "اندازه فایل: زیاد به کم"
+  },
+  "topbar_sort": {
+    "message": "مرتب‌سازی"
+  },
+  "topbar_sort_last_asc": {
+    "message": "آخرین ویرایش: جدیدترین"
+  },
+  "topbar_sort_last_desc": {
+    "message": "آخرین ویرایش: قدیمی‌ترین"
+  },
+  "topbar_color_tooltip": {
+    "message": "حالت رنگ"
+  },
+  "topbar_color": {
+    "message": "تغییر حالت رنگ"
+  },
+  "topbar_view": {
+    "message": "نما"
+  },
+  "topbar_hide_cors": {
+    "message": "پنهان کردن موارد دارای محدودیت CORS"
+  },
+  "topbar_collection": {
+    "message": "مجموعه"
+  },
+  "sidebar_create_new": {
+    "message": "ایجاد مجموعه جدید"
+  },
+  "sidebar_name": {
+    "message": "نام"
+  },
+  "sidebar_upload_files": {
+    "message": "بارگذاری فایل‌ها"
+  },
+  "sidebar_drag_files": {
+    "message": "یا بکشید و رها کنید"
+  },
+  "sidebar_file_limit": {
+    "message": "فایل‌های SVG تا ۱۰ مگابایت"
+  },
+  "sidebar_item": {
+    "message": "مورد"
+  },
+  "sidebar_uploaded": {
+    "message": "بارگذاری شد"
+  },
+  "sidebar_create_collection": {
+    "message": "ایجاد مجموعه"
+  },
+  "sidebar_cancel": {
+    "message": "لغو"
+  },
+  "sidebar_close": {
+    "message": "بستن نوار کناری"
+  },
+  "sidebar_reset": {
+    "message": "بازنشانی محیط"
+  },
+  "sidebar_review": {
+    "message": "ثبت نظر"
+  },
+  "sidebar_support": {
+    "message": "حمایت از SVG Gobbler"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler رایگان و"
+  },
+  "sidebar_open": {
+    "message": "متن‌باز است"
+  },
+  "sidebar_support_2": {
+    "message": "و تماماً با انرژی مثبت کار می‌کند. اگر با مشکلی روبه‌رو هستید یا قابلیتی را کم دارید، لطفاً پیش از ثبت نقد منفی، یک issue ثبت کنید یا به ross@rossmoody.com ایمیل بزنید تا برطرف شود."
+  },
+  "sidebar_support_3": {
+    "message": "اگر از SVG Gobbler لذت می‌برید، لطفاً با ثبت نظر به دیگران کمک کنید آن را پیدا کنند."
+  },
+  "sidebar_support_submit": {
+    "message": "ثبت نظر"
+  },
+  "sidebar_new_collection": {
+    "message": "مجموعه جدید"
+  },
+  "sidebar_settings": {
+    "message": "تنظیمات"
+  },
+  "export_apply": {
+    "message": "اعمال"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "پاک‌سازی ویژگی‌ها"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "فاصله‌های اضافی را از مقادیر ویژگی‌ها حذف می‌کند. این کار کلیدهای ویژگی را تغییر نمی‌دهد و اگر مقدار پس از بهینه‌سازی خالی شود، آن‌ها را حذف نمی‌کند."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "پاک‌سازی enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "ویژگی enable-background را حذف می‌کند، مگر اینکه در یک عنصر filter استفاده شده باشد"
+  },
+  "svgo_cleanupIDs": {
+    "message": "پاک‌سازی شناسه‌ها"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "شناسه‌های استفاده‌نشده را حذف و شناسه‌هایی را که عناصر دیگر به آن‌ها ارجاع می‌دهند کوتاه می‌کند."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "پاک‌سازی مقادیر عددی"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "مقادیر عددی را گرد می‌کند و اگر واحد 'px' باشد، چون پیش‌فرض است، آن را حذف می‌کند."
+  },
+  "svgo_collapsGroups": {
+    "message": "ادغام گروه‌ها"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "گروه‌هایی را که عملاً کاری انجام نمی‌دهند پیدا کرده و با حفظ محتوایشان آن‌ها را مسطح می‌کند."
+  },
+  "svgo_convertColors": {
+    "message": "تبدیل رنگ‌ها"
+  },
+  "svgo_convertColors_desc": {
+    "message": "ارجاع‌های رنگ را به کوتاه‌ترین معادل تبدیل می‌کند."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "تبدیل بیضی به دایره"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "بیضی‌هایی با شعاع‌های برابر را به دایره تبدیل می‌کند."
+  },
+  "svgo_convertPathData": {
+    "message": "تبدیل داده‌های مسیر"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "دستورات مسیر موجود در عناصر <path>، <glyph> و <missing-glyph> را بهینه می‌کند. دستورات مسیر نحوی هستند که در ویژگی d استفاده می‌شود و هر نویسه نشان‌دهنده دستوری برای رسم مسیر است."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "تبدیل شکل به مسیر"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "شکل‌های پایه را به عناصر <path> تبدیل می‌کند."
+  },
+  "svgo_convertTransform": {
+    "message": "تبدیل transform"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "چند transform را در یکی ادغام کرده و ماتریس‌ها را به نام‌های مستعار کوتاه تبدیل می‌کند"
+  },
+  "svgo_inlineStyles": {
+    "message": "درون‌خطی کردن استایل‌ها"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "استایل‌های عناصر <style> را با ویژگی style عناصر منطبق ادغام می‌کند"
+  },
+  "svgo_mergePaths": {
+    "message": "ادغام مسیرها"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "چند مسیر را در صورت داشتن ویژگی‌های یکسان در یک مسیر یا در یک عنصر <g> ادغام می‌کند"
+  },
+  "svgo_mergeStyles": {
+    "message": "ادغام استایل‌ها"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "چند عنصر style را در یکی ادغام می‌کند"
+  },
+  "svgo_minifyStyles": {
+    "message": "کوچک‌سازی استایل‌ها"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "عناصر <style> را با CSSO کوچک‌سازی می‌کند"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "انتقال ویژگی‌های عناصر به گروه"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "ویژگی‌های عناصر را به گروه دربرگیرنده آن‌ها منتقل می‌کند"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "انتقال ویژگی‌های گروه به عناصر"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "برخی ویژگی‌های گروه را به عناصر درون آن منتقل می‌کند"
+  },
+  "svgo_removeComments": {
+    "message": "حذف توضیحات"
+  },
+  "svgo_removeComments_desc": {
+    "message": "توضیحات XML را از سند حذف می‌کند. توضیحات XML محتوای بین نحو '<!--' و '-->' هستند و بر رندر تأثیری ندارند"
+  },
+  "svgo_removeDesc": {
+    "message": "حذف شرح"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "عنصر <desc> را در صورتی که خالی باشد یا ظاهراً فقط حاوی اطلاعات ویرایشگر باشد، از سند حذف می‌کند"
+  },
+  "svgo_removeDoctype": {
+    "message": "حذف doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "تعریف نوع سند، معروف به DOCTYPE، را از SVG حذف می‌کند"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "حذف داده‌های فضای نام ویرایشگر"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "همه فضاهای نام XML، عناصر و ویژگی‌های مرتبط با نرم‌افزارهای محبوب ویرایش برداری را حذف می‌کند"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "حذف ویژگی‌های خالی"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "ویژگی‌هایی با مقدار خالی را حذف می‌کند"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "حذف نگهدارنده‌های خالی"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "عناصر نگهدارنده‌ای را که فرزند یا ویژگی معناداری ندارند از سند حذف می‌کند"
+  },
+  "svgo_removeEmptyText": {
+    "message": "حذف متن خالی"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "عناصر متنی را که ویژگی معناداری ندارند حذف می‌کند"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "حذف عناصر پنهان"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "عناصر پنهان یا نامرئی را از سند حذف می‌کند. این‌ها می‌توانند عناصری با عرض و ارتفاع ۰ یا عناصری باشند که فقط با CSS پنهان شده‌اند"
+  },
+  "svgo_removeMetadata": {
+    "message": "حذف فراداده"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "عنصر <metadata> را از سند حذف می‌کند. فراداده بر رندر تأثیری ندارد. از دیدگاه بهینه‌سازی، همیشه می‌توان آن را با خیال راحت حذف کرد"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "حذف ویژگی‌های غیرقابل‌ارث گروه"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "ویژگی‌های نمایشی غیرقابل‌ارث گروه را از فرزندان حذف می‌کند"
+  },
+  "svgo_removeTitle": {
+    "message": "حذف عنوان"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "عنصر <title> را از سند حذف می‌کند."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "حذف موارد ناشناخته و پیش‌فرض"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "عناصر و ویژگی‌های ناشناخته و همچنین ویژگی‌هایی را که روی مقدار پیش‌فرض خود تنظیم شده‌اند حذف می‌کند"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "حذف فضاهای نام استفاده‌نشده"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "اعلان‌های فضای نام استفاده‌نشده را از سند حذف می‌کند"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "حذف defs بی‌مصرف"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "فرزندان عنصر <defs> را که شناسه‌ای برای ارجاع ندارند حذف می‌کند."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "حذف stroke و fill بی‌مصرف"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "ویژگی‌های stroke و fill بی‌مصرف را حذف می‌کند"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "حذف دستورالعمل‌های XML"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "دستورالعمل‌های پردازشی XML را حذف می‌کند"
+  },
+  "svgo_sortAttrs": {
+    "message": "مرتب‌سازی ویژگی‌ها"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "ویژگی‌های همه عناصر سند را مرتب می‌کند. این کار اندازه SVG را کاهش نمی‌دهد، اما خوانایی را بهبود می‌بخشد و ممکن است عملکرد الگوریتم‌های فشرده‌سازی را بهتر کند"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "مرتب‌سازی فرزندان defs"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "همه فرزندان عنصر '<defs>' را مرتب می‌کند. این کار اندازه SVG را کاهش نمی‌دهد، اما ممکن است عملکرد الگوریتم‌های فشرده‌سازی را بهتر کند"
+  },
+  "svgo_removeViewBox": {
+    "message": "حذف viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "ویژگی viewBox را هنگامی که ارتفاع و عرض یکسان باشند حذف می‌کند"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "پاک‌سازی فهرست مقادیر"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "مقادیر عددی در ویژگی‌هایی مانند viewBox، enable-background و points را گرد می‌کند"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "تبدیل گرادیان‌های تک‌توقفی"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "گره‌های <linearGradient> و <radialGradient> را که عملاً یک رنگ ثابت هستند به همان رنگ تبدیل می‌کند"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "تبدیل استایل به ویژگی"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "ویژگی‌های نمایشی موجود در استایل عناصر را به ویژگی XML معادل تبدیل می‌کند"
+  },
+  "svgo_prefixIds": {
+    "message": "افزودن پیشوند به شناسه‌ها"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "نام فایل ارائه‌شده را به‌عنوان پیشوند به شناسه‌ها و نام کلاس‌های عناصر اضافه می‌کند. پیش‌فرض: 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "حذف ابعاد"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "ویژگی‌های width و height را در صورت وجود از بالاترین عنصر <svg> حذف می‌کند و اگر ویژگی viewBox وجود نداشته باشد، آن را جایگزین می‌کند"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "حذف مسیرهای خارج از بوم"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "عناصر <path> را که خارج از viewBox رسم شده‌اند حذف می‌کند"
+  },
+  "svgo_removeRasterImages": {
+    "message": "حذف تصاویر رستری"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "تصاویر JPEG، PNG و GIF درون‌خطی را از سند حذف می‌کند"
+  },
+  "svgo_removeScriptElement": {
+    "message": "حذف عناصر script"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "عناصر <script> را از سند حذف می‌کند"
+  },
+  "svgo_removeStyleElement": {
+    "message": "حذف عناصر style"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "عناصر <style> را از سند حذف می‌کند"
+  },
+  "svgo_removeXMLNS": {
+    "message": "حذف XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "ویژگی xmlns را از بالاترین عنصر <svg> سند حذف می‌کند"
+  },
+  "svgo_reusePaths": {
+    "message": "استفاده مجدد از مسیرها"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "برای مسیرهای مشابه یک تعریف ایجاد می‌کند و عناصر <path> را با عناصر <use> جایگزین می‌کند که به یک تعریف <path> واحد ارجاع می‌دهند"
+  },
+  "zoom_in": {
+    "message": "بزرگ‌نمایی"
+  },
+  "zoom_out": {
+    "message": "کوچک‌نمایی"
+  },
+  "name": {
+    "message": "نام"
+  },
+  "export_prefix_names": {
+    "message": "افزودن پیشوند به نام فایل‌ها"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "جایگزینی نام نمادهای مرتبط با یک پیشوند شماره‌دار"
+  },
+  "settings_merge_label": {
+    "message": "ادغام مجموعه‌هایی با نشانی مبدأ یکسان"
+  },
+  "settings_merge_tooltip": {
+    "message": "ادغام خودکار مجموعه‌هایی با SVGهای یکسان که نشانی مبدأ مشترکی دارند"
+  },
+  "settings_importing": {
+    "message": "وارد کردن"
+  },
+  "settings_importing_desc": {
+    "message": "تنظیمات پیکربندی پیش‌فرض برای وارد کردن مجموعه‌ها."
+  },
+  "settings_collections_title": {
+    "message": "مجموعه‌ها"
+  },
+  "settings_collections_desc": {
+    "message": "تنظیمات و گزینه‌های پیکربندی برای داده‌ها و تاریخچه مجموعه‌ها"
+  },
+  "settings_reset_title": {
+    "message": "بازنشانی SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "همه مجموعه‌ها و داده‌های مربوط به SVG Gobbler را از حافظه محلی پاک کنید. این کار SVG Gobbler را به حالت اولیه بازمی‌گرداند"
+  },
+  "settings_reset_action": {
+    "message": "بازنشانی SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "خروجی داده‌ها به‌صورت JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "همه مجموعه‌ها و داده‌های مربوط به SVG Gobbler را به‌صورت یک فایل JSON خروجی بگیرید."
+  },
+  "settings_export_all_svg_title": {
+    "message": "خروجی SVGها به‌صورت zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "همه داده‌ها را به‌صورت SVG از همه مجموعه‌ها در یک فایل zip دانلود کنید."
+  },
+  "settings_export_all_svg_button": {
+    "message": "خروجی SVGها"
+  },
+  "onboarding_card_color": {
+    "message": "در دیدن SVGهای سفید مشکل دارید؟ رنگ بوم را تغییر دهید 🎨"
+  },
+  "paste_cue_title": {
+    "message": "می‌دانستید می‌توانید SVGها را اینجا جای‌گذاری کنید؟"
+  },
+  "paste_cue_desc": {
+    "message": "با جای‌گذاری مستقیم SVG در نمای مجموعه، آن را به‌سرعت به هر مجموعه‌ای اضافه کنید."
+  },
+  "paste_cue_action": {
+    "message": "انجام شد"
+  },
+  "view_always_show_size": {
+    "message": "نمایش اندازه فایل‌های SVG"
+  },
+  "download_all": {
+    "message": "دانلود همه"
+  },
+  "selected": {
+    "message": "انتخاب‌شده"
+  },
+  "export_download_sprite": {
+    "message": "دانلود"
+  },
+  "export_sprite_prefix": {
+    "message": "پیشوند شناسه‌ها"
+  },
+  "export_sprite_suffix": {
+    "message": "پسوند شناسه‌ها"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "افزودن پیشوند به شناسه هر نماد"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "افزودن پسوند به شناسه هر نماد"
+  },
+  "view_show_name": {
+    "message": "نمایش نام SVGها"
+  },
+  "view_show_feature_notice": {
+    "message": "نماهای جدید!"
+  },
+  "sidebar_feedback": {
+    "message": "ارسال بازخورد"
+  },
+  "feedback_email": {
+    "message": "ایمیل"
+  },
+  "feedback_email_optional": {
+    "message": "(اختیاری)"
+  },
+  "feedback_feedback": {
+    "message": "بازخورد"
+  },
+  "feedback_email_optional_description": {
+    "message": "اگر می‌خواهید از توسعه‌دهنده پاسخ بگیرید و بابت بازخوردتان از شما قدردانی شود"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "الفبایی: A تا Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "الفبایی: Z تا A"
+  },
+  "settings_sort_collections_label": {
+    "message": "مرتب‌سازی الفبایی مجموعه‌ها"
+  },
+  "settings_sort_collections_desc": {
+    "message": "مرتب‌سازی خودکار الفبایی مجموعه‌ها در نوار کناری در هر بار اجرای SVG Gobbler"
+  },
+  "settings_export_title": {
+    "message": "خروجی"
+  },
+  "settings_export__desc": {
+    "message": "مدیریت و خروجی گرفتن از داده‌ها در قالب‌های مختلف از داخل SVG Gobbler."
+  },
+  "edit_apply": {
+    "message": "اعمال"
+  },
+  "edit_applied": {
+    "message": "اعمال شد"
+  },
+  "edit_properties": {
+    "message": "ویژگی‌ها"
+  },
+  "edit_custom_name": {
+    "message": "نام ویژگی سفارشی"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "نام ویژگی‌ای که روی عنصر SVG اعمال می‌شود"
+  },
+  "edit_custom_value": {
+    "message": "مقدار ویژگی سفارشی"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "مقدار ویژگی‌ای که روی عنصر SVG اعمال می‌شود"
+  },
+  "edit_reset": {
+    "message": "بازنشانی"
+  },
+  "edit_id": {
+    "message": "شناسه"
+  },
+  "edit_class": {
+    "message": "کلاس"
+  },
+  "edit_style": {
+    "message": "استایل"
+  },
+  "edit_height": {
+    "message": "ارتفاع"
+  },
+  "edit_width": {
+    "message": "عرض"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "رنگ پرکننده"
+  },
+  "edit_id_tooltip": {
+    "message": "رشته‌ای که روی ویژگی id در SVGهای انتخاب‌شده اعمال می‌شود. جایگزین id فعلی خواهد شد"
+  },
+  "edit_class_tooltip": {
+    "message": "رشته‌ای که روی ویژگی class در SVGهای انتخاب‌شده اعمال می‌شود. جایگزین class فعلی خواهد شد"
+  },
+  "edit_style_tooltip": {
+    "message": "رشته‌ای که روی ویژگی style در SVGهای انتخاب‌شده اعمال می‌شود. جایگزین style فعلی خواهد شد"
+  },
+  "edit_height_tooltip": {
+    "message": "رشته‌ای که روی ویژگی height در SVGهای انتخاب‌شده اعمال می‌شود. جایگزین height فعلی خواهد شد"
+  },
+  "edit_width_tooltip": {
+    "message": "رشته‌ای که روی ویژگی width در SVGهای انتخاب‌شده اعمال می‌شود. جایگزین width فعلی خواهد شد"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "رشته‌ای که روی ویژگی viewBox در SVGهای انتخاب‌شده اعمال می‌شود. جایگزین viewBox فعلی خواهد شد"
+  },
+  "edit_fill_tooltip": {
+    "message": "رشته‌ای که روی ویژگی fill در SVGهای انتخاب‌شده اعمال می‌شود. جایگزین fill فعلی خواهد شد"
+  },
+  "drop_files": {
+    "message": "فایل‌ها را رها کنید"
+  },
+  "to_upload": {
+    "message": "تا بارگذاری شوند"
+  },
+  "launch_gobbler": {
+    "message": "اجرای SVG Gobbler"
+  },
+  "launch_gobbler_desc": {
+    "message": "تنظیمات مربوط به نحوه اجرای افزونه"
+  },
+  "context_title": {
+    "message": "نمایش SVG Gobbler در منوی زمینه"
+  },
+  "context_desc": {
+    "message": "نمایش گزینه‌ای برای اجرای افزونه در منوی زمینه هنگام راست‌کلیک روی صفحه"
+  },
+  "storage_warning_title": {
+    "message": "فضای ذخیره‌سازی تقریباً پر است"
+  },
+  "storage_warning_desc": {
+    "message": "برای جلوگیری از خطا، مجموعه‌ها را حذف کنید."
+  },
+  "storage_error_title": {
+    "message": "تغییرات ذخیره نشد"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler نتوانست در حافظه مرورگر بنویسد. ممکن است آخرین تغییر شما با بارگذاری مجدد صفحه از بین برود."
+  }
+}

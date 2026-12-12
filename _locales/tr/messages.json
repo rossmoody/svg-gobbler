@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Bir koleksiyonu silmeden önce onay iletişim kutusu göster"
+  },
+  "confirm_delete": {
+    "message": "Koleksiyon silmeyi onayla"
+  },
+  "copy_base64_uri": {
+    "message": "base64 URI'yi kopyala"
+  },
+  "copy_uri": {
+    "message": "Veri URI'sini kopyala"
+  },
+  "you_sure": {
+    "message": "Kaldırmak istediğinizden emin misiniz"
+  },
+  "undone": {
+    "message": "Bu işlem geri alınamaz."
+  },
+  "remove": {
+    "message": "Kaldır"
+  },
+  "cancel": {
+    "message": "İptal"
+  },
+  "optimize": {
+    "message": "Optimize et"
+  },
+  "optimized": {
+    "message": "Optimize edildi"
+  },
+  "empty_title": {
+    "message": "SVG bulunamadı"
+  },
+  "empty_desc": {
+    "message": "Bu koleksiyona yüklemek için SVG'leri seçin veya bu alana sürükleyin"
+  },
+  "empty_action": {
+    "message": "SVG yükle"
+  },
+  "error_title": {
+    "message": "Hay aksi! Bir hata oluştu"
+  },
+  "error_desc": {
+    "message": "Bu hatayı düzeltebilmemiz için, hata oluştuğunda paylaşmaktan rahatsızlık duymayacağınız yararlı ayrıntıları veya kaynak sayfa URL'lerini belirtin"
+  },
+  "error_action": {
+    "message": "Yenile"
+  },
+  "error_primary_action": {
+    "message": "Gönder"
+  },
+  "error_input_label": {
+    "message": "Hata ayrıntıları"
+  },
+  "feedback_title": {
+    "message": "Kısaca, sizce SVG Gobbler'da eksik olan bir özellik nedir?"
+  },
+  "feedback_placeholder": {
+    "message": "Keşke SVG Gobbler şunu yapabilseydi..."
+  },
+  "feedback_primary_action": {
+    "message": "Gönder"
+  },
+  "feedback_secondary_action": {
+    "message": "İptal"
+  },
+  "no_results_title": {
+    "message": "Gösterilecek SVG yok"
+  },
+  "no_results_desc": {
+    "message": "SVG'leri görüntülemek için filtre, arama veya görünüm ayarlarınızı değiştirmeyi deneyin"
+  },
+  "review_title": {
+    "message": "Kısa bir değerlendirme yapmaya ne dersiniz?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler ücretsiz ve açık kaynaklıdır. 5 yıldız vererek başkalarının da keşfetmesine yardımcı olun."
+  },
+  "review_primary_action": {
+    "message": "Değerlendir"
+  },
+  "review_secondary_action": {
+    "message": "Kapat"
+  },
+  "card_open": {
+    "message": "Aç"
+  },
+  "card_tooltip_cors": {
+    "message": "Bu SVG, kaynaklar arası paylaşım (CORS) kısıtlamasına tabidir ve doğrudan SVG Gobbler'dan düzenlenemez veya dışa aktarılamaz"
+  },
+  "card_onboarding_context": {
+    "message": "Bağlam menüsü için sağ tıklayın"
+  },
+  "card_action_copy": {
+    "message": "Orijinali kopyala"
+  },
+  "card_action_copy_optimized": {
+    "message": "Optimize edileni kopyala"
+  },
+  "card_action_download": {
+    "message": "Orijinali indir"
+  },
+  "card_action_duplicate": {
+    "message": "Çoğalt"
+  },
+  "card_action_delete": {
+    "message": "Sil"
+  },
+  "card_action_original": {
+    "message": "Orijinal"
+  },
+  "card_action_optimized": {
+    "message": "Optimize edilmiş"
+  },
+  "export_size": {
+    "message": "Boyut"
+  },
+  "export_quality": {
+    "message": "Kalite"
+  },
+  "export_optimize_exports": {
+    "message": "Dışa aktarımları optimize et"
+  },
+  "export_pretty": {
+    "message": "Okunaklı çıktı"
+  },
+  "export_floating": {
+    "message": "Ondalık hassasiyeti"
+  },
+  "export_filename": {
+    "message": "Dosya adı"
+  },
+  "export_filetype": {
+    "message": "Dosya türü"
+  },
+  "export_export_filename": {
+    "message": "Zip dosyası adı"
+  },
+  "export_filename_prefix": {
+    "message": "Dosya öneki"
+  },
+  "export_prefix_tooltip": {
+    "message": "Her dosya adının başına eklenecek önek."
+  },
+  "export_copy_clipboard": {
+    "message": "Panoya kopyala"
+  },
+  "export_copied": {
+    "message": "Kopyalandı"
+  },
+  "export_download": {
+    "message": "İndir"
+  },
+  "export_files": {
+    "message": "dosya"
+  },
+  "export_export": {
+    "message": "Dışa aktar"
+  },
+  "export_settings": {
+    "message": "Ayarlar"
+  },
+  "main_copy": {
+    "message": "Kopyala"
+  },
+  "main_copy_collection": {
+    "message": "Öğeleri koleksiyona kopyala"
+  },
+  "main_name": {
+    "message": "Ad"
+  },
+  "main_submit": {
+    "message": "Gönder"
+  },
+  "main_cancel": {
+    "message": "İptal"
+  },
+  "main_delete": {
+    "message": "Sil"
+  },
+  "main_move": {
+    "message": "Taşı"
+  },
+  "main_move_collection": {
+    "message": "Öğeleri koleksiyona taşı"
+  },
+  "main_showing": {
+    "message": "Gösterilen"
+  },
+  "main_of": {
+    "message": "/"
+  },
+  "main_results": {
+    "message": "sonuç"
+  },
+  "main_select": {
+    "message": "Seç"
+  },
+  "main_all": {
+    "message": "tümü"
+  },
+  "main_none": {
+    "message": "hiçbiri"
+  },
+  "main_load_more": {
+    "message": "Daha fazla yükle"
+  },
+  "upload_upload": {
+    "message": "Yükle"
+  },
+  "upload_file": {
+    "message": "Dosya"
+  },
+  "upload_clipboard": {
+    "message": "Pano"
+  },
+  "upload_upload_files": {
+    "message": "Dosya yükle"
+  },
+  "upload_drag_files": {
+    "message": "veya sürükleyip bırakın"
+  },
+  "upload_file_limit": {
+    "message": "10 MB'a kadar SVG dosyaları"
+  },
+  "upload_item": {
+    "message": "öğe"
+  },
+  "upload_uploaded": {
+    "message": "yüklendi"
+  },
+  "upload_error": {
+    "message": "Geçersiz SVG, metni kontrol edip tekrar deneyin"
+  },
+  "details_optimize": {
+    "message": "Optimize et"
+  },
+  "details_format": {
+    "message": "Biçimlendir"
+  },
+  "details_live": {
+    "message": "Bu canlı bir düzenleyicidir, kodu değiştirmeyi deneyin"
+  },
+  "details_download": {
+    "message": "İndir"
+  },
+  "details_settings": {
+    "message": "Ayarlar"
+  },
+  "details_floating_tooltip": {
+    "message": "Ondalık sayıların hassasiyeti. Bu parametreyi destekleyen her eklentiye iletilir."
+  },
+  "details_plugin": {
+    "message": "Eklentiler"
+  },
+  "details_set_default": {
+    "message": "Varsayılan olarak ayarla"
+  },
+  "details_default": {
+    "message": "Varsayılan ayarlar"
+  },
+  "details_svgo_default": {
+    "message": "SVGO varsayılanı"
+  },
+  "details_deselect_all": {
+    "message": "Tüm seçimleri kaldır"
+  },
+  "details_preview": {
+    "message": "Önizleme"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Veri URI'si"
+  },
+  "details_svgr": {
+    "message": "SVGR Seçenekleri"
+  },
+  "details_component_name": {
+    "message": "Bileşen adı"
+  },
+  "details_component_desc": {
+    "message": "Dışa aktarılan bileşenin adı"
+  },
+  "details_dimensions": {
+    "message": "Boyutlar"
+  },
+  "details_dimensions_desc": {
+    "message": "Kök SVG etiketindeki width ve height özniteliklerini koru"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Kök SVG etiketine bir forward ref sağla"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Tüm SVG düğümlerini büyük harfle değiştir ve react-native-svg içe aktarmalarıyla özel bir şablon kullan. Desteklenmeyen tüm düğümler kaldırılır."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "TypeScript için tür tanımları oluştur"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Dışa aktarılan bileşeni React.memo ile sarmala"
+  },
+  "details_background_color": {
+    "message": "Arka plan rengi"
+  },
+  "details_svgr_error": {
+    "message": "SVGR bileşeni oluşturulurken hata oluştu"
+  },
+  "details_are_you_sure": {
+    "message": "Ayrılmak istediğinizden emin misiniz? Değişiklikleriniz kaybolacak."
+  },
+  "details_edit_svg": {
+    "message": "SVG'yi düzenle"
+  },
+  "details_reset_changes": {
+    "message": "Değişiklikleri sıfırla"
+  },
+  "details_save_changes": {
+    "message": "Değişiklikleri kaydet"
+  },
+  "onboarding_title": {
+    "message": "Başlarken"
+  },
+  "onboarding_new": {
+    "message": "Yenilikler"
+  },
+  "onboarding_version": {
+    "message": "Sürüm 5"
+  },
+  "onboarding_desc": {
+    "message": "SVG Gobbler'ı araç çubuğundaki uzantı simgesine tıklayarak veya bir sayfada sağ tıklayıp SVG Gobbler menü öğesini seçerek başlatın."
+  },
+  "onboarding_launch": {
+    "message": "Bu sayfayı tara"
+  },
+  "onboarding_visit": {
+    "message": "GitHub'ı ziyaret et"
+  },
+  "settings_about": {
+    "message": "Hakkında"
+  },
+  "settings_about_desc": {
+    "message": "SVG Gobbler uzantısının kısa bir geçmişi ve nasıl destek olabileceğiniz."
+  },
+  "settings_contribute": {
+    "message": "Katkıda bulun"
+  },
+  "settings_contribute_desc": {
+    "message": "SVG Gobbler uzantısı açık kaynaklıdır ve"
+  },
+  "settings_contribute_desc_2": {
+    "message": "GitHub'da katkıya açıktır"
+  },
+  "settings_bug": {
+    "message": "Hata bildir"
+  },
+  "settings_bug_desc": {
+    "message": "Bir hatayla mı karşılaştınız veya bir özellik isteğiniz mi var?"
+  },
+  "settings_open_issue": {
+    "message": "GitHub'da bir issue aç"
+  },
+  "settings_disclaimer": {
+    "message": "Sorumluluk reddi"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Bu açık kaynaklı tarayıcı uzantısı, web sitelerinden SVG simgelerinin kişisel, eğitim amaçlı veya meşru profesyonel kullanım için indirilmesini kolaylaştırmak amacıyla geliştirilmiştir. Kullanıcıların fikri mülkiyet haklarına saygı göstermesi beklenir ve bu araç telif haklarını ihlal etmek veya uygun izin olmadan ticari amaçlarla kullanılmamalıdır."
+  },
+  "settings_default_svgo": {
+    "message": "Varsayılan SVGO Yapılandırması"
+  },
+  "settings_default_svgo_desc": {
+    "message": "SVG Gobbler başlatılırken kullanılacak varsayılan SVGO eklenti yapılandırması."
+  },
+  "settings_export": {
+    "message": "Dışa aktar"
+  },
+  "settings_export_desc": {
+    "message": "Dışa aktarma paneli için yapılandırma ayarları."
+  },
+  "settings_general": {
+    "message": "Genel"
+  },
+  "settings_general_desc": {
+    "message": "SVG Gobbler'ın tarayıcınızda nasıl çalışacağını özelleştirin. Bu ayarlar bu tarayıcı profiline özeldir."
+  },
+  "settings_kbd": {
+    "message": "Klavye kısayolu"
+  },
+  "settings_kbd_desc": {
+    "message": "SVG Gobbler'ı başlatmak için geçerli kısayol:"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Bu kısayolu düzenlemek veya kaldırmak için"
+  },
+  "settings_kbd_desc_3": {
+    "message": "uzantı kısayolları sayfasını ziyaret edin"
+  },
+  "settings_settings": {
+    "message": "Ayarlar"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Tuval rengi"
+  },
+  "topbar_canvas": {
+    "message": "Tuval rengini değiştir"
+  },
+  "topbar_upload": {
+    "message": "Yükle"
+  },
+  "topbar_size": {
+    "message": "Boyut"
+  },
+  "topbar_sort_none": {
+    "message": "Yok"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Dosya boyutu: küçükten büyüğe"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Dosya boyutu: büyükten küçüğe"
+  },
+  "topbar_sort": {
+    "message": "Sırala"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Son düzenleme: en yeni"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Son düzenleme: en eski"
+  },
+  "topbar_color_tooltip": {
+    "message": "Renk modu"
+  },
+  "topbar_color": {
+    "message": "Renk modunu değiştir"
+  },
+  "topbar_view": {
+    "message": "Görünüm"
+  },
+  "topbar_hide_cors": {
+    "message": "CORS kısıtlamalılarını gizle"
+  },
+  "topbar_collection": {
+    "message": "Koleksiyon"
+  },
+  "sidebar_create_new": {
+    "message": "Yeni koleksiyon oluştur"
+  },
+  "sidebar_name": {
+    "message": "Ad"
+  },
+  "sidebar_upload_files": {
+    "message": "Dosya yükle"
+  },
+  "sidebar_drag_files": {
+    "message": "veya sürükleyip bırakın"
+  },
+  "sidebar_file_limit": {
+    "message": "10 MB'a kadar SVG dosyaları"
+  },
+  "sidebar_item": {
+    "message": "öğe"
+  },
+  "sidebar_uploaded": {
+    "message": "yüklendi"
+  },
+  "sidebar_create_collection": {
+    "message": "Koleksiyon oluştur"
+  },
+  "sidebar_cancel": {
+    "message": "İptal"
+  },
+  "sidebar_close": {
+    "message": "Kenar çubuğunu kapat"
+  },
+  "sidebar_reset": {
+    "message": "Ortamı sıfırla"
+  },
+  "sidebar_review": {
+    "message": "Değerlendirme yaz"
+  },
+  "sidebar_support": {
+    "message": "SVG Gobbler'ı destekle"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler ücretsiz ve"
+  },
+  "sidebar_open": {
+    "message": "açık kaynaklıdır"
+  },
+  "sidebar_support_2": {
+    "message": "ve tamamen olumlu enerjiyle çalışır. Bir sorun yaşıyorsanız veya eksik bir işlev istiyorsanız, kötü bir değerlendirme yazmadan önce lütfen bir issue açın ya da düzeltilmesi için ross@rossmoody.com adresine e-posta gönderin."
+  },
+  "sidebar_support_3": {
+    "message": "SVG Gobbler'dan memnunsanız, başkalarının da keşfetmesine yardımcı olmak için lütfen bir değerlendirme yazmayı düşünün."
+  },
+  "sidebar_support_submit": {
+    "message": "Değerlendirme gönder"
+  },
+  "sidebar_new_collection": {
+    "message": "Yeni koleksiyon"
+  },
+  "sidebar_settings": {
+    "message": "Ayarlar"
+  },
+  "export_apply": {
+    "message": "Uygula"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Öznitelikleri temizle"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Öznitelik değerlerindeki gereksiz boşlukları kaldırır. Öznitelik anahtarlarını değiştirmez ve optimizasyondan sonra değer boş kalsa bile onları kaldırmaz."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "enable-background'u temizle"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Bir filter öğesinde kullanılmadığı sürece enable-background özniteliğini kaldırır"
+  },
+  "svgo_cleanupIDs": {
+    "message": "ID'leri temizle"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Kullanılmayan ID'leri kaldırır ve diğer öğeler tarafından başvurulan ID'leri küçültür."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Sayısal değerleri temizle"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Sayısal değerleri yuvarlar ve birim varsayılan olan 'px' ise birimi kaldırır."
+  },
+  "svgo_collapsGroups": {
+    "message": "Grupları daralt"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Hiçbir işlevi olmayan grupları bulur ve içeriklerini koruyarak düzleştirir."
+  },
+  "svgo_convertColors": {
+    "message": "Renkleri dönüştür"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Renk başvurularını en kısa eşdeğerlerine dönüştürür."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Elipsi daireye dönüştür"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Yarıçapları eşit olan elipsleri dairelere dönüştürür."
+  },
+  "svgo_convertPathData": {
+    "message": "Yol verilerini dönüştür"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "<path>, <glyph> ve <missing-glyph> öğelerindeki yol komutlarını optimize eder. Yol komutları d özniteliğinde kullanılan sözdizimidir; her karakter yol çizmek için bir talimatı temsil eder."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Şekli yola dönüştür"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Temel şekilleri <path> öğelerine dönüştürür."
+  },
+  "svgo_convertTransform": {
+    "message": "Dönüşümleri dönüştür"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Birden çok dönüşümü tek bir dönüşümde birleştirir ve matrisleri kısa takma adlarına dönüştürür"
+  },
+  "svgo_inlineStyles": {
+    "message": "Stilleri satır içine al"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "<style> öğelerindeki stilleri eşleşen öğelerin style özniteliğine birleştirir"
+  },
+  "svgo_mergePaths": {
+    "message": "Yolları birleştir"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Aynı özniteliklere sahip birden çok yolu tek bir yolda veya bir <g> öğesinde birleştirir"
+  },
+  "svgo_mergeStyles": {
+    "message": "Stilleri birleştir"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Birden çok style öğesini tek bir öğede birleştirir"
+  },
+  "svgo_minifyStyles": {
+    "message": "Stilleri küçült"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "<style> öğelerini CSSO ile küçültür"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Öğe özniteliklerini gruba taşı"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Öğelerin özniteliklerini onları kapsayan gruba taşır"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Grup özniteliklerini öğelere taşı"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Bazı grup özniteliklerini içerilen öğelere taşır"
+  },
+  "svgo_removeComments": {
+    "message": "Yorumları kaldır"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Belgeden XML yorumlarını kaldırır. XML yorumları '<!--' ve '-->' sözdizimi arasındaki içeriktir ve oluşturmayı etkilemez"
+  },
+  "svgo_removeDesc": {
+    "message": "Açıklamayı kaldır"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "<desc> öğesi boşsa veya yalnızca düzenleyici bilgisi içeriyor gibi görünüyorsa belgeden kaldırır"
+  },
+  "svgo_removeDoctype": {
+    "message": "Doctype'ı kaldır"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "DOCTYPE olarak da bilinen Belge Türü Tanımını SVG'den kaldırır"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Düzenleyici ad alanı verilerini kaldır"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Popüler vektör düzenleme yazılımlarıyla ilişkili tüm XML ad alanlarını, öğeleri ve öznitelikleri kaldırır"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Boş öznitelikleri kaldır"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Değeri boş olan öznitelikleri kaldırır"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Boş kapsayıcıları kaldır"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Belgedeki alt öğesi veya anlamlı özniteliği olmayan kapsayıcı öğeleri kaldırır"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Boş metni kaldır"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Anlamlı öznitelikleri olmayan metin öğelerini kaldırır"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Gizli öğeleri kaldır"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Belgeden gizli veya görünmez öğeleri kaldırır. Bunlar genişliği ve yüksekliği 0 olarak tanımlanmış öğeler ya da yalnızca CSS ile gizlenmiş öğeler olabilir"
+  },
+  "svgo_removeMetadata": {
+    "message": "Meta verileri kaldır"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Belgeden <metadata> öğesini kaldırır. Meta veriler oluşturmayı etkilemez. Optimizasyon açısından her zaman güvenle kaldırılabilir"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Devralınamayan grup özniteliklerini kaldır"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Alt öğelerden devralınamayan sunum gruplarını kaldırır"
+  },
+  "svgo_removeTitle": {
+    "message": "Başlığı kaldır"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Belgeden <title> öğesini kaldırır."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Bilinmeyenleri ve varsayılanları kaldır"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Bilinmeyen öğeleri ve öznitelikleri, ayrıca varsayılan değerine ayarlanmış öznitelikleri kaldırır"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Kullanılmayan ad alanlarını kaldır"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Belgeden kullanılmayan ad alanı bildirimlerini kaldırır"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Gereksiz defs öğelerini kaldır"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "<defs> öğesinin başvurulacak bir ID'si olmayan alt öğelerini kaldırır."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Gereksiz stroke ve fill'i kaldır"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Gereksiz stroke ve fill özniteliklerini kaldırır"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "XML talimatlarını kaldır"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "XML işleme talimatlarını kaldırır"
+  },
+  "svgo_sortAttrs": {
+    "message": "Öznitelikleri sırala"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Belgedeki tüm öğelerin özniteliklerini sıralar. Bu, SVG'nin boyutunu küçültmez ancak okunabilirliği artırır ve sıkıştırma algoritmalarının performansını iyileştirebilir"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "defs alt öğelerini sırala"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "'<defs>' öğesindeki tüm alt öğeleri sıralar. Bu, SVG'nin boyutunu küçültmez ancak sıkıştırma algoritmalarının performansını iyileştirebilir"
+  },
+  "svgo_removeViewBox": {
+    "message": "viewBox'ı kaldır"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Yükseklik ve genişlik aynı olduğunda viewBox özniteliğini kaldırır"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Değer listesini temizle"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "viewBox, enable-background ve points gibi özniteliklerdeki sayısal değerleri yuvarlar"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Tek duraklı gradyanları dönüştür"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Fiilen düz bir renk olan <linearGradient> ve <radialGradient> düğümlerini o renge dönüştürür"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Stili özniteliklere dönüştür"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Öğe stillerindeki sunum özniteliklerini eşdeğer XML özniteliğine dönüştürür"
+  },
+  "svgo_prefixIds": {
+    "message": "ID'lere önek ekle"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Öğe ID'lerine ve sınıf adlarına sağlanan dosya adını önek olarak ekler. Varsayılan: 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Boyutları kaldır"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Belirtilmişse en üstteki <svg> öğesinden width ve height özniteliklerini kaldırır ve eksikse yerine viewBox özniteliğini ekler"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Tuval dışındaki yolları kaldır"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "viewBox dışında çizilen <path> öğelerini kaldırır"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Raster görüntüleri kaldır"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Belgeden satır içi JPEG, PNG ve GIF görüntülerini kaldırır"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Script öğelerini kaldır"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Belgeden <script> öğelerini kaldırır"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Style öğelerini kaldır"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Belgeden <style> öğelerini kaldırır"
+  },
+  "svgo_removeXMLNS": {
+    "message": "XMLNS'yi kaldır"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Belgedeki en üstteki <svg> öğesinden xmlns özniteliğini kaldırır"
+  },
+  "svgo_reusePaths": {
+    "message": "Yolları yeniden kullan"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Benzer yollar için bir tanım oluşturur ve <path> öğelerini tek bir <path> tanımına başvuran <use> öğeleriyle değiştirir"
+  },
+  "zoom_in": {
+    "message": "Yakınlaştır"
+  },
+  "zoom_out": {
+    "message": "Uzaklaştır"
+  },
+  "name": {
+    "message": "Ad"
+  },
+  "export_prefix_names": {
+    "message": "Dosya adlarına önek ekle"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "İlişkili simge adlarını numaralandırılmış bir önekle geçersiz kıl"
+  },
+  "settings_merge_label": {
+    "message": "Aynı kaynak URL'ye sahip koleksiyonları birleştir"
+  },
+  "settings_merge_tooltip": {
+    "message": "Aynı kaynak URL'yi paylaşan, özdeş SVG'lere sahip koleksiyonları otomatik olarak birleştir"
+  },
+  "settings_importing": {
+    "message": "İçe aktarma"
+  },
+  "settings_importing_desc": {
+    "message": "Koleksiyonları içe aktarmak için varsayılan yapılandırma ayarları."
+  },
+  "settings_collections_title": {
+    "message": "Koleksiyonlar"
+  },
+  "settings_collections_desc": {
+    "message": "Veri ve koleksiyon geçmişi için ayarlar ve yapılandırma seçenekleri"
+  },
+  "settings_reset_title": {
+    "message": "SVG Gobbler'ı sıfırla"
+  },
+  "settings_reset_desc": {
+    "message": "SVG Gobbler ile ilgili tüm koleksiyonları ve verileri yerel depolamadan temizleyin. Bu işlem SVG Gobbler'ı ilk kurulum durumuna sıfırlar"
+  },
+  "settings_reset_action": {
+    "message": "SVG Gobbler'ı sıfırla"
+  },
+  "settings_export_data": {
+    "message": "Verileri JSON olarak dışa aktar"
+  },
+  "settings_export_data_desc": {
+    "message": "SVG Gobbler ile ilgili tüm koleksiyonları ve verileri bir JSON dosyası olarak dışa aktarın."
+  },
+  "settings_export_all_svg_title": {
+    "message": "SVG'leri zip olarak dışa aktar"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Tüm koleksiyonlardaki tüm verileri SVG olarak bir zip dosyasında indirin."
+  },
+  "settings_export_all_svg_button": {
+    "message": "SVG'leri dışa aktar"
+  },
+  "onboarding_card_color": {
+    "message": "Beyaz SVG'leri görmekte zorlanıyor musunuz? Tuval rengini değiştirin 🎨"
+  },
+  "paste_cue_title": {
+    "message": "SVG'leri buraya yapıştırabileceğinizi biliyor muydunuz?"
+  },
+  "paste_cue_desc": {
+    "message": "SVG'leri doğrudan koleksiyon görünümüne yapıştırarak herhangi bir koleksiyona hızla ekleyin."
+  },
+  "paste_cue_action": {
+    "message": "Tamam"
+  },
+  "view_always_show_size": {
+    "message": "SVG dosya boyutlarını göster"
+  },
+  "download_all": {
+    "message": "Tümünü indir"
+  },
+  "selected": {
+    "message": "seçildi"
+  },
+  "export_download_sprite": {
+    "message": "İndir"
+  },
+  "export_sprite_prefix": {
+    "message": "ID'lere önek ekle"
+  },
+  "export_sprite_suffix": {
+    "message": "ID'lere sonek ekle"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Her simgenin ID'sine bir önek ekle"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Her simgenin ID'sine bir sonek ekle"
+  },
+  "view_show_name": {
+    "message": "SVG adlarını göster"
+  },
+  "view_show_feature_notice": {
+    "message": "Yeni Görünümler!"
+  },
+  "sidebar_feedback": {
+    "message": "Geri bildirim gönder"
+  },
+  "feedback_email": {
+    "message": "E-posta"
+  },
+  "feedback_email_optional": {
+    "message": "(isteğe bağlı)"
+  },
+  "feedback_feedback": {
+    "message": "Geri bildirim"
+  },
+  "feedback_email_optional_description": {
+    "message": "Geliştiriciden yanıt almak ve geri bildiriminiz için anılmak isterseniz"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Alfabetik: A'dan Z'ye"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Alfabetik: Z'den A'ya"
+  },
+  "settings_sort_collections_label": {
+    "message": "Koleksiyonları alfabetik olarak sırala"
+  },
+  "settings_sort_collections_desc": {
+    "message": "SVG Gobbler her başlatıldığında kenar çubuğundaki koleksiyonları otomatik olarak alfabetik sırala"
+  },
+  "settings_export_title": {
+    "message": "Dışa aktar"
+  },
+  "settings_export__desc": {
+    "message": "SVG Gobbler içindeki verileri çeşitli biçimlerde yönetin ve dışa aktarın."
+  },
+  "edit_apply": {
+    "message": "Uygula"
+  },
+  "edit_applied": {
+    "message": "Uygulandı"
+  },
+  "edit_properties": {
+    "message": "Özellikler"
+  },
+  "edit_custom_name": {
+    "message": "Özel özellik adı"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "SVG öğesine uygulanacak özelliğin adı"
+  },
+  "edit_custom_value": {
+    "message": "Özel özellik değeri"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "SVG öğesine uygulanacak özelliğin değeri"
+  },
+  "edit_reset": {
+    "message": "Sıfırla"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Sınıf"
+  },
+  "edit_style": {
+    "message": "Stil"
+  },
+  "edit_height": {
+    "message": "Yükseklik"
+  },
+  "edit_width": {
+    "message": "Genişlik"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Dolgu"
+  },
+  "edit_id_tooltip": {
+    "message": "Seçili SVG'lerde id özelliğine uygulanacak metin. Mevcut id'nin yerini alır"
+  },
+  "edit_class_tooltip": {
+    "message": "Seçili SVG'lerde class özelliğine uygulanacak metin. Mevcut class'ın yerini alır"
+  },
+  "edit_style_tooltip": {
+    "message": "Seçili SVG'lerde style özelliğine uygulanacak metin. Mevcut style'ın yerini alır"
+  },
+  "edit_height_tooltip": {
+    "message": "Seçili SVG'lerde height özelliğine uygulanacak metin. Mevcut height değerinin yerini alır"
+  },
+  "edit_width_tooltip": {
+    "message": "Seçili SVG'lerde width özelliğine uygulanacak metin. Mevcut width değerinin yerini alır"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "Seçili SVG'lerde viewBox özelliğine uygulanacak metin. Mevcut viewBox'ın yerini alır"
+  },
+  "edit_fill_tooltip": {
+    "message": "Seçili SVG'lerde fill özelliğine uygulanacak metin. Mevcut fill değerinin yerini alır"
+  },
+  "drop_files": {
+    "message": "Dosyaları bırakın"
+  },
+  "to_upload": {
+    "message": "yüklemek için"
+  },
+  "launch_gobbler": {
+    "message": "SVG Gobbler'ı başlatma"
+  },
+  "launch_gobbler_desc": {
+    "message": "Uzantının nasıl başlatılacağına ilişkin ayarlar"
+  },
+  "context_title": {
+    "message": "SVG Gobbler'ı bağlam menüsünde göster"
+  },
+  "context_desc": {
+    "message": "Sayfada sağ tıklandığında bağlam menüsünde uzantıyı başlatma seçeneği göster"
+  },
+  "storage_warning_title": {
+    "message": "Depolama alanı neredeyse dolu"
+  },
+  "storage_warning_desc": {
+    "message": "Hataları önlemek için koleksiyonları silin."
+  },
+  "storage_error_title": {
+    "message": "Değişiklikler kaydedilemedi"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler tarayıcı depolamasına yazamadı. Sayfa yeniden yüklendiğinde son değişikliğiniz kaybolabilir."
+  }
+}

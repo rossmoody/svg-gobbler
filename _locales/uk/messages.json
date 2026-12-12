@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Показувати діалог підтвердження перед видаленням колекції"
+  },
+  "confirm_delete": {
+    "message": "Підтверджувати видалення колекції"
+  },
+  "copy_base64_uri": {
+    "message": "Копіювати base64 URI"
+  },
+  "copy_uri": {
+    "message": "Копіювати data URI"
+  },
+  "you_sure": {
+    "message": "Ви впевнені, що хочете видалити"
+  },
+  "undone": {
+    "message": "Цю дію неможливо скасувати."
+  },
+  "remove": {
+    "message": "Видалити"
+  },
+  "cancel": {
+    "message": "Скасувати"
+  },
+  "optimize": {
+    "message": "Оптимізувати"
+  },
+  "optimized": {
+    "message": "Оптимізовано"
+  },
+  "empty_title": {
+    "message": "SVG не знайдено"
+  },
+  "empty_desc": {
+    "message": "Виберіть або перетягніть SVG у цю область, щоб завантажити їх у цю колекцію"
+  },
+  "empty_action": {
+    "message": "Завантажити SVG"
+  },
+  "error_title": {
+    "message": "Ой! Сталася помилка"
+  },
+  "error_desc": {
+    "message": "Надайте будь-які корисні подробиці або URL-адреси сторінок, якими ви готові поділитися, коли сталася ця помилка, щоб ми могли її виправити"
+  },
+  "error_action": {
+    "message": "Оновити"
+  },
+  "error_primary_action": {
+    "message": "Надіслати"
+  },
+  "error_input_label": {
+    "message": "Подробиці помилки"
+  },
+  "feedback_title": {
+    "message": "Коротко: якої однієї функції, на вашу думку, бракує SVG Gobbler?"
+  },
+  "feedback_placeholder": {
+    "message": "Я б хотів, щоб SVG Gobbler умів..."
+  },
+  "feedback_primary_action": {
+    "message": "Надіслати"
+  },
+  "feedback_secondary_action": {
+    "message": "Скасувати"
+  },
+  "no_results_title": {
+    "message": "Немає SVG для показу"
+  },
+  "no_results_desc": {
+    "message": "Спробуйте змінити фільтр, пошук або налаштування перегляду, щоб показати SVG"
+  },
+  "review_title": {
+    "message": "Знайдете хвилинку для відгуку?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler безкоштовний і з відкритим кодом. Допоможіть іншим знайти його, поставивши 5 зірок."
+  },
+  "review_primary_action": {
+    "message": "Оцінити"
+  },
+  "review_secondary_action": {
+    "message": "Закрити"
+  },
+  "card_open": {
+    "message": "Відкрити"
+  },
+  "card_tooltip_cors": {
+    "message": "Цей SVG обмежено політикою спільного використання ресурсів між джерелами (CORS), тому його не можна редагувати чи експортувати безпосередньо з SVG Gobbler"
+  },
+  "card_onboarding_context": {
+    "message": "Клацніть правою кнопкою для контекстного меню"
+  },
+  "card_action_copy": {
+    "message": "Копіювати оригінал"
+  },
+  "card_action_copy_optimized": {
+    "message": "Копіювати оптимізований"
+  },
+  "card_action_download": {
+    "message": "Завантажити оригінал"
+  },
+  "card_action_duplicate": {
+    "message": "Дублювати"
+  },
+  "card_action_delete": {
+    "message": "Видалити"
+  },
+  "card_action_original": {
+    "message": "Оригінал"
+  },
+  "card_action_optimized": {
+    "message": "Оптимізований"
+  },
+  "export_size": {
+    "message": "Розмір"
+  },
+  "export_quality": {
+    "message": "Якість"
+  },
+  "export_optimize_exports": {
+    "message": "Оптимізувати експорт"
+  },
+  "export_pretty": {
+    "message": "Форматований вивід"
+  },
+  "export_floating": {
+    "message": "Точність дробових чисел"
+  },
+  "export_filename": {
+    "message": "Назва файлу"
+  },
+  "export_filetype": {
+    "message": "Тип файлу"
+  },
+  "export_export_filename": {
+    "message": "Назва zip-файлу"
+  },
+  "export_filename_prefix": {
+    "message": "Префікс файлу"
+  },
+  "export_prefix_tooltip": {
+    "message": "Префікс, який буде додано на початок назви кожного файлу."
+  },
+  "export_copy_clipboard": {
+    "message": "Копіювати в буфер обміну"
+  },
+  "export_copied": {
+    "message": "Скопійовано"
+  },
+  "export_download": {
+    "message": "Завантажити"
+  },
+  "export_files": {
+    "message": "файлів"
+  },
+  "export_export": {
+    "message": "Експорт"
+  },
+  "export_settings": {
+    "message": "Налаштування"
+  },
+  "main_copy": {
+    "message": "Копіювати"
+  },
+  "main_copy_collection": {
+    "message": "Копіювати елементи в колекцію"
+  },
+  "main_name": {
+    "message": "Назва"
+  },
+  "main_submit": {
+    "message": "Надіслати"
+  },
+  "main_cancel": {
+    "message": "Скасувати"
+  },
+  "main_delete": {
+    "message": "Видалити"
+  },
+  "main_move": {
+    "message": "Перемістити"
+  },
+  "main_move_collection": {
+    "message": "Перемістити елементи в колекцію"
+  },
+  "main_showing": {
+    "message": "Показано"
+  },
+  "main_of": {
+    "message": "з"
+  },
+  "main_results": {
+    "message": "результатів"
+  },
+  "main_select": {
+    "message": "Вибрати"
+  },
+  "main_all": {
+    "message": "усі"
+  },
+  "main_none": {
+    "message": "жодного"
+  },
+  "main_load_more": {
+    "message": "Завантажити ще"
+  },
+  "upload_upload": {
+    "message": "Завантажити"
+  },
+  "upload_file": {
+    "message": "Файл"
+  },
+  "upload_clipboard": {
+    "message": "Буфер обміну"
+  },
+  "upload_upload_files": {
+    "message": "Завантажити файли"
+  },
+  "upload_drag_files": {
+    "message": "або перетягніть сюди"
+  },
+  "upload_file_limit": {
+    "message": "Файли SVG до 10 МБ"
+  },
+  "upload_item": {
+    "message": "елем."
+  },
+  "upload_uploaded": {
+    "message": "завантажено"
+  },
+  "upload_error": {
+    "message": "Недійсний SVG, перевірте рядок і спробуйте ще раз"
+  },
+  "details_optimize": {
+    "message": "Оптимізація"
+  },
+  "details_format": {
+    "message": "Форматувати"
+  },
+  "details_live": {
+    "message": "Це редактор у реальному часі, спробуйте змінити код"
+  },
+  "details_download": {
+    "message": "Завантажити"
+  },
+  "details_settings": {
+    "message": "Налаштування"
+  },
+  "details_floating_tooltip": {
+    "message": "Точність дробових чисел. Передається кожному плагіну, який підтримує цей параметр."
+  },
+  "details_plugin": {
+    "message": "Плагіни"
+  },
+  "details_set_default": {
+    "message": "Зробити типовим"
+  },
+  "details_default": {
+    "message": "Типові налаштування"
+  },
+  "details_svgo_default": {
+    "message": "Типові SVGO"
+  },
+  "details_deselect_all": {
+    "message": "Зняти всі"
+  },
+  "details_preview": {
+    "message": "Попередній перегляд"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Data URI"
+  },
+  "details_svgr": {
+    "message": "Параметри SVGR"
+  },
+  "details_component_name": {
+    "message": "Назва компонента"
+  },
+  "details_component_desc": {
+    "message": "Назва експортованого компонента"
+  },
+  "details_dimensions": {
+    "message": "Розміри"
+  },
+  "details_dimensions_desc": {
+    "message": "Зберігати атрибути width і height кореневого тегу SVG"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Передавати forward ref до кореневого тегу SVG"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Перетворити всі вузли SVG на великі літери та використати спеціальний шаблон з імпортами react-native-svg. Усі непідтримувані вузли буде видалено."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Генерувати визначення типів для TypeScript"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Обгорнути експортований компонент у React.memo"
+  },
+  "details_background_color": {
+    "message": "Колір фону"
+  },
+  "details_svgr_error": {
+    "message": "Помилка створення компонента SVGR"
+  },
+  "details_are_you_sure": {
+    "message": "Ви впевнені, що хочете вийти? Ваші зміни буде втрачено."
+  },
+  "details_edit_svg": {
+    "message": "Редагувати SVG"
+  },
+  "details_reset_changes": {
+    "message": "Скинути зміни"
+  },
+  "details_save_changes": {
+    "message": "Зберегти зміни"
+  },
+  "onboarding_title": {
+    "message": "Початок роботи"
+  },
+  "onboarding_new": {
+    "message": "Що нового"
+  },
+  "onboarding_version": {
+    "message": "Версія 5"
+  },
+  "onboarding_desc": {
+    "message": "Запустіть SVG Gobbler, натиснувши значок розширення на панелі інструментів або клацнувши правою кнопкою на сторінці й вибравши пункт меню SVG Gobbler."
+  },
+  "onboarding_launch": {
+    "message": "Проглинути цю сторінку"
+  },
+  "onboarding_visit": {
+    "message": "Відвідати GitHub"
+  },
+  "settings_about": {
+    "message": "Про розширення"
+  },
+  "settings_about_desc": {
+    "message": "Трохи історії розширення SVG Gobbler і як його підтримати."
+  },
+  "settings_contribute": {
+    "message": "Зробити внесок"
+  },
+  "settings_contribute_desc": {
+    "message": "Розширення SVG Gobbler має відкритий код і доступне для"
+  },
+  "settings_contribute_desc_2": {
+    "message": "внесків на GitHub"
+  },
+  "settings_bug": {
+    "message": "Повідомити про помилку"
+  },
+  "settings_bug_desc": {
+    "message": "Знайшли помилку або маєте запит на функцію?"
+  },
+  "settings_open_issue": {
+    "message": "Створити issue на GitHub"
+  },
+  "settings_disclaimer": {
+    "message": "Застереження"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Це браузерне розширення з відкритим кодом створено для полегшення завантаження SVG-іконок із вебсайтів для особистого, освітнього або законного професійного використання. Користувачі мають поважати права інтелектуальної власності й не використовувати цей інструмент для порушення авторських прав або в комерційних цілях без належного дозволу."
+  },
+  "settings_default_svgo": {
+    "message": "Типова конфігурація SVGO"
+  },
+  "settings_default_svgo_desc": {
+    "message": "Типова конфігурація плагінів SVGO, яка використовуватиметься під час запуску SVG Gobbler."
+  },
+  "settings_export": {
+    "message": "Експорт"
+  },
+  "settings_export_desc": {
+    "message": "Параметри конфігурації панелі експорту."
+  },
+  "settings_general": {
+    "message": "Загальні"
+  },
+  "settings_general_desc": {
+    "message": "Налаштуйте роботу SVG Gobbler у вашому браузері. Ці налаштування стосуються лише цього профілю браузера."
+  },
+  "settings_kbd": {
+    "message": "Комбінація клавіш"
+  },
+  "settings_kbd_desc": {
+    "message": "Поточна комбінація клавіш для запуску SVG Gobbler:"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Щоб змінити або видалити цю комбінацію"
+  },
+  "settings_kbd_desc_3": {
+    "message": "відкрийте сторінку комбінацій клавіш розширень"
+  },
+  "settings_settings": {
+    "message": "Налаштування"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Колір полотна"
+  },
+  "topbar_canvas": {
+    "message": "Змінити колір полотна"
+  },
+  "topbar_upload": {
+    "message": "Завантажити"
+  },
+  "topbar_size": {
+    "message": "Розмір"
+  },
+  "topbar_sort_none": {
+    "message": "Немає"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Розмір файлу: за зростанням"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Розмір файлу: за спаданням"
+  },
+  "topbar_sort": {
+    "message": "Сортування"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Останнє редагування: нові"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Останнє редагування: старі"
+  },
+  "topbar_color_tooltip": {
+    "message": "Колірний режим"
+  },
+  "topbar_color": {
+    "message": "Перемкнути колірний режим"
+  },
+  "topbar_view": {
+    "message": "Вигляд"
+  },
+  "topbar_hide_cors": {
+    "message": "Приховати обмежені CORS"
+  },
+  "topbar_collection": {
+    "message": "Колекція"
+  },
+  "sidebar_create_new": {
+    "message": "Створити нову колекцію"
+  },
+  "sidebar_name": {
+    "message": "Назва"
+  },
+  "sidebar_upload_files": {
+    "message": "Завантажити файли"
+  },
+  "sidebar_drag_files": {
+    "message": "або перетягніть сюди"
+  },
+  "sidebar_file_limit": {
+    "message": "Файли SVG до 10 МБ"
+  },
+  "sidebar_item": {
+    "message": "елем."
+  },
+  "sidebar_uploaded": {
+    "message": "завантажено"
+  },
+  "sidebar_create_collection": {
+    "message": "Створити колекцію"
+  },
+  "sidebar_cancel": {
+    "message": "Скасувати"
+  },
+  "sidebar_close": {
+    "message": "Закрити бічну панель"
+  },
+  "sidebar_reset": {
+    "message": "Скинути середовище"
+  },
+  "sidebar_review": {
+    "message": "Залишити відгук"
+  },
+  "sidebar_support": {
+    "message": "Підтримати SVG Gobbler"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler безкоштовний,"
+  },
+  "sidebar_open": {
+    "message": "з відкритим кодом"
+  },
+  "sidebar_support_2": {
+    "message": "і працює виключно на позитивних емоціях. Якщо у вас виникла проблема або бракує якоїсь функції, будь ласка, створіть issue або напишіть на ross@rossmoody.com, щоб це виправили, перш ніж залишати поганий відгук."
+  },
+  "sidebar_support_3": {
+    "message": "Якщо вам подобається SVG Gobbler, будь ласка, залиште відгук, щоб допомогти іншим його знайти."
+  },
+  "sidebar_support_submit": {
+    "message": "Надіслати відгук"
+  },
+  "sidebar_new_collection": {
+    "message": "Нова колекція"
+  },
+  "sidebar_settings": {
+    "message": "Налаштування"
+  },
+  "export_apply": {
+    "message": "Застосувати"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Очистити атрибути"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Видаляє зайві пробіли зі значень атрибутів. Ключі атрибутів не змінюються й не видаляються, навіть якщо значення стає порожнім після оптимізації."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "Очистити enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Видаляє атрибут enable-background, якщо він не використовується в елементі filter"
+  },
+  "svgo_cleanupIDs": {
+    "message": "Очистити ID"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Видаляє невикористані ID і скорочує ID, на які посилаються інші елементи."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Очистити числові значення"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Округлює числові значення та видаляє одиницю 'px', оскільки вона є типовою."
+  },
+  "svgo_collapsGroups": {
+    "message": "Згорнути групи"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Знаходить групи, які фактично нічого не роблять, і розгортає їх, зберігаючи вміст груп."
+  },
+  "svgo_convertColors": {
+    "message": "Перетворити кольори"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Перетворює посилання на кольори на найкоротший еквівалент."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Перетворити еліпс на коло"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Перетворює еліпси з однаковими радіусами на кола."
+  },
+  "svgo_convertPathData": {
+    "message": "Перетворити дані шляхів"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Оптимізує команди шляхів в елементах <path>, <glyph> і <missing-glyph>. Команди шляхів — це синтаксис атрибута d, де кожен символ є інструкцією для малювання шляхів."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Перетворити фігури на шляхи"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Перетворює базові фігури на елементи <path>."
+  },
+  "svgo_convertTransform": {
+    "message": "Перетворити трансформації"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Об'єднує кілька трансформацій в одну та перетворює матриці на короткі псевдоніми"
+  },
+  "svgo_inlineStyles": {
+    "message": "Вбудувати стилі"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Переносить стилі з елементів <style> в атрибут style відповідних елементів"
+  },
+  "svgo_mergePaths": {
+    "message": "Об'єднати шляхи"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Об'єднує кілька шляхів в один або в елемент <g>, якщо вони мають однакові атрибути"
+  },
+  "svgo_mergeStyles": {
+    "message": "Об'єднати стилі"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Об'єднує кілька елементів style в один"
+  },
+  "svgo_minifyStyles": {
+    "message": "Мініфікувати стилі"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "Мініфікує елементи <style> за допомогою CSSO"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Перенести атрибути елементів у групу"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Переносить атрибути елементів до групи, що їх містить"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Перенести атрибути групи в елементи"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Переносить деякі атрибути групи до вкладених елементів"
+  },
+  "svgo_removeComments": {
+    "message": "Видалити коментарі"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Видаляє XML-коментарі з документа. XML-коментарі — це вміст між '<!--' і '-->', який не впливає на відображення"
+  },
+  "svgo_removeDesc": {
+    "message": "Видалити опис"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Видаляє елемент <desc> з документа, якщо він порожній або, схоже, містить лише згадку про редактор"
+  },
+  "svgo_removeDoctype": {
+    "message": "Видалити doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Видаляє визначення типу документа (DOCTYPE) з SVG"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Видалити дані просторів імен редакторів"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Видаляє всі простори імен XML, елементи й атрибути, пов'язані з популярними векторними редакторами"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Видалити порожні атрибути"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Видаляє атрибути з порожніми значеннями"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Видалити порожні контейнери"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Видаляє з документа елементи-контейнери без дочірніх елементів або значущих атрибутів"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Видалити порожній текст"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Видаляє текстові елементи без значущих атрибутів"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Видалити приховані елементи"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Видаляє з документа приховані або невидимі елементи. Це можуть бути елементи з нульовими шириною та висотою або просто приховані за допомогою CSS"
+  },
+  "svgo_removeMetadata": {
+    "message": "Видалити метадані"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Видаляє елемент <metadata> з документа. Метадані не впливають на відображення, тому з погляду оптимізації їх завжди можна безпечно видалити"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Видалити неуспадковувані атрибути груп"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Видаляє неуспадковувані атрибути представлення груп у дочірніх елементах"
+  },
+  "svgo_removeTitle": {
+    "message": "Видалити заголовок"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Видаляє елемент <title> з документа."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Видалити невідомі та типові"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Видаляє невідомі елементи й атрибути, а також атрибути з типовими значеннями"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Видалити невикористані простори імен"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Видаляє з документа невикористані оголошення просторів імен"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Видалити непотрібні defs"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Видаляє дочірні елементи <defs>, які не мають ID для посилання."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Видалити непотрібні stroke і fill"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Видаляє непотрібні атрибути stroke і fill"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "Видалити XML-інструкції"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Видаляє інструкції обробки XML"
+  },
+  "svgo_sortAttrs": {
+    "message": "Сортувати атрибути"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Сортує атрибути в усіх елементах документа. Це не зменшує розмір SVG, але покращує читабельність і може покращити роботу алгоритмів стиснення"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Сортувати дочірні елементи defs"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Сортує всі дочірні елементи в '<defs>'. Це не зменшує розмір SVG, але може покращити роботу алгоритмів стиснення"
+  },
+  "svgo_removeViewBox": {
+    "message": "Видалити viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Видаляє атрибут viewBox, якщо висота й ширина збігаються"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Очистити списки значень"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Округлює числові значення в атрибутах, як-от viewBox, enable-background і points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Перетворити одноточкові градієнти"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Перетворює вузли <linearGradient> і <radialGradient>, які фактично є суцільним кольором, на цей колір"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Перетворити стилі на атрибути"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Перетворює атрибути представлення у стилях елементів на еквівалентні XML-атрибути"
+  },
+  "svgo_prefixIds": {
+    "message": "Префікси ID"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Додає до ID елементів і назв класів префікс із назви файлу. Типово 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Видалити розміри"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Видаляє атрибути width і height з кореневого елемента <svg>, якщо вони задані, і замінює їх атрибутом viewBox, якщо його немає"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Видалити шляхи поза полотном"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Видаляє елементи <path>, які намальовано поза межами viewBox"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Видалити растрові зображення"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Видаляє вбудовані JPEG, PNG і GIF з документа"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Видалити елементи script"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Видаляє елементи <script> з документа"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Видалити елементи style"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Видаляє елементи <style> з документа"
+  },
+  "svgo_removeXMLNS": {
+    "message": "Видалити XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Видаляє атрибут xmlns з кореневого елемента <svg> документа"
+  },
+  "svgo_reusePaths": {
+    "message": "Повторно використовувати шляхи"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Створює визначення для схожих шляхів і замінює елементи <path> елементами <use>, які посилаються на одне визначення <path>"
+  },
+  "zoom_in": {
+    "message": "Збільшити"
+  },
+  "zoom_out": {
+    "message": "Зменшити"
+  },
+  "name": {
+    "message": "Назва"
+  },
+  "export_prefix_names": {
+    "message": "Префікси назв файлів"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Замінити назви іконок нумерованим префіксом"
+  },
+  "settings_merge_label": {
+    "message": "Об'єднувати колекції з однаковою URL-адресою джерела"
+  },
+  "settings_merge_tooltip": {
+    "message": "Автоматично об'єднувати колекції з однаковими SVG, що мають ту саму URL-адресу джерела"
+  },
+  "settings_importing": {
+    "message": "Імпорт"
+  },
+  "settings_importing_desc": {
+    "message": "Типові параметри імпорту колекцій."
+  },
+  "settings_collections_title": {
+    "message": "Колекції"
+  },
+  "settings_collections_desc": {
+    "message": "Налаштування та параметри даних і історії колекцій"
+  },
+  "settings_reset_title": {
+    "message": "Скинути SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "Очистити всі колекції та дані SVG Gobbler з локального сховища. Це поверне SVG Gobbler до початкового стану"
+  },
+  "settings_reset_action": {
+    "message": "Скинути SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "Експортувати дані як JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "Експортувати всі колекції та дані SVG Gobbler у файл JSON."
+  },
+  "settings_export_all_svg_title": {
+    "message": "Експортувати SVG як zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Завантажити всі дані з усіх колекцій як SVG у zip-файлі."
+  },
+  "settings_export_all_svg_button": {
+    "message": "Експортувати SVG"
+  },
+  "onboarding_card_color": {
+    "message": "Погано видно білі SVG? Змініть колір полотна 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Чи знаєте ви, що сюди можна вставляти SVG?"
+  },
+  "paste_cue_desc": {
+    "message": "Швидко додавайте SVG до будь-якої колекції, вставляючи їх безпосередньо в перегляд колекції."
+  },
+  "paste_cue_action": {
+    "message": "Готово"
+  },
+  "view_always_show_size": {
+    "message": "Показувати розміри файлів SVG"
+  },
+  "download_all": {
+    "message": "Завантажити все"
+  },
+  "selected": {
+    "message": "вибрано"
+  },
+  "export_download_sprite": {
+    "message": "Завантажити"
+  },
+  "export_sprite_prefix": {
+    "message": "Префікси ID"
+  },
+  "export_sprite_suffix": {
+    "message": "Суфікси ID"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Додати префікс до ID кожної іконки"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Додати суфікс до ID кожної іконки"
+  },
+  "view_show_name": {
+    "message": "Показувати назви SVG"
+  },
+  "view_show_feature_notice": {
+    "message": "Нові режими перегляду!"
+  },
+  "sidebar_feedback": {
+    "message": "Надіслати відгук"
+  },
+  "feedback_email": {
+    "message": "Ел. пошта"
+  },
+  "feedback_email_optional": {
+    "message": "(необов'язково)"
+  },
+  "feedback_feedback": {
+    "message": "Відгук"
+  },
+  "feedback_email_optional_description": {
+    "message": "Якщо ви хочете отримати відповідь від розробника та подяку за відгук"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "За алфавітом: А–Я"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "За алфавітом: Я–А"
+  },
+  "settings_sort_collections_label": {
+    "message": "Сортувати колекції за алфавітом"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Автоматично сортувати колекції на бічній панелі за алфавітом під час кожного запуску SVG Gobbler"
+  },
+  "settings_export_title": {
+    "message": "Експорт"
+  },
+  "settings_export__desc": {
+    "message": "Керуйте даними й експортуйте їх у різних форматах із SVG Gobbler."
+  },
+  "edit_apply": {
+    "message": "Застосувати"
+  },
+  "edit_applied": {
+    "message": "Застосовано"
+  },
+  "edit_properties": {
+    "message": "Властивості"
+  },
+  "edit_custom_name": {
+    "message": "Назва власної властивості"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "Назва властивості, яку буде застосовано до елемента SVG"
+  },
+  "edit_custom_value": {
+    "message": "Значення власної властивості"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "Значення властивості, яке буде застосовано до елемента SVG"
+  },
+  "edit_reset": {
+    "message": "Скинути"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Клас"
+  },
+  "edit_style": {
+    "message": "Стиль"
+  },
+  "edit_height": {
+    "message": "Висота"
+  },
+  "edit_width": {
+    "message": "Ширина"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Заливка"
+  },
+  "edit_id_tooltip": {
+    "message": "Рядок для властивості id вибраних SVG. Замінить наявний id"
+  },
+  "edit_class_tooltip": {
+    "message": "Рядок для властивості class вибраних SVG. Замінить наявний class"
+  },
+  "edit_style_tooltip": {
+    "message": "Рядок для властивості style вибраних SVG. Замінить наявний style"
+  },
+  "edit_height_tooltip": {
+    "message": "Рядок для властивості height вибраних SVG. Замінить наявну height"
+  },
+  "edit_width_tooltip": {
+    "message": "Рядок для властивості width вибраних SVG. Замінить наявну width"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "Рядок для властивості viewBox вибраних SVG. Замінить наявний viewBox"
+  },
+  "edit_fill_tooltip": {
+    "message": "Рядок для властивості fill вибраних SVG. Замінить наявний fill"
+  },
+  "drop_files": {
+    "message": "Перетягніть файли"
+  },
+  "to_upload": {
+    "message": "для завантаження"
+  },
+  "launch_gobbler": {
+    "message": "Запуск SVG Gobbler"
+  },
+  "launch_gobbler_desc": {
+    "message": "Налаштування запуску розширення"
+  },
+  "context_title": {
+    "message": "Показувати SVG Gobbler у контекстному меню"
+  },
+  "context_desc": {
+    "message": "Показувати пункт запуску розширення в контекстному меню під час клацання правою кнопкою на сторінці"
+  },
+  "storage_warning_title": {
+    "message": "Сховище майже заповнене"
+  },
+  "storage_warning_desc": {
+    "message": "Видаліть колекції, щоб уникнути помилок."
+  },
+  "storage_error_title": {
+    "message": "Не вдалося зберегти зміни"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler не вдалося записати дані у сховище браузера. Ваші останні зміни можуть бути втрачені після перезавантаження сторінки."
+  }
+}

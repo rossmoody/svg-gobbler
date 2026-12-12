@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Tampilkan dialog konfirmasi sebelum menghapus koleksi"
+  },
+  "confirm_delete": {
+    "message": "Konfirmasi penghapusan koleksi"
+  },
+  "copy_base64_uri": {
+    "message": "Salin URI base64"
+  },
+  "copy_uri": {
+    "message": "Salin URI data"
+  },
+  "you_sure": {
+    "message": "Apakah Anda yakin ingin menghapus"
+  },
+  "undone": {
+    "message": "Tindakan ini tidak dapat diurungkan."
+  },
+  "remove": {
+    "message": "Hapus"
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "optimize": {
+    "message": "Optimalkan"
+  },
+  "optimized": {
+    "message": "Dioptimalkan"
+  },
+  "empty_title": {
+    "message": "Tidak ada SVG yang ditemukan"
+  },
+  "empty_desc": {
+    "message": "Pilih atau seret SVG ke area ini untuk mengunggahnya ke koleksi ini"
+  },
+  "empty_action": {
+    "message": "Unggah SVG"
+  },
+  "error_title": {
+    "message": "Ups! Terjadi kesalahan"
+  },
+  "error_desc": {
+    "message": "Berikan detail yang membantu atau URL halaman sumber yang bersedia Anda bagikan saat kesalahan ini terjadi agar kami dapat memperbaikinya"
+  },
+  "error_action": {
+    "message": "Muat ulang"
+  },
+  "error_primary_action": {
+    "message": "Kirim"
+  },
+  "error_input_label": {
+    "message": "Detail kesalahan"
+  },
+  "feedback_title": {
+    "message": "Singkat saja, fitur apa yang menurut Anda belum dimiliki SVG Gobbler?"
+  },
+  "feedback_placeholder": {
+    "message": "Saya harap SVG Gobbler bisa..."
+  },
+  "feedback_primary_action": {
+    "message": "Kirim"
+  },
+  "feedback_secondary_action": {
+    "message": "Batal"
+  },
+  "no_results_title": {
+    "message": "Tidak ada SVG untuk ditampilkan"
+  },
+  "no_results_desc": {
+    "message": "Coba ubah filter, pencarian, atau pengaturan tampilan untuk menampilkan SVG"
+  },
+  "review_title": {
+    "message": "Mau memberi ulasan singkat?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler gratis dan sumber terbuka. Bantu orang lain menemukannya dengan memberi 5 bintang."
+  },
+  "review_primary_action": {
+    "message": "Beri ulasan"
+  },
+  "review_secondary_action": {
+    "message": "Tutup"
+  },
+  "card_open": {
+    "message": "Buka"
+  },
+  "card_tooltip_cors": {
+    "message": "SVG ini dibatasi oleh kebijakan berbagi sumber daya lintas asal (CORS) dan tidak dapat diedit atau diekspor langsung dari SVG Gobbler"
+  },
+  "card_onboarding_context": {
+    "message": "Klik kanan untuk menu konteks"
+  },
+  "card_action_copy": {
+    "message": "Salin asli"
+  },
+  "card_action_copy_optimized": {
+    "message": "Salin versi optimal"
+  },
+  "card_action_download": {
+    "message": "Unduh asli"
+  },
+  "card_action_duplicate": {
+    "message": "Duplikat"
+  },
+  "card_action_delete": {
+    "message": "Hapus"
+  },
+  "card_action_original": {
+    "message": "Asli"
+  },
+  "card_action_optimized": {
+    "message": "Dioptimalkan"
+  },
+  "export_size": {
+    "message": "Ukuran"
+  },
+  "export_quality": {
+    "message": "Kualitas"
+  },
+  "export_optimize_exports": {
+    "message": "Optimalkan ekspor"
+  },
+  "export_pretty": {
+    "message": "Keluaran rapi"
+  },
+  "export_floating": {
+    "message": "Presisi desimal"
+  },
+  "export_filename": {
+    "message": "Nama file"
+  },
+  "export_filetype": {
+    "message": "Jenis file"
+  },
+  "export_export_filename": {
+    "message": "Nama file zip"
+  },
+  "export_filename_prefix": {
+    "message": "Awalan file"
+  },
+  "export_prefix_tooltip": {
+    "message": "Awalan yang akan ditambahkan di awal setiap nama file."
+  },
+  "export_copy_clipboard": {
+    "message": "Salin ke papan klip"
+  },
+  "export_copied": {
+    "message": "Disalin"
+  },
+  "export_download": {
+    "message": "Unduh"
+  },
+  "export_files": {
+    "message": "file"
+  },
+  "export_export": {
+    "message": "Ekspor"
+  },
+  "export_settings": {
+    "message": "Pengaturan"
+  },
+  "main_copy": {
+    "message": "Salin"
+  },
+  "main_copy_collection": {
+    "message": "Salin item ke koleksi"
+  },
+  "main_name": {
+    "message": "Nama"
+  },
+  "main_submit": {
+    "message": "Kirim"
+  },
+  "main_cancel": {
+    "message": "Batal"
+  },
+  "main_delete": {
+    "message": "Hapus"
+  },
+  "main_move": {
+    "message": "Pindahkan"
+  },
+  "main_move_collection": {
+    "message": "Pindahkan item ke koleksi"
+  },
+  "main_showing": {
+    "message": "Menampilkan"
+  },
+  "main_of": {
+    "message": "dari"
+  },
+  "main_results": {
+    "message": "hasil"
+  },
+  "main_select": {
+    "message": "Pilih"
+  },
+  "main_all": {
+    "message": "semua"
+  },
+  "main_none": {
+    "message": "tidak ada"
+  },
+  "main_load_more": {
+    "message": "Muat lebih banyak"
+  },
+  "upload_upload": {
+    "message": "Unggah"
+  },
+  "upload_file": {
+    "message": "File"
+  },
+  "upload_clipboard": {
+    "message": "Papan klip"
+  },
+  "upload_upload_files": {
+    "message": "Unggah file"
+  },
+  "upload_drag_files": {
+    "message": "atau seret dan lepas"
+  },
+  "upload_file_limit": {
+    "message": "File SVG hingga 10 MB"
+  },
+  "upload_item": {
+    "message": "item"
+  },
+  "upload_uploaded": {
+    "message": "diunggah"
+  },
+  "upload_error": {
+    "message": "SVG tidak valid, periksa kembali teksnya lalu coba lagi"
+  },
+  "details_optimize": {
+    "message": "Optimalkan"
+  },
+  "details_format": {
+    "message": "Format"
+  },
+  "details_live": {
+    "message": "Ini adalah editor langsung, coba ubah kodenya"
+  },
+  "details_download": {
+    "message": "Unduh"
+  },
+  "details_settings": {
+    "message": "Pengaturan"
+  },
+  "details_floating_tooltip": {
+    "message": "Presisi angka desimal. Akan diteruskan ke setiap plugin yang mendukung parameter ini."
+  },
+  "details_plugin": {
+    "message": "Plugin"
+  },
+  "details_set_default": {
+    "message": "Jadikan default"
+  },
+  "details_default": {
+    "message": "Pengaturan default"
+  },
+  "details_svgo_default": {
+    "message": "Default SVGO"
+  },
+  "details_deselect_all": {
+    "message": "Batalkan semua pilihan"
+  },
+  "details_preview": {
+    "message": "Pratinjau"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "URI data"
+  },
+  "details_svgr": {
+    "message": "Opsi SVGR"
+  },
+  "details_component_name": {
+    "message": "Nama komponen"
+  },
+  "details_component_desc": {
+    "message": "Nama komponen yang diekspor"
+  },
+  "details_dimensions": {
+    "message": "Dimensi"
+  },
+  "details_dimensions_desc": {
+    "message": "Pertahankan atribut width dan height dari tag SVG root"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Berikan forward ref ke tag SVG root"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Ubah semua node SVG menjadi huruf kapital dan gunakan template khusus dengan impor react-native-svg. Semua node yang tidak didukung akan dihapus."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Buat definisi tipe untuk TypeScript"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Bungkus komponen yang diekspor dengan React.memo"
+  },
+  "details_background_color": {
+    "message": "Warna latar belakang"
+  },
+  "details_svgr_error": {
+    "message": "Terjadi kesalahan saat membuat komponen SVGR"
+  },
+  "details_are_you_sure": {
+    "message": "Apakah Anda yakin ingin keluar? Perubahan Anda akan hilang."
+  },
+  "details_edit_svg": {
+    "message": "Edit SVG"
+  },
+  "details_reset_changes": {
+    "message": "Setel ulang perubahan"
+  },
+  "details_save_changes": {
+    "message": "Simpan perubahan"
+  },
+  "onboarding_title": {
+    "message": "Memulai"
+  },
+  "onboarding_new": {
+    "message": "Yang baru"
+  },
+  "onboarding_version": {
+    "message": "Versi 5"
+  },
+  "onboarding_desc": {
+    "message": "Jalankan SVG Gobbler dengan mengeklik ikon ekstensi di toolbar atau dengan mengeklik kanan pada halaman lalu memilih item menu SVG Gobbler."
+  },
+  "onboarding_launch": {
+    "message": "Ambil SVG di halaman ini"
+  },
+  "onboarding_visit": {
+    "message": "Kunjungi GitHub"
+  },
+  "settings_about": {
+    "message": "Tentang"
+  },
+  "settings_about_desc": {
+    "message": "Sedikit sejarah ekstensi SVG Gobbler dan cara mendukungnya."
+  },
+  "settings_contribute": {
+    "message": "Berkontribusi"
+  },
+  "settings_contribute_desc": {
+    "message": "Ekstensi SVG Gobbler bersifat sumber terbuka dan tersedia untuk"
+  },
+  "settings_contribute_desc_2": {
+    "message": "kontribusi di GitHub"
+  },
+  "settings_bug": {
+    "message": "Laporkan bug"
+  },
+  "settings_bug_desc": {
+    "message": "Menemukan bug atau punya permintaan fitur?"
+  },
+  "settings_open_issue": {
+    "message": "Buka issue di GitHub"
+  },
+  "settings_disclaimer": {
+    "message": "Penafian"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Ekstensi browser sumber terbuka ini dibuat dan dimaksudkan untuk memudahkan pengunduhan ikon SVG dari situs web untuk penggunaan pribadi, pendidikan, atau profesional yang sah. Pengguna diharapkan menghormati hak kekayaan intelektual dan tidak menggunakan alat ini untuk melanggar hak cipta atau untuk tujuan komersial tanpa izin yang semestinya."
+  },
+  "settings_default_svgo": {
+    "message": "Konfigurasi SVGO Default"
+  },
+  "settings_default_svgo_desc": {
+    "message": "Konfigurasi plugin SVGO default yang akan digunakan saat menjalankan SVG Gobbler."
+  },
+  "settings_export": {
+    "message": "Ekspor"
+  },
+  "settings_export_desc": {
+    "message": "Pengaturan konfigurasi untuk panel ekspor."
+  },
+  "settings_general": {
+    "message": "Umum"
+  },
+  "settings_general_desc": {
+    "message": "Sesuaikan cara kerja SVG Gobbler di browser Anda. Pengaturan ini khusus untuk profil browser ini."
+  },
+  "settings_kbd": {
+    "message": "Pintasan keyboard"
+  },
+  "settings_kbd_desc": {
+    "message": "Pintasan saat ini untuk menjalankan SVG Gobbler adalah"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Untuk mengedit atau menghapus pintasan ini"
+  },
+  "settings_kbd_desc_3": {
+    "message": "kunjungi halaman pintasan ekstensi"
+  },
+  "settings_settings": {
+    "message": "Pengaturan"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Warna kanvas"
+  },
+  "topbar_canvas": {
+    "message": "Ubah warna kanvas"
+  },
+  "topbar_upload": {
+    "message": "Unggah"
+  },
+  "topbar_size": {
+    "message": "Ukuran"
+  },
+  "topbar_sort_none": {
+    "message": "Tidak ada"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Ukuran file: terkecil ke terbesar"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Ukuran file: terbesar ke terkecil"
+  },
+  "topbar_sort": {
+    "message": "Urutkan"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Terakhir diedit: terbaru"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Terakhir diedit: terlama"
+  },
+  "topbar_color_tooltip": {
+    "message": "Mode warna"
+  },
+  "topbar_color": {
+    "message": "Ganti mode warna"
+  },
+  "topbar_view": {
+    "message": "Tampilan"
+  },
+  "topbar_hide_cors": {
+    "message": "Sembunyikan yang dibatasi CORS"
+  },
+  "topbar_collection": {
+    "message": "Koleksi"
+  },
+  "sidebar_create_new": {
+    "message": "Buat koleksi baru"
+  },
+  "sidebar_name": {
+    "message": "Nama"
+  },
+  "sidebar_upload_files": {
+    "message": "Unggah file"
+  },
+  "sidebar_drag_files": {
+    "message": "atau seret dan lepas"
+  },
+  "sidebar_file_limit": {
+    "message": "File SVG hingga 10 MB"
+  },
+  "sidebar_item": {
+    "message": "item"
+  },
+  "sidebar_uploaded": {
+    "message": "diunggah"
+  },
+  "sidebar_create_collection": {
+    "message": "Buat koleksi"
+  },
+  "sidebar_cancel": {
+    "message": "Batal"
+  },
+  "sidebar_close": {
+    "message": "Tutup bilah samping"
+  },
+  "sidebar_reset": {
+    "message": "Setel ulang lingkungan"
+  },
+  "sidebar_review": {
+    "message": "Beri ulasan"
+  },
+  "sidebar_support": {
+    "message": "Dukung SVG Gobbler"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler gratis,"
+  },
+  "sidebar_open": {
+    "message": "sumber terbuka"
+  },
+  "sidebar_support_2": {
+    "message": "dan sepenuhnya berjalan dengan energi positif. Jika Anda mengalami masalah atau menginginkan fungsi yang belum ada, silakan buat issue atau kirim email ke ross@rossmoody.com agar dapat diperbaiki sebelum memberikan ulasan buruk."
+  },
+  "sidebar_support_3": {
+    "message": "Jika Anda menyukai SVG Gobbler, mohon pertimbangkan untuk memberikan ulasan agar orang lain dapat menemukannya."
+  },
+  "sidebar_support_submit": {
+    "message": "Kirim ulasan"
+  },
+  "sidebar_new_collection": {
+    "message": "Koleksi baru"
+  },
+  "sidebar_settings": {
+    "message": "Pengaturan"
+  },
+  "export_apply": {
+    "message": "Terapkan"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Bersihkan atribut"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Menghapus spasi berlebih dari nilai atribut. Ini tidak akan mengubah kunci atribut, juga tidak menghapusnya jika nilainya menjadi kosong setelah optimasi."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "Bersihkan enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Menghapus atribut enable-background, kecuali jika digunakan dalam elemen filter"
+  },
+  "svgo_cleanupIDs": {
+    "message": "Bersihkan ID"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Menghapus ID yang tidak digunakan dan memperpendek ID yang dirujuk oleh elemen lain."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Bersihkan nilai numerik"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Membulatkan nilai numerik dan menghapus satuannya jika berupa 'px' karena itu adalah default."
+  },
+  "svgo_collapsGroups": {
+    "message": "Ciutkan grup"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Menemukan grup yang sebenarnya tidak berfungsi dan meratakannya, dengan tetap mempertahankan isinya."
+  },
+  "svgo_convertColors": {
+    "message": "Konversi warna"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Mengonversi referensi warna ke padanan terpendeknya."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Konversi elips ke lingkaran"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Mengonversi elips dengan jari-jari yang sama menjadi lingkaran."
+  },
+  "svgo_convertPathData": {
+    "message": "Konversi data path"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Mengoptimalkan perintah path dalam elemen <path>, <glyph>, dan <missing-glyph>. Perintah path adalah sintaks yang digunakan dalam atribut d; setiap karakter mewakili instruksi untuk menggambar path."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Konversi bentuk ke path"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Mengonversi bentuk dasar menjadi elemen <path>."
+  },
+  "svgo_convertTransform": {
+    "message": "Konversi transformasi"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Menggabungkan beberapa transformasi menjadi satu dan mengonversi matriks ke alias pendek"
+  },
+  "svgo_inlineStyles": {
+    "message": "Gaya inline"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Menggabungkan gaya dari elemen <style> ke atribut style pada elemen yang cocok"
+  },
+  "svgo_mergePaths": {
+    "message": "Gabungkan path"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Menggabungkan beberapa path menjadi satu, atau ke dalam elemen <g> jika memiliki atribut yang sama"
+  },
+  "svgo_mergeStyles": {
+    "message": "Gabungkan gaya"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Menggabungkan beberapa elemen style menjadi satu"
+  },
+  "svgo_minifyStyles": {
+    "message": "Perkecil gaya"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "Memperkecil elemen <style> dengan CSSO"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Pindahkan atribut elemen ke grup"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Memindahkan atribut elemen ke grup yang membungkusnya"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Pindahkan atribut grup ke elemen"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Memindahkan beberapa atribut grup ke elemen di dalamnya"
+  },
+  "svgo_removeComments": {
+    "message": "Hapus komentar"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Menghapus komentar XML dari dokumen. Komentar XML adalah konten di antara sintaks '<!--' dan '-->', dan tidak memengaruhi rendering"
+  },
+  "svgo_removeDesc": {
+    "message": "Hapus deskripsi"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Menghapus elemen <desc> dari dokumen jika elemen <desc> kosong atau tampaknya hanya berisi atribusi editor"
+  },
+  "svgo_removeDoctype": {
+    "message": "Hapus doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Menghapus Document Type Definition, juga dikenal sebagai DOCTYPE, dari SVG"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Hapus data namespace editor"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Menghapus semua namespace XML, elemen, dan atribut yang terkait dengan perangkat lunak pengeditan vektor populer"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Hapus atribut kosong"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Menghapus atribut dengan nilai kosong"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Hapus kontainer kosong"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Menghapus elemen kontainer dalam dokumen yang tidak memiliki turunan atau atribut yang bermakna"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Hapus teks kosong"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Menghapus elemen teks yang tidak memiliki atribut yang bermakna"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Hapus elemen tersembunyi"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Menghapus elemen tersembunyi atau tidak terlihat dari dokumen. Ini dapat berupa elemen dengan lebar dan tinggi 0, atau elemen yang hanya disembunyikan dengan CSS"
+  },
+  "svgo_removeMetadata": {
+    "message": "Hapus metadata"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Menghapus elemen <metadata> dari dokumen. Metadata tidak memengaruhi rendering. Dari sisi optimasi, elemen ini selalu dapat dihapus dengan aman"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Hapus atribut grup yang tidak dapat diwariskan"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Menghapus atribut presentasi grup yang tidak dapat diwariskan ke turunan"
+  },
+  "svgo_removeTitle": {
+    "message": "Hapus judul"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Menghapus elemen <title> dari dokumen."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Hapus yang tidak dikenal dan default"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Menghapus elemen dan atribut yang tidak dikenal, serta atribut yang disetel ke nilai default-nya"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Hapus namespace yang tidak digunakan"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Menghapus deklarasi namespace yang tidak digunakan dari dokumen"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Hapus defs yang tidak berguna"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Menghapus turunan elemen <defs> yang tidak memiliki ID untuk dirujuk."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Hapus stroke dan fill yang tidak berguna"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Menghapus atribut stroke dan fill yang tidak berguna"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "Hapus instruksi XML"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Menghapus instruksi pemrosesan XML"
+  },
+  "svgo_sortAttrs": {
+    "message": "Urutkan atribut"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Mengurutkan atribut pada semua elemen dalam dokumen. Ini tidak mengurangi ukuran SVG, tetapi meningkatkan keterbacaan dan dapat meningkatkan kinerja algoritma kompresi"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Urutkan turunan defs"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Mengurutkan semua turunan dalam elemen '<defs>'. Ini tidak mengurangi ukuran SVG, tetapi dapat meningkatkan kinerja algoritma kompresi"
+  },
+  "svgo_removeViewBox": {
+    "message": "Hapus viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Menghapus atribut viewBox jika tinggi dan lebarnya identik"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Bersihkan daftar nilai"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Membulatkan nilai numerik dalam atribut, seperti pada viewBox, enable-background, dan points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Konversi gradien satu titik"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Mengonversi node <linearGradient> dan <radialGradient> yang sebenarnya berupa warna solid menjadi warna tersebut"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Konversi gaya ke atribut"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Mengonversi atribut presentasi dalam gaya elemen menjadi atribut XML yang setara"
+  },
+  "svgo_prefixIds": {
+    "message": "Beri awalan ID"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Memberi awalan pada ID elemen dan nama kelas dengan nama file yang diberikan. Default-nya 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Hapus dimensi"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Menghapus atribut width dan height dari elemen <svg> teratas jika ada, dan menggantinya dengan atribut viewBox jika belum ada"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Hapus path di luar kanvas"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Menghapus elemen <path> yang digambar di luar viewBox"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Hapus gambar raster"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Menghapus gambar JPEG, PNG, dan GIF inline dari dokumen"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Hapus elemen script"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Menghapus elemen <script> dari dokumen"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Hapus elemen style"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Menghapus elemen <style> dari dokumen"
+  },
+  "svgo_removeXMLNS": {
+    "message": "Hapus XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Menghapus atribut xmlns dari elemen <svg> teratas dalam dokumen"
+  },
+  "svgo_reusePaths": {
+    "message": "Gunakan ulang path"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Membuat definisi untuk path yang serupa, dan mengganti elemen <path> dengan elemen <use> yang merujuk ke satu definisi <path>"
+  },
+  "zoom_in": {
+    "message": "Perbesar"
+  },
+  "zoom_out": {
+    "message": "Perkecil"
+  },
+  "name": {
+    "message": "Nama"
+  },
+  "export_prefix_names": {
+    "message": "Beri awalan nama file"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Ganti nama ikon terkait dengan awalan bernomor"
+  },
+  "settings_merge_label": {
+    "message": "Gabungkan koleksi dengan URL sumber yang sama"
+  },
+  "settings_merge_tooltip": {
+    "message": "Otomatis gabungkan koleksi berisi SVG identik yang memiliki URL sumber yang sama"
+  },
+  "settings_importing": {
+    "message": "Impor"
+  },
+  "settings_importing_desc": {
+    "message": "Pengaturan konfigurasi default untuk mengimpor koleksi."
+  },
+  "settings_collections_title": {
+    "message": "Koleksi"
+  },
+  "settings_collections_desc": {
+    "message": "Pengaturan dan opsi konfigurasi untuk data dan riwayat koleksi"
+  },
+  "settings_reset_title": {
+    "message": "Setel ulang SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "Hapus semua koleksi dan data terkait SVG Gobbler dari penyimpanan lokal. Ini akan mengembalikan SVG Gobbler ke kondisi awal"
+  },
+  "settings_reset_action": {
+    "message": "Setel ulang SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "Ekspor data sebagai JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "Ekspor semua koleksi dan data terkait SVG Gobbler sebagai file JSON."
+  },
+  "settings_export_all_svg_title": {
+    "message": "Ekspor SVG sebagai zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Unduh semua data sebagai SVG dari semua koleksi dalam satu file zip."
+  },
+  "settings_export_all_svg_button": {
+    "message": "Ekspor SVG"
+  },
+  "onboarding_card_color": {
+    "message": "Kesulitan melihat SVG berwarna putih? Ubah warna kanvas 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Tahukah Anda bahwa Anda bisa menempelkan SVG di sini?"
+  },
+  "paste_cue_desc": {
+    "message": "Tambahkan SVG ke koleksi mana pun dengan cepat dengan menempelkannya langsung ke tampilan koleksi."
+  },
+  "paste_cue_action": {
+    "message": "Selesai"
+  },
+  "view_always_show_size": {
+    "message": "Lihat ukuran file SVG"
+  },
+  "download_all": {
+    "message": "Unduh semua"
+  },
+  "selected": {
+    "message": "dipilih"
+  },
+  "export_download_sprite": {
+    "message": "Unduh"
+  },
+  "export_sprite_prefix": {
+    "message": "Beri awalan ID"
+  },
+  "export_sprite_suffix": {
+    "message": "Beri akhiran ID"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Tambahkan awalan ke ID setiap ikon"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Tambahkan akhiran ke ID setiap ikon"
+  },
+  "view_show_name": {
+    "message": "Lihat nama SVG"
+  },
+  "view_show_feature_notice": {
+    "message": "Tampilan Baru!"
+  },
+  "sidebar_feedback": {
+    "message": "Kirim masukan"
+  },
+  "feedback_email": {
+    "message": "Email"
+  },
+  "feedback_email_optional": {
+    "message": "(opsional)"
+  },
+  "feedback_feedback": {
+    "message": "Masukan"
+  },
+  "feedback_email_optional_description": {
+    "message": "Jika Anda ingin mendapat balasan dari pengembang dan kredit atas masukan Anda"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Alfabetis: A ke Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Alfabetis: Z ke A"
+  },
+  "settings_sort_collections_label": {
+    "message": "Urutkan koleksi secara alfabetis"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Otomatis urutkan koleksi di bilah samping secara alfabetis setiap kali SVG Gobbler dijalankan"
+  },
+  "settings_export_title": {
+    "message": "Ekspor"
+  },
+  "settings_export__desc": {
+    "message": "Kelola dan ekspor data dalam berbagai format dari dalam SVG Gobbler."
+  },
+  "edit_apply": {
+    "message": "Terapkan"
+  },
+  "edit_applied": {
+    "message": "Diterapkan"
+  },
+  "edit_properties": {
+    "message": "Properti"
+  },
+  "edit_custom_name": {
+    "message": "Nama properti kustom"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "Nama properti yang akan diterapkan ke elemen SVG"
+  },
+  "edit_custom_value": {
+    "message": "Nilai properti kustom"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "Nilai properti yang akan diterapkan ke elemen SVG"
+  },
+  "edit_reset": {
+    "message": "Setel ulang"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Kelas"
+  },
+  "edit_style": {
+    "message": "Gaya"
+  },
+  "edit_height": {
+    "message": "Tinggi"
+  },
+  "edit_width": {
+    "message": "Lebar"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Isian"
+  },
+  "edit_id_tooltip": {
+    "message": "String yang akan diterapkan ke properti id pada SVG yang dipilih. Akan menggantikan id yang ada"
+  },
+  "edit_class_tooltip": {
+    "message": "String yang akan diterapkan ke properti class pada SVG yang dipilih. Akan menggantikan class yang ada"
+  },
+  "edit_style_tooltip": {
+    "message": "String yang akan diterapkan ke properti style pada SVG yang dipilih. Akan menggantikan style yang ada"
+  },
+  "edit_height_tooltip": {
+    "message": "String yang akan diterapkan ke properti height pada SVG yang dipilih. Akan menggantikan height yang ada"
+  },
+  "edit_width_tooltip": {
+    "message": "String yang akan diterapkan ke properti width pada SVG yang dipilih. Akan menggantikan width yang ada"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "String yang akan diterapkan ke properti viewBox pada SVG yang dipilih. Akan menggantikan viewBox yang ada"
+  },
+  "edit_fill_tooltip": {
+    "message": "String yang akan diterapkan ke properti fill pada SVG yang dipilih. Akan menggantikan fill yang ada"
+  },
+  "drop_files": {
+    "message": "Lepaskan file"
+  },
+  "to_upload": {
+    "message": "untuk mengunggah"
+  },
+  "launch_gobbler": {
+    "message": "Menjalankan SVG Gobbler"
+  },
+  "launch_gobbler_desc": {
+    "message": "Pengaturan cara ekstensi dijalankan"
+  },
+  "context_title": {
+    "message": "Tampilkan SVG Gobbler di menu konteks"
+  },
+  "context_desc": {
+    "message": "Tampilkan opsi untuk menjalankan ekstensi di menu konteks saat mengeklik kanan pada halaman"
+  },
+  "storage_warning_title": {
+    "message": "Penyimpanan hampir penuh"
+  },
+  "storage_warning_desc": {
+    "message": "Hapus koleksi untuk mencegah kesalahan."
+  },
+  "storage_error_title": {
+    "message": "Perubahan tidak dapat disimpan"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler tidak dapat menulis ke penyimpanan browser. Perubahan terakhir Anda mungkin hilang saat halaman dimuat ulang."
+  }
+}

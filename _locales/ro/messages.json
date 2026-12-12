@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Afișează un dialog de confirmare înainte de ștergerea unei colecții"
+  },
+  "confirm_delete": {
+    "message": "Confirmă ștergerea unei colecții"
+  },
+  "copy_base64_uri": {
+    "message": "Copiază URI base64"
+  },
+  "copy_uri": {
+    "message": "Copiază URI de date"
+  },
+  "you_sure": {
+    "message": "Sigur doriți să eliminați"
+  },
+  "undone": {
+    "message": "Această acțiune nu poate fi anulată."
+  },
+  "remove": {
+    "message": "Elimină"
+  },
+  "cancel": {
+    "message": "Anulează"
+  },
+  "optimize": {
+    "message": "Optimizează"
+  },
+  "optimized": {
+    "message": "Optimizat"
+  },
+  "empty_title": {
+    "message": "Nu s-au găsit SVG-uri"
+  },
+  "empty_desc": {
+    "message": "Selectați sau trageți SVG-uri în această zonă pentru a le încărca în această colecție"
+  },
+  "empty_action": {
+    "message": "Încarcă SVG-uri"
+  },
+  "error_title": {
+    "message": "Hopa! A apărut o eroare"
+  },
+  "error_desc": {
+    "message": "Furnizați orice detalii utile sau URL-uri ale paginii sursă pe care sunteți dispus să le partajați despre momentul apariției erorii, ca să o putem remedia"
+  },
+  "error_action": {
+    "message": "Reîmprospătează"
+  },
+  "error_primary_action": {
+    "message": "Trimite"
+  },
+  "error_input_label": {
+    "message": "Detalii despre eroare"
+  },
+  "feedback_title": {
+    "message": "Pe scurt, ce funcționalitate credeți că îi lipsește SVG Gobbler?"
+  },
+  "feedback_placeholder": {
+    "message": "Mi-aș dori ca SVG Gobbler să poată..."
+  },
+  "feedback_primary_action": {
+    "message": "Trimite"
+  },
+  "feedback_secondary_action": {
+    "message": "Anulează"
+  },
+  "no_results_title": {
+    "message": "Niciun SVG de afișat"
+  },
+  "no_results_desc": {
+    "message": "Încercați să modificați filtrul, căutarea sau setările de vizualizare pentru a afișa SVG-uri"
+  },
+  "review_title": {
+    "message": "Aveți timp pentru o recenzie rapidă?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler este gratuit și open-source. Ajutați-i și pe alții să-l descopere cu 5 stele."
+  },
+  "review_primary_action": {
+    "message": "Scrie o recenzie"
+  },
+  "review_secondary_action": {
+    "message": "Închide"
+  },
+  "card_open": {
+    "message": "Deschide"
+  },
+  "card_tooltip_cors": {
+    "message": "Acest SVG este restricționat de partajarea resurselor între origini (CORS) și nu poate fi editat sau exportat direct din SVG Gobbler"
+  },
+  "card_onboarding_context": {
+    "message": "Clic dreapta pentru meniul contextual"
+  },
+  "card_action_copy": {
+    "message": "Copiază originalul"
+  },
+  "card_action_copy_optimized": {
+    "message": "Copiază varianta optimizată"
+  },
+  "card_action_download": {
+    "message": "Descarcă originalul"
+  },
+  "card_action_duplicate": {
+    "message": "Duplică"
+  },
+  "card_action_delete": {
+    "message": "Șterge"
+  },
+  "card_action_original": {
+    "message": "Original"
+  },
+  "card_action_optimized": {
+    "message": "Optimizat"
+  },
+  "export_size": {
+    "message": "Dimensiune"
+  },
+  "export_quality": {
+    "message": "Calitate"
+  },
+  "export_optimize_exports": {
+    "message": "Optimizează exporturile"
+  },
+  "export_pretty": {
+    "message": "Ieșire formatată"
+  },
+  "export_floating": {
+    "message": "Precizie virgulă mobilă"
+  },
+  "export_filename": {
+    "message": "Nume fișier"
+  },
+  "export_filetype": {
+    "message": "Tip fișier"
+  },
+  "export_export_filename": {
+    "message": "Nume fișier zip"
+  },
+  "export_filename_prefix": {
+    "message": "Prefix fișier"
+  },
+  "export_prefix_tooltip": {
+    "message": "Prefixul care va fi adăugat la începutul fiecărui nume de fișier."
+  },
+  "export_copy_clipboard": {
+    "message": "Copiază în clipboard"
+  },
+  "export_copied": {
+    "message": "Copiat"
+  },
+  "export_download": {
+    "message": "Descarcă"
+  },
+  "export_files": {
+    "message": "fișiere"
+  },
+  "export_export": {
+    "message": "Exportă"
+  },
+  "export_settings": {
+    "message": "Setări"
+  },
+  "main_copy": {
+    "message": "Copiază"
+  },
+  "main_copy_collection": {
+    "message": "Copiază elementele în colecție"
+  },
+  "main_name": {
+    "message": "Nume"
+  },
+  "main_submit": {
+    "message": "Trimite"
+  },
+  "main_cancel": {
+    "message": "Anulează"
+  },
+  "main_delete": {
+    "message": "Șterge"
+  },
+  "main_move": {
+    "message": "Mută"
+  },
+  "main_move_collection": {
+    "message": "Mută elementele în colecție"
+  },
+  "main_showing": {
+    "message": "Se afișează"
+  },
+  "main_of": {
+    "message": "din"
+  },
+  "main_results": {
+    "message": "rezultate"
+  },
+  "main_select": {
+    "message": "Selectează"
+  },
+  "main_all": {
+    "message": "tot"
+  },
+  "main_none": {
+    "message": "nimic"
+  },
+  "main_load_more": {
+    "message": "Încarcă mai multe"
+  },
+  "upload_upload": {
+    "message": "Încarcă"
+  },
+  "upload_file": {
+    "message": "Fișier"
+  },
+  "upload_clipboard": {
+    "message": "Clipboard"
+  },
+  "upload_upload_files": {
+    "message": "Încarcă fișiere"
+  },
+  "upload_drag_files": {
+    "message": "sau trageți și plasați"
+  },
+  "upload_file_limit": {
+    "message": "Fișiere SVG de până la 10 MB"
+  },
+  "upload_item": {
+    "message": "element"
+  },
+  "upload_uploaded": {
+    "message": "încărcat"
+  },
+  "upload_error": {
+    "message": "SVG nevalid, verificați șirul și încercați din nou"
+  },
+  "details_optimize": {
+    "message": "Optimizează"
+  },
+  "details_format": {
+    "message": "Formatează"
+  },
+  "details_live": {
+    "message": "Acesta este un editor live, încercați să modificați codul"
+  },
+  "details_download": {
+    "message": "Descarcă"
+  },
+  "details_settings": {
+    "message": "Setări"
+  },
+  "details_floating_tooltip": {
+    "message": "Precizia numerelor în virgulă mobilă. Va fi transmisă fiecărui plugin care acceptă acest parametru."
+  },
+  "details_plugin": {
+    "message": "Pluginuri"
+  },
+  "details_set_default": {
+    "message": "Setează ca implicit"
+  },
+  "details_default": {
+    "message": "Setări implicite"
+  },
+  "details_svgo_default": {
+    "message": "Implicit SVGO"
+  },
+  "details_deselect_all": {
+    "message": "Deselectează tot"
+  },
+  "details_preview": {
+    "message": "Previzualizare"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "URI de date"
+  },
+  "details_svgr": {
+    "message": "Opțiuni SVGR"
+  },
+  "details_component_name": {
+    "message": "Nume componentă"
+  },
+  "details_component_desc": {
+    "message": "Numele componentei exportate"
+  },
+  "details_dimensions": {
+    "message": "Dimensiuni"
+  },
+  "details_dimensions_desc": {
+    "message": "Păstrează atributele de lățime și înălțime din eticheta SVG rădăcină"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Transmite un forward ref etichetei SVG rădăcină"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Modifică toate nodurile SVG cu majuscule și folosește un șablon specific cu importuri react-native-svg. Toate nodurile neacceptate vor fi eliminate."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Generează definiții de tip pentru TypeScript"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Încapsulează componenta exportată în React.memo"
+  },
+  "details_background_color": {
+    "message": "Culoare de fundal"
+  },
+  "details_svgr_error": {
+    "message": "Eroare la crearea componentei SVGR"
+  },
+  "details_are_you_sure": {
+    "message": "Sigur doriți să părăsiți pagina? Modificările vor fi pierdute."
+  },
+  "details_edit_svg": {
+    "message": "Editează SVG"
+  },
+  "details_reset_changes": {
+    "message": "Resetează modificările"
+  },
+  "details_save_changes": {
+    "message": "Salvează modificările"
+  },
+  "onboarding_title": {
+    "message": "Primii pași"
+  },
+  "onboarding_new": {
+    "message": "Noutăți"
+  },
+  "onboarding_version": {
+    "message": "Versiunea 5"
+  },
+  "onboarding_desc": {
+    "message": "Lansați SVG Gobbler făcând clic pe pictograma extensiei din bara de instrumente sau făcând clic dreapta pe o pagină și selectând elementul de meniu SVG Gobbler."
+  },
+  "onboarding_launch": {
+    "message": "Înghite această pagină"
+  },
+  "onboarding_visit": {
+    "message": "Vizitează GitHub"
+  },
+  "settings_about": {
+    "message": "Despre"
+  },
+  "settings_about_desc": {
+    "message": "Puțină istorie despre extensia SVG Gobbler și cum o puteți susține."
+  },
+  "settings_contribute": {
+    "message": "Contribuie"
+  },
+  "settings_contribute_desc": {
+    "message": "Extensia SVG Gobbler este open-source și disponibilă pentru"
+  },
+  "settings_contribute_desc_2": {
+    "message": "contribuții pe GitHub"
+  },
+  "settings_bug": {
+    "message": "Raportează o eroare"
+  },
+  "settings_bug_desc": {
+    "message": "Ați întâlnit o eroare sau aveți o cerere de funcționalitate?"
+  },
+  "settings_open_issue": {
+    "message": "Deschide un issue pe GitHub"
+  },
+  "settings_disclaimer": {
+    "message": "Declinarea responsabilității"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Această extensie de browser open-source a fost creată și are scopul de a facilita descărcarea pictogramelor SVG de pe site-uri web pentru uz personal, educațional sau profesional legitim. Utilizatorii trebuie să respecte drepturile de proprietate intelectuală și nu trebuie să folosească acest instrument pentru a încălca drepturile de autor sau în scopuri comerciale fără autorizația corespunzătoare."
+  },
+  "settings_default_svgo": {
+    "message": "Configurație SVGO implicită"
+  },
+  "settings_default_svgo_desc": {
+    "message": "Configurația implicită a pluginurilor SVGO care va fi folosită la lansarea SVG Gobbler."
+  },
+  "settings_export": {
+    "message": "Export"
+  },
+  "settings_export_desc": {
+    "message": "Setări de configurare pentru panoul de export."
+  },
+  "settings_general": {
+    "message": "General"
+  },
+  "settings_general_desc": {
+    "message": "Personalizați modul în care funcționează SVG Gobbler în browserul dvs. Aceste setări sunt specifice acestui profil de browser."
+  },
+  "settings_kbd": {
+    "message": "Comandă rapidă de la tastatură"
+  },
+  "settings_kbd_desc": {
+    "message": "Comanda rapidă curentă pentru lansarea SVG Gobbler este"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Pentru a edita sau elimina această comandă rapidă"
+  },
+  "settings_kbd_desc_3": {
+    "message": "accesați pagina de comenzi rapide pentru extensii"
+  },
+  "settings_settings": {
+    "message": "Setări"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Culoarea pânzei"
+  },
+  "topbar_canvas": {
+    "message": "Schimbă culoarea pânzei"
+  },
+  "topbar_upload": {
+    "message": "Încarcă"
+  },
+  "topbar_size": {
+    "message": "Dimensiune"
+  },
+  "topbar_sort_none": {
+    "message": "Niciuna"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Dimensiune fișier: crescător"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Dimensiune fișier: descrescător"
+  },
+  "topbar_sort": {
+    "message": "Sortează"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Ultima editare: recente"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Ultima editare: cele mai vechi"
+  },
+  "topbar_color_tooltip": {
+    "message": "Mod de culoare"
+  },
+  "topbar_color": {
+    "message": "Comută modul de culoare"
+  },
+  "topbar_view": {
+    "message": "Vizualizare"
+  },
+  "topbar_hide_cors": {
+    "message": "Ascunde cele restricționate CORS"
+  },
+  "topbar_collection": {
+    "message": "Colecție"
+  },
+  "sidebar_create_new": {
+    "message": "Creează o colecție nouă"
+  },
+  "sidebar_name": {
+    "message": "Nume"
+  },
+  "sidebar_upload_files": {
+    "message": "Încarcă fișiere"
+  },
+  "sidebar_drag_files": {
+    "message": "sau trageți și plasați"
+  },
+  "sidebar_file_limit": {
+    "message": "Fișiere SVG de până la 10 MB"
+  },
+  "sidebar_item": {
+    "message": "element"
+  },
+  "sidebar_uploaded": {
+    "message": "încărcat"
+  },
+  "sidebar_create_collection": {
+    "message": "Creează colecția"
+  },
+  "sidebar_cancel": {
+    "message": "Anulează"
+  },
+  "sidebar_close": {
+    "message": "Închide bara laterală"
+  },
+  "sidebar_reset": {
+    "message": "Resetează mediul"
+  },
+  "sidebar_review": {
+    "message": "Lasă o recenzie"
+  },
+  "sidebar_support": {
+    "message": "Susține SVG Gobbler"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler este gratuit,"
+  },
+  "sidebar_open": {
+    "message": "open-source"
+  },
+  "sidebar_support_2": {
+    "message": "și funcționează exclusiv cu energie pozitivă. Dacă întâmpinați o problemă sau doriți o funcționalitate care lipsește, vă rugăm să deschideți un issue sau să scrieți la ross@rossmoody.com pentru a fi remediată înainte de a lăsa o recenzie negativă."
+  },
+  "sidebar_support_3": {
+    "message": "Dacă vă place SVG Gobbler, vă rugăm să lăsați o recenzie pentru a-i ajuta și pe alții să-l descopere."
+  },
+  "sidebar_support_submit": {
+    "message": "Trimite o recenzie"
+  },
+  "sidebar_new_collection": {
+    "message": "Colecție nouă"
+  },
+  "sidebar_settings": {
+    "message": "Setări"
+  },
+  "export_apply": {
+    "message": "Aplică"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Curăță atributele"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Elimină spațiile albe redundante din valorile atributelor. Nu modifică cheile atributelor și nici nu le elimină dacă valoarea devine goală după optimizare."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "Curăță enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Elimină atributul enable-background, cu excepția cazului în care este folosit într-un element filter"
+  },
+  "svgo_cleanupIDs": {
+    "message": "Curăță ID-urile"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Elimină ID-urile nefolosite și minimizează ID-urile referite de alte elemente."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Curăță valorile numerice"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Rotunjește valorile numerice și elimină unitatea când este 'px', deoarece aceasta este implicită."
+  },
+  "svgo_collapsGroups": {
+    "message": "Restrânge grupurile"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Găsește grupurile care practic nu au niciun efect și le aplatizează, păstrând conținutul acestora."
+  },
+  "svgo_convertColors": {
+    "message": "Convertește culorile"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Convertește referințele de culoare în cel mai scurt echivalent."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Convertește elipsa în cerc"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Convertește elipsele cu raze egale în cercuri."
+  },
+  "svgo_convertPathData": {
+    "message": "Convertește datele traseului"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Optimizează comenzile de traseu din elementele <path>, <glyph> și <missing-glyph>. Comenzile de traseu sunt sintaxa folosită în atributul d, fiecare caracter reprezentând o instrucțiune de desenare a traseelor."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Convertește forma în traseu"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Convertește formele de bază în elemente <path>."
+  },
+  "svgo_convertTransform": {
+    "message": "Convertește transformările"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Combină mai multe transformări într-una singură și convertește matricele în aliasuri scurte"
+  },
+  "svgo_inlineStyles": {
+    "message": "Stiluri inline"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Combină stilurile din elementele <style> în atributul style al elementelor corespunzătoare"
+  },
+  "svgo_mergePaths": {
+    "message": "Îmbină traseele"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Îmbină mai multe trasee într-unul singur sau într-un element <g> dacă au aceleași atribute"
+  },
+  "svgo_mergeStyles": {
+    "message": "Îmbină stilurile"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Îmbină mai multe elemente style într-unul singur"
+  },
+  "svgo_minifyStyles": {
+    "message": "Minimizează stilurile"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "Minimizează elementele <style> cu CSSO"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Mută atributele elementelor în grup"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Mută atributele elementelor în grupul care le conține"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Mută atributele grupului în elemente"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Mută unele atribute ale grupului în elementele conținute"
+  },
+  "svgo_removeComments": {
+    "message": "Elimină comentariile"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Elimină comentariile XML din document. Comentariile XML sunt conținutul dintre sintaxa '<!--' și '-->' și nu afectează randarea"
+  },
+  "svgo_removeDesc": {
+    "message": "Elimină descrierea"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Elimină elementul <desc> din document dacă elementul <desc> este gol sau pare să conțină doar atribuirea editorului"
+  },
+  "svgo_removeDoctype": {
+    "message": "Elimină doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Elimină definiția tipului de document, cunoscută și ca DOCTYPE, din SVG"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Elimină datele de spațiu de nume ale editoarelor"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Elimină toate spațiile de nume XML, elementele și atributele asociate software-urilor populare de editare vectorială"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Elimină atributele goale"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Elimină atributele cu valori goale"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Elimină containerele goale"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Elimină elementele container din document care nu au copii sau atribute relevante"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Elimină textul gol"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Elimină elementele text care nu au atribute relevante"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Elimină elementele ascunse"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Elimină elementele ascunse sau invizibile din document. Acestea pot fi elemente cu lățimea și înălțimea definite ca 0 sau elemente ascunse doar prin CSS"
+  },
+  "svgo_removeMetadata": {
+    "message": "Elimină metadatele"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Elimină elementul <metadata> din document. Metadatele nu afectează randarea. Din perspectiva optimizării, acestea pot fi întotdeauna eliminate în siguranță"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Elimină atributele de grup care nu se moștenesc"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Elimină atributele de prezentare ale grupurilor care nu se moștenesc de către copii"
+  },
+  "svgo_removeTitle": {
+    "message": "Elimină titlul"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Elimină elementul <title> din document."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Elimină elementele necunoscute și valorile implicite"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Elimină elementele și atributele necunoscute, precum și atributele setate la valoarea lor implicită"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Elimină spațiile de nume nefolosite"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Elimină declarațiile de spații de nume nefolosite din document"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Elimină defs inutile"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Elimină copiii elementului <defs> care nu au un ID la care să se facă referire."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Elimină stroke și fill inutile"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Elimină atributele stroke și fill inutile"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "Elimină instrucțiunile XML"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Elimină instrucțiunile de procesare XML"
+  },
+  "svgo_sortAttrs": {
+    "message": "Sortează atributele"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Sortează atributele din toate elementele documentului. Nu reduce dimensiunea SVG-ului, dar îmbunătățește lizibilitatea și poate îmbunătăți performanța algoritmilor de compresie"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Sortează copiii defs"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Sortează toți copiii elementului '<defs>'. Nu reduce dimensiunea SVG-ului, dar poate îmbunătăți performanța algoritmilor de compresie"
+  },
+  "svgo_removeViewBox": {
+    "message": "Elimină viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Elimină atributul viewBox când coincide cu înălțimea și lățimea"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Curăță listele de valori"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Rotunjește valorile numerice din atribute, cum ar fi cele din viewBox, enable-background și points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Convertește gradienții cu un singur punct"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Convertește nodurile <linearGradient> și <radialGradient> care sunt de fapt o culoare uniformă în culoarea respectivă"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Convertește stilul în atribute"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Convertește atributele de prezentare din stilurile elementelor în atributul XML echivalent"
+  },
+  "svgo_prefixIds": {
+    "message": "Prefixează ID-urile"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Prefixează ID-urile elementelor și numele claselor cu numele de fișier furnizat. Implicit 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Elimină dimensiunile"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Elimină atributele width și height din elementul <svg> de nivel superior, dacă sunt specificate, și le înlocuiește cu atributul viewBox dacă acesta lipsește"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Elimină traseele din afara pânzei"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Elimină elementele <path> desenate în afara unui viewBox"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Elimină imaginile raster"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Elimină imaginile JPEG, PNG și GIF inline din document"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Elimină elementele script"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Elimină elementele <script> din document"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Elimină elementele style"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Elimină elementele <style> din document"
+  },
+  "svgo_removeXMLNS": {
+    "message": "Elimină XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Elimină atributul xmlns din elementul <svg> de nivel superior al documentului"
+  },
+  "svgo_reusePaths": {
+    "message": "Reutilizează traseele"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Creează o definiție pentru traseele similare și înlocuiește elementele <path> cu elemente <use> care vor face referire la o singură definiție <path>"
+  },
+  "zoom_in": {
+    "message": "Mărește"
+  },
+  "zoom_out": {
+    "message": "Micșorează"
+  },
+  "name": {
+    "message": "Nume"
+  },
+  "export_prefix_names": {
+    "message": "Prefixează numele fișierelor"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Înlocuiește numele asociate ale pictogramelor cu un prefix numerotat"
+  },
+  "settings_merge_label": {
+    "message": "Îmbină colecțiile cu același URL sursă"
+  },
+  "settings_merge_tooltip": {
+    "message": "Îmbină automat colecțiile cu SVG-uri identice care au același URL sursă"
+  },
+  "settings_importing": {
+    "message": "Importare"
+  },
+  "settings_importing_desc": {
+    "message": "Setări de configurare implicite pentru importarea colecțiilor."
+  },
+  "settings_collections_title": {
+    "message": "Colecții"
+  },
+  "settings_collections_desc": {
+    "message": "Setări și opțiuni de configurare pentru date și istoricul colecțiilor"
+  },
+  "settings_reset_title": {
+    "message": "Resetează SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "Șterge toate colecțiile și datele legate de SVG Gobbler din stocarea locală. Aceasta va readuce SVG Gobbler la starea inițială"
+  },
+  "settings_reset_action": {
+    "message": "Resetează SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "Exportă datele ca JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "Exportă toate colecțiile și datele legate de SVG Gobbler ca fișier JSON."
+  },
+  "settings_export_all_svg_title": {
+    "message": "Exportă SVG-urile ca zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Descarcă toate datele ca SVG din toate colecțiile într-un fișier zip."
+  },
+  "settings_export_all_svg_button": {
+    "message": "Exportă SVG-urile"
+  },
+  "onboarding_card_color": {
+    "message": "Nu vedeți bine SVG-urile albe? Schimbați culoarea pânzei 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Știați că puteți lipi SVG-uri aici?"
+  },
+  "paste_cue_desc": {
+    "message": "Adăugați rapid SVG-uri în orice colecție lipindu-le direct în vizualizarea colecției."
+  },
+  "paste_cue_action": {
+    "message": "Gata"
+  },
+  "view_always_show_size": {
+    "message": "Afișează dimensiunile fișierelor SVG"
+  },
+  "download_all": {
+    "message": "Descarcă tot"
+  },
+  "selected": {
+    "message": "selectate"
+  },
+  "export_download_sprite": {
+    "message": "Descarcă"
+  },
+  "export_sprite_prefix": {
+    "message": "Prefix ID-uri"
+  },
+  "export_sprite_suffix": {
+    "message": "Sufix ID-uri"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Adaugă un prefix la ID-ul fiecărei pictograme"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Adaugă un sufix la ID-ul fiecărei pictograme"
+  },
+  "view_show_name": {
+    "message": "Afișează numele SVG-urilor"
+  },
+  "view_show_feature_notice": {
+    "message": "Vizualizări noi!"
+  },
+  "sidebar_feedback": {
+    "message": "Trimite feedback"
+  },
+  "feedback_email": {
+    "message": "E-mail"
+  },
+  "feedback_email_optional": {
+    "message": "(opțional)"
+  },
+  "feedback_feedback": {
+    "message": "Feedback"
+  },
+  "feedback_email_optional_description": {
+    "message": "Dacă doriți un răspuns de la dezvoltator și să fiți menționat pentru feedback"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Alfabetic: A la Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Alfabetic: Z la A"
+  },
+  "settings_sort_collections_label": {
+    "message": "Sortează colecțiile alfabetic"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Sortează automat alfabetic colecțiile din bara laterală la fiecare lansare a SVG Gobbler"
+  },
+  "settings_export_title": {
+    "message": "Export"
+  },
+  "settings_export__desc": {
+    "message": "Gestionați și exportați datele în diverse formate din SVG Gobbler."
+  },
+  "edit_apply": {
+    "message": "Aplică"
+  },
+  "edit_applied": {
+    "message": "Aplicat"
+  },
+  "edit_properties": {
+    "message": "Proprietăți"
+  },
+  "edit_custom_name": {
+    "message": "Nume proprietate personalizată"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "Numele proprietății de aplicat elementului SVG"
+  },
+  "edit_custom_value": {
+    "message": "Valoare proprietate personalizată"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "Valoarea proprietății de aplicat elementului SVG"
+  },
+  "edit_reset": {
+    "message": "Resetează"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Clasă"
+  },
+  "edit_style": {
+    "message": "Stil"
+  },
+  "edit_height": {
+    "message": "Înălțime"
+  },
+  "edit_width": {
+    "message": "Lățime"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Umplere"
+  },
+  "edit_id_tooltip": {
+    "message": "Șirul de aplicat proprietății id a SVG-urilor selectate. Va înlocui id-ul existent"
+  },
+  "edit_class_tooltip": {
+    "message": "Șirul de aplicat proprietății class a SVG-urilor selectate. Va înlocui clasa existentă"
+  },
+  "edit_style_tooltip": {
+    "message": "Șirul de aplicat proprietății style a SVG-urilor selectate. Va înlocui stilul existent"
+  },
+  "edit_height_tooltip": {
+    "message": "Șirul de aplicat proprietății height a SVG-urilor selectate. Va înlocui înălțimea existentă"
+  },
+  "edit_width_tooltip": {
+    "message": "Șirul de aplicat proprietății width a SVG-urilor selectate. Va înlocui lățimea existentă"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "Șirul de aplicat proprietății viewBox a SVG-urilor selectate. Va înlocui viewBox-ul existent"
+  },
+  "edit_fill_tooltip": {
+    "message": "Șirul de aplicat proprietății fill a SVG-urilor selectate. Va înlocui umplerea existentă"
+  },
+  "drop_files": {
+    "message": "Plasați fișierele"
+  },
+  "to_upload": {
+    "message": "pentru a le încărca"
+  },
+  "launch_gobbler": {
+    "message": "Lansarea SVG Gobbler"
+  },
+  "launch_gobbler_desc": {
+    "message": "Setări pentru modul de lansare a extensiei"
+  },
+  "context_title": {
+    "message": "Afișează SVG Gobbler în meniul contextual"
+  },
+  "context_desc": {
+    "message": "Afișează o opțiune pentru lansarea extensiei în meniul contextual la clic dreapta pe pagină"
+  },
+  "storage_warning_title": {
+    "message": "Spațiul de stocare este aproape plin"
+  },
+  "storage_warning_desc": {
+    "message": "Ștergeți colecții pentru a preveni erorile."
+  },
+  "storage_error_title": {
+    "message": "Modificările nu au putut fi salvate"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler nu a putut scrie în stocarea browserului. Este posibil ca ultima modificare să se piardă la reîncărcarea paginii."
+  }
+}

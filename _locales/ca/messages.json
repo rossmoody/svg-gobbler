@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Mostra un diàleg de confirmació abans de suprimir una col·lecció"
+  },
+  "confirm_delete": {
+    "message": "Confirma la supressió d'una col·lecció"
+  },
+  "copy_base64_uri": {
+    "message": "Copia l'URI en base64"
+  },
+  "copy_uri": {
+    "message": "Copia l'URI de dades"
+  },
+  "you_sure": {
+    "message": "Segur que voleu eliminar"
+  },
+  "undone": {
+    "message": "Aquesta acció no es pot desfer."
+  },
+  "remove": {
+    "message": "Elimina"
+  },
+  "cancel": {
+    "message": "Cancel·la"
+  },
+  "optimize": {
+    "message": "Optimitza"
+  },
+  "optimized": {
+    "message": "Optimitzat"
+  },
+  "empty_title": {
+    "message": "No s'ha trobat cap SVG"
+  },
+  "empty_desc": {
+    "message": "Seleccioneu o arrossegueu SVG a aquesta àrea per pujar-los a aquesta col·lecció"
+  },
+  "empty_action": {
+    "message": "Puja SVG"
+  },
+  "error_title": {
+    "message": "Ups! S'ha produït un error"
+  },
+  "error_desc": {
+    "message": "Proporcioneu qualsevol detall útil o els URL de les pàgines d'origen que vulgueu compartir sobre el moment en què es va produir aquest error, perquè el puguem corregir"
+  },
+  "error_action": {
+    "message": "Actualitza"
+  },
+  "error_primary_action": {
+    "message": "Envia"
+  },
+  "error_input_label": {
+    "message": "Detalls de l'error"
+  },
+  "feedback_title": {
+    "message": "Una pregunta ràpida: quina funció creieu que li falta a SVG Gobbler?"
+  },
+  "feedback_placeholder": {
+    "message": "M'agradaria que SVG Gobbler pogués..."
+  },
+  "feedback_primary_action": {
+    "message": "Envia"
+  },
+  "feedback_secondary_action": {
+    "message": "Cancel·la"
+  },
+  "no_results_title": {
+    "message": "No hi ha cap SVG per mostrar"
+  },
+  "no_results_desc": {
+    "message": "Proveu de canviar el filtre, la cerca o la configuració de visualització per mostrar SVG"
+  },
+  "review_title": {
+    "message": "Teniu un moment per fer una valoració?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler és gratuït i de codi obert. Ajudeu altres persones a descobrir-lo amb 5 estrelles."
+  },
+  "review_primary_action": {
+    "message": "Valora"
+  },
+  "review_secondary_action": {
+    "message": "Descarta"
+  },
+  "card_open": {
+    "message": "Obre"
+  },
+  "card_tooltip_cors": {
+    "message": "Aquest SVG té restriccions d'ús compartit de recursos entre orígens (CORS) i no es pot editar ni exportar directament des de SVG Gobbler"
+  },
+  "card_onboarding_context": {
+    "message": "Feu clic amb el botó dret per obrir el menú contextual"
+  },
+  "card_action_copy": {
+    "message": "Copia l'original"
+  },
+  "card_action_copy_optimized": {
+    "message": "Copia l'optimitzat"
+  },
+  "card_action_download": {
+    "message": "Baixa l'original"
+  },
+  "card_action_duplicate": {
+    "message": "Duplica"
+  },
+  "card_action_delete": {
+    "message": "Suprimeix"
+  },
+  "card_action_original": {
+    "message": "Original"
+  },
+  "card_action_optimized": {
+    "message": "Optimitzat"
+  },
+  "export_size": {
+    "message": "Mida"
+  },
+  "export_quality": {
+    "message": "Qualitat"
+  },
+  "export_optimize_exports": {
+    "message": "Optimitza les exportacions"
+  },
+  "export_pretty": {
+    "message": "Sortida formatada"
+  },
+  "export_floating": {
+    "message": "Precisió decimal"
+  },
+  "export_filename": {
+    "message": "Nom del fitxer"
+  },
+  "export_filetype": {
+    "message": "Tipus de fitxer"
+  },
+  "export_export_filename": {
+    "message": "Nom del fitxer zip"
+  },
+  "export_filename_prefix": {
+    "message": "Prefix del fitxer"
+  },
+  "export_prefix_tooltip": {
+    "message": "El prefix que s'afegirà al començament de cada nom de fitxer."
+  },
+  "export_copy_clipboard": {
+    "message": "Copia al porta-retalls"
+  },
+  "export_copied": {
+    "message": "Copiat"
+  },
+  "export_download": {
+    "message": "Baixa"
+  },
+  "export_files": {
+    "message": "fitxers"
+  },
+  "export_export": {
+    "message": "Exporta"
+  },
+  "export_settings": {
+    "message": "Configuració"
+  },
+  "main_copy": {
+    "message": "Copia"
+  },
+  "main_copy_collection": {
+    "message": "Copia els elements a la col·lecció"
+  },
+  "main_name": {
+    "message": "Nom"
+  },
+  "main_submit": {
+    "message": "Envia"
+  },
+  "main_cancel": {
+    "message": "Cancel·la"
+  },
+  "main_delete": {
+    "message": "Suprimeix"
+  },
+  "main_move": {
+    "message": "Mou"
+  },
+  "main_move_collection": {
+    "message": "Mou els elements a la col·lecció"
+  },
+  "main_showing": {
+    "message": "Es mostren"
+  },
+  "main_of": {
+    "message": "de"
+  },
+  "main_results": {
+    "message": "resultats"
+  },
+  "main_select": {
+    "message": "Selecciona"
+  },
+  "main_all": {
+    "message": "tot"
+  },
+  "main_none": {
+    "message": "cap"
+  },
+  "main_load_more": {
+    "message": "Carrega'n més"
+  },
+  "upload_upload": {
+    "message": "Puja"
+  },
+  "upload_file": {
+    "message": "Fitxer"
+  },
+  "upload_clipboard": {
+    "message": "Porta-retalls"
+  },
+  "upload_upload_files": {
+    "message": "Puja fitxers"
+  },
+  "upload_drag_files": {
+    "message": "o arrossegueu-los i deixeu-los anar"
+  },
+  "upload_file_limit": {
+    "message": "Fitxers SVG de fins a 10 MB"
+  },
+  "upload_item": {
+    "message": "element"
+  },
+  "upload_uploaded": {
+    "message": "pujat"
+  },
+  "upload_error": {
+    "message": "SVG no vàlid; reviseu la cadena i torneu-ho a provar"
+  },
+  "details_optimize": {
+    "message": "Optimitza"
+  },
+  "details_format": {
+    "message": "Formata"
+  },
+  "details_live": {
+    "message": "Aquest és un editor en temps real; proveu de canviar el codi"
+  },
+  "details_download": {
+    "message": "Baixa"
+  },
+  "details_settings": {
+    "message": "Configuració"
+  },
+  "details_floating_tooltip": {
+    "message": "Precisió dels nombres de coma flotant. Es passarà a cada connector que admeti aquest paràmetre."
+  },
+  "details_plugin": {
+    "message": "Connectors"
+  },
+  "details_set_default": {
+    "message": "Estableix com a predeterminat"
+  },
+  "details_default": {
+    "message": "Configuració predeterminada"
+  },
+  "details_svgo_default": {
+    "message": "Predeterminat de SVGO"
+  },
+  "details_deselect_all": {
+    "message": "Desselecciona-ho tot"
+  },
+  "details_preview": {
+    "message": "Previsualització"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "URI de dades"
+  },
+  "details_svgr": {
+    "message": "Opcions de SVGR"
+  },
+  "details_component_name": {
+    "message": "Nom del component"
+  },
+  "details_component_desc": {
+    "message": "El nom del component exportat"
+  },
+  "details_dimensions": {
+    "message": "Dimensions"
+  },
+  "details_dimensions_desc": {
+    "message": "Conserva els atributs width i height de l'etiqueta SVG arrel"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Proporciona un forward ref a l'etiqueta SVG arrel"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Modifica tots els nodes SVG amb majúscules i utilitza una plantilla específica amb importacions de react-native-svg. S'eliminaran tots els nodes no compatibles."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Genera definicions de tipus per a TypeScript"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Embolcalla el component exportat amb React.memo"
+  },
+  "details_background_color": {
+    "message": "Color de fons"
+  },
+  "details_svgr_error": {
+    "message": "S'ha produït un error en crear el component SVGR"
+  },
+  "details_are_you_sure": {
+    "message": "Segur que voleu sortir? Es perdran els canvis."
+  },
+  "details_edit_svg": {
+    "message": "Edita l'SVG"
+  },
+  "details_reset_changes": {
+    "message": "Restableix els canvis"
+  },
+  "details_save_changes": {
+    "message": "Desa els canvis"
+  },
+  "onboarding_title": {
+    "message": "Primers passos"
+  },
+  "onboarding_new": {
+    "message": "Novetats"
+  },
+  "onboarding_version": {
+    "message": "Versió 5"
+  },
+  "onboarding_desc": {
+    "message": "Inicieu SVG Gobbler fent clic a la icona de l'extensió a la barra d'eines, o bé fent clic amb el botó dret en una pàgina i seleccionant l'element de menú SVG Gobbler."
+  },
+  "onboarding_launch": {
+    "message": "Devora aquesta pàgina"
+  },
+  "onboarding_visit": {
+    "message": "Visiteu GitHub"
+  },
+  "settings_about": {
+    "message": "Quant a"
+  },
+  "settings_about_desc": {
+    "message": "Una mica d'història de l'extensió SVG Gobbler i de com donar-hi suport."
+  },
+  "settings_contribute": {
+    "message": "Col·labora"
+  },
+  "settings_contribute_desc": {
+    "message": "L'extensió SVG Gobbler és de codi obert i està disponible per a"
+  },
+  "settings_contribute_desc_2": {
+    "message": "contribucions a GitHub"
+  },
+  "settings_bug": {
+    "message": "Informa d'un error"
+  },
+  "settings_bug_desc": {
+    "message": "Heu trobat un error o voleu sol·licitar una funció?"
+  },
+  "settings_open_issue": {
+    "message": "Obre una incidència a GitHub"
+  },
+  "settings_disclaimer": {
+    "message": "Exempció de responsabilitat"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Aquesta extensió de navegador de codi obert s'ha creat per facilitar la baixada d'icones SVG de llocs web per a ús personal, educatiu o professional legítim. S'espera que els usuaris respectin els drets de propietat intel·lectual i que no utilitzin aquesta eina per infringir drets d'autor ni amb finalitats comercials sense l'autorització adequada."
+  },
+  "settings_default_svgo": {
+    "message": "Configuració predeterminada de SVGO"
+  },
+  "settings_default_svgo_desc": {
+    "message": "La configuració predeterminada dels connectors de SVGO que s'utilitzarà en iniciar SVG Gobbler."
+  },
+  "settings_export": {
+    "message": "Exportació"
+  },
+  "settings_export_desc": {
+    "message": "Opcions de configuració del tauler d'exportació."
+  },
+  "settings_general": {
+    "message": "General"
+  },
+  "settings_general_desc": {
+    "message": "Personalitzeu com funciona SVG Gobbler al vostre navegador. Aquesta configuració és específica d'aquest perfil del navegador."
+  },
+  "settings_kbd": {
+    "message": "Drecera de teclat"
+  },
+  "settings_kbd_desc": {
+    "message": "La drecera actual per iniciar SVG Gobbler és"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Per editar o eliminar aquesta drecera"
+  },
+  "settings_kbd_desc_3": {
+    "message": "visiteu la pàgina de dreceres de les extensions"
+  },
+  "settings_settings": {
+    "message": "Configuració"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Color del llenç"
+  },
+  "topbar_canvas": {
+    "message": "Canvia el color del llenç"
+  },
+  "topbar_upload": {
+    "message": "Puja"
+  },
+  "topbar_size": {
+    "message": "Mida"
+  },
+  "topbar_sort_none": {
+    "message": "Cap"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Mida del fitxer: de menor a major"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Mida del fitxer: de major a menor"
+  },
+  "topbar_sort": {
+    "message": "Ordena"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Darrera edició: més recents"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Darrera edició: més antics"
+  },
+  "topbar_color_tooltip": {
+    "message": "Mode de color"
+  },
+  "topbar_color": {
+    "message": "Canvia el mode de color"
+  },
+  "topbar_view": {
+    "message": "Visualització"
+  },
+  "topbar_hide_cors": {
+    "message": "Amaga els restringits per CORS"
+  },
+  "topbar_collection": {
+    "message": "Col·lecció"
+  },
+  "sidebar_create_new": {
+    "message": "Crea una col·lecció nova"
+  },
+  "sidebar_name": {
+    "message": "Nom"
+  },
+  "sidebar_upload_files": {
+    "message": "Puja fitxers"
+  },
+  "sidebar_drag_files": {
+    "message": "o arrossegueu-los i deixeu-los anar"
+  },
+  "sidebar_file_limit": {
+    "message": "Fitxers SVG de fins a 10 MB"
+  },
+  "sidebar_item": {
+    "message": "element"
+  },
+  "sidebar_uploaded": {
+    "message": "pujat"
+  },
+  "sidebar_create_collection": {
+    "message": "Crea la col·lecció"
+  },
+  "sidebar_cancel": {
+    "message": "Cancel·la"
+  },
+  "sidebar_close": {
+    "message": "Tanca la barra lateral"
+  },
+  "sidebar_reset": {
+    "message": "Restableix l'entorn"
+  },
+  "sidebar_review": {
+    "message": "Deixeu una valoració"
+  },
+  "sidebar_support": {
+    "message": "Doneu suport a SVG Gobbler"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler és gratuït"
+  },
+  "sidebar_open": {
+    "message": "de codi obert"
+  },
+  "sidebar_support_2": {
+    "message": "i funciona completament amb bones vibracions. Si teniu algun problema o voleu una funció que hi falta, obriu una incidència o escriviu a ross@rossmoody.com perquè es pugui solucionar abans d'enviar una valoració negativa."
+  },
+  "sidebar_support_3": {
+    "message": "Si us agrada SVG Gobbler, considereu deixar-hi una valoració per ajudar altres persones a descobrir-lo."
+  },
+  "sidebar_support_submit": {
+    "message": "Envieu una valoració"
+  },
+  "sidebar_new_collection": {
+    "message": "Col·lecció nova"
+  },
+  "sidebar_settings": {
+    "message": "Configuració"
+  },
+  "export_apply": {
+    "message": "Aplica"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Neteja els atributs"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Elimina els espais en blanc redundants dels valors dels atributs. No modifica els noms dels atributs ni els elimina si el valor queda buit després de l'optimització."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "Neteja enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Elimina l'atribut enable-background, tret que s'utilitzi en un element filter"
+  },
+  "svgo_cleanupIDs": {
+    "message": "Neteja els ID"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Elimina els ID no utilitzats i minimitza els ID als quals fan referència altres elements."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Neteja els valors numèrics"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Arrodoneix els valors numèrics i elimina la unitat quan és 'px', ja que és la predeterminada."
+  },
+  "svgo_collapsGroups": {
+    "message": "Redueix els grups"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Troba els grups que en realitat no fan res i els aplana, conservant-ne el contingut."
+  },
+  "svgo_convertColors": {
+    "message": "Converteix els colors"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Converteix les referències de color a l'equivalent més curt."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Converteix l'el·lipse en cercle"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Converteix les el·lipses amb radis iguals en cercles."
+  },
+  "svgo_convertPathData": {
+    "message": "Converteix les dades del traçat"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Optimitza les ordres de traçat dels elements <path>, <glyph> i <missing-glyph>. Les ordres de traçat són la sintaxi que s'utilitza a l'atribut d; cada caràcter representa una instrucció per dibuixar traçats."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Converteix la forma en traçat"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Converteix les formes bàsiques en elements <path>."
+  },
+  "svgo_convertTransform": {
+    "message": "Converteix les transformacions"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Combina diverses transformacions en una i converteix les matrius als àlies curts"
+  },
+  "svgo_inlineStyles": {
+    "message": "Estils en línia"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Combina els estils dels elements <style> a l'atribut style dels elements coincidents"
+  },
+  "svgo_mergePaths": {
+    "message": "Combina els traçats"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Combina diversos traçats en un, o en un element <g> si tenen els mateixos atributs"
+  },
+  "svgo_mergeStyles": {
+    "message": "Combina els estils"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Combina diversos elements style en un"
+  },
+  "svgo_minifyStyles": {
+    "message": "Minimitza els estils"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "Minimitza els elements <style> amb CSSO"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Mou els atributs dels elements al grup"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Mou els atributs dels elements al grup que els conté"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Mou els atributs del grup als elements"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Mou alguns atributs del grup als elements que conté"
+  },
+  "svgo_removeComments": {
+    "message": "Elimina els comentaris"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Elimina els comentaris XML del document. Els comentaris XML són el contingut entre la sintaxi '<!--' i '-->', i no afecten la representació"
+  },
+  "svgo_removeDesc": {
+    "message": "Elimina la descripció"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Elimina l'element <desc> del document si és buit o sembla que només conté l'atribució de l'editor"
+  },
+  "svgo_removeDoctype": {
+    "message": "Elimina el doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Elimina la definició de tipus de document, també coneguda com a DOCTYPE, de l'SVG"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Elimina les dades d'espai de noms de l'editor"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Elimina tots els espais de noms, elements i atributs XML associats amb programes populars d'edició vectorial"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Elimina els atributs buits"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Elimina els atributs amb valors buits"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Elimina els contenidors buits"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Elimina del document els elements contenidors que no tenen fills ni atributs significatius"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Elimina el text buit"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Elimina els elements de text que no tenen atributs significatius"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Elimina els elements ocults"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Elimina del document els elements ocults o invisibles. Poden ser elements amb amplada i alçada definides a 0, o elements que simplement s'han amagat amb CSS"
+  },
+  "svgo_removeMetadata": {
+    "message": "Elimina les metadades"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Elimina l'element <metadata> del document. Les metadades no afecten la representació. Des del punt de vista de l'optimització, sempre es poden eliminar amb seguretat"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Elimina els atributs de grup no heretables"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Elimina dels fills els atributs de presentació de grup no heretables"
+  },
+  "svgo_removeTitle": {
+    "message": "Elimina el títol"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Elimina l'element <title> del document."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Elimina els desconeguts i predeterminats"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Elimina els elements i atributs desconeguts, així com els atributs establerts al valor predeterminat"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Elimina els espais de noms no utilitzats"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Elimina del document les declaracions d'espais de noms no utilitzades"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Elimina els defs inútils"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Elimina els fills de l'element <defs> que no tenen cap ID per fer-hi referència."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Elimina stroke i fill inútils"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Elimina els atributs stroke i fill inútils"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "Elimina les instruccions XML"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Elimina les instruccions de processament XML"
+  },
+  "svgo_sortAttrs": {
+    "message": "Ordena els atributs"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Ordena els atributs de tots els elements del document. No redueix la mida de l'SVG, però en millora la llegibilitat i pot millorar el rendiment dels algorismes de compressió"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Ordena els fills de defs"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Ordena tots els fills de l'element '<defs>'. No redueix la mida de l'SVG, però pot millorar el rendiment dels algorismes de compressió"
+  },
+  "svgo_removeViewBox": {
+    "message": "Elimina el viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Elimina l'atribut viewBox quan l'alçada i l'amplada són idèntiques"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Neteja les llistes de valors"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Arrodoneix els valors numèrics dels atributs, com els de viewBox, enable-background i points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Converteix els degradats d'una parada"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Converteix els nodes <linearGradient> i <radialGradient> que en realitat són un color sòlid en aquest color"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Converteix l'estil en atributs"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Converteix els atributs de presentació dels estils dels elements en l'atribut XML equivalent"
+  },
+  "svgo_prefixIds": {
+    "message": "Afegeix un prefix als ID"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Afegeix el nom de fitxer proporcionat com a prefix als ID i noms de classe dels elements. El valor predeterminat és 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Elimina les dimensions"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Elimina els atributs width i height de l'element <svg> superior si s'han especificat, i els substitueix per l'atribut viewBox si no hi és"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Elimina els traçats fora del llenç"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Elimina els elements <path> que es dibuixen fora del viewBox"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Elimina les imatges de mapa de bits"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Elimina del document les imatges JPEG, PNG i GIF incrustades"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Elimina els elements script"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Elimina els elements <script> del document"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Elimina els elements style"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Elimina els elements <style> del document"
+  },
+  "svgo_removeXMLNS": {
+    "message": "Elimina XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Elimina l'atribut xmlns de l'element <svg> superior del document"
+  },
+  "svgo_reusePaths": {
+    "message": "Reutilitza els traçats"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Crea una definició per als traçats similars i substitueix els elements <path> per elements <use> que fan referència a una única definició <path>"
+  },
+  "zoom_in": {
+    "message": "Amplia"
+  },
+  "zoom_out": {
+    "message": "Redueix"
+  },
+  "name": {
+    "message": "Nom"
+  },
+  "export_prefix_names": {
+    "message": "Afegeix un prefix als noms de fitxer"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Substitueix els noms de les icones associades per un prefix numerat"
+  },
+  "settings_merge_label": {
+    "message": "Combina les col·leccions amb el mateix URL d'origen"
+  },
+  "settings_merge_tooltip": {
+    "message": "Combina automàticament les col·leccions amb SVG idèntics que comparteixen el mateix URL d'origen"
+  },
+  "settings_importing": {
+    "message": "Importació"
+  },
+  "settings_importing_desc": {
+    "message": "Configuració predeterminada per importar col·leccions."
+  },
+  "settings_collections_title": {
+    "message": "Col·leccions"
+  },
+  "settings_collections_desc": {
+    "message": "Configuració i opcions per a les dades i l'historial de col·leccions"
+  },
+  "settings_reset_title": {
+    "message": "Restableix SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "Esborra totes les col·leccions i dades relacionades amb SVG Gobbler de l'emmagatzematge local. SVG Gobbler tornarà a l'estat inicial"
+  },
+  "settings_reset_action": {
+    "message": "Restableix SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "Exporta les dades com a JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "Exporta totes les col·leccions i dades relacionades amb SVG Gobbler com a fitxer JSON."
+  },
+  "settings_export_all_svg_title": {
+    "message": "Exporta els SVG com a zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Baixa totes les dades com a SVG de totes les col·leccions en un fitxer zip."
+  },
+  "settings_export_all_svg_button": {
+    "message": "Exporta els SVG"
+  },
+  "onboarding_card_color": {
+    "message": "Us costa veure els SVG blancs? Canvieu el color del llenç 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Sabíeu que podeu enganxar SVG aquí?"
+  },
+  "paste_cue_desc": {
+    "message": "Afegiu ràpidament SVG a qualsevol col·lecció enganxant-los directament a la visualització de la col·lecció."
+  },
+  "paste_cue_action": {
+    "message": "Fet"
+  },
+  "view_always_show_size": {
+    "message": "Mostra la mida dels fitxers SVG"
+  },
+  "download_all": {
+    "message": "Baixa-ho tot"
+  },
+  "selected": {
+    "message": "seleccionats"
+  },
+  "export_download_sprite": {
+    "message": "Baixa"
+  },
+  "export_sprite_prefix": {
+    "message": "Prefix dels ID"
+  },
+  "export_sprite_suffix": {
+    "message": "Sufix dels ID"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Afegeix un prefix a l'ID de cada icona"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Afegeix un sufix a l'ID de cada icona"
+  },
+  "view_show_name": {
+    "message": "Mostra els noms dels SVG"
+  },
+  "view_show_feature_notice": {
+    "message": "Visualitzacions noves!"
+  },
+  "sidebar_feedback": {
+    "message": "Envia comentaris"
+  },
+  "feedback_email": {
+    "message": "Correu electrònic"
+  },
+  "feedback_email_optional": {
+    "message": "(opcional)"
+  },
+  "feedback_feedback": {
+    "message": "Comentaris"
+  },
+  "feedback_email_optional_description": {
+    "message": "Per si voleu rebre una resposta del desenvolupador i reconeixement pels comentaris"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Alfabètic: de la A a la Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Alfabètic: de la Z a la A"
+  },
+  "settings_sort_collections_label": {
+    "message": "Ordena les col·leccions alfabèticament"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Ordena automàticament les col·leccions de la barra lateral alfabèticament cada vegada que s'inicia SVG Gobbler"
+  },
+  "settings_export_title": {
+    "message": "Exportació"
+  },
+  "settings_export__desc": {
+    "message": "Gestioneu i exporteu dades en diversos formats des de SVG Gobbler."
+  },
+  "edit_apply": {
+    "message": "Aplica"
+  },
+  "edit_applied": {
+    "message": "Aplicat"
+  },
+  "edit_properties": {
+    "message": "Propietats"
+  },
+  "edit_custom_name": {
+    "message": "Nom de la propietat personalitzada"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "El nom de la propietat que s'aplicarà a l'element SVG"
+  },
+  "edit_custom_value": {
+    "message": "Valor de la propietat personalitzada"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "El valor de la propietat que s'aplicarà a l'element SVG"
+  },
+  "edit_reset": {
+    "message": "Restableix"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Classe"
+  },
+  "edit_style": {
+    "message": "Estil"
+  },
+  "edit_height": {
+    "message": "Alçada"
+  },
+  "edit_width": {
+    "message": "Amplada"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Emplenament"
+  },
+  "edit_id_tooltip": {
+    "message": "La cadena que s'aplicarà a la propietat id dels SVG seleccionats. Substituirà l'id existent"
+  },
+  "edit_class_tooltip": {
+    "message": "La cadena que s'aplicarà a la propietat class dels SVG seleccionats. Substituirà la classe existent"
+  },
+  "edit_style_tooltip": {
+    "message": "La cadena que s'aplicarà a la propietat style dels SVG seleccionats. Substituirà l'estil existent"
+  },
+  "edit_height_tooltip": {
+    "message": "La cadena que s'aplicarà a la propietat height dels SVG seleccionats. Substituirà l'alçada existent"
+  },
+  "edit_width_tooltip": {
+    "message": "La cadena que s'aplicarà a la propietat width dels SVG seleccionats. Substituirà l'amplada existent"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "La cadena que s'aplicarà a la propietat viewBox dels SVG seleccionats. Substituirà el viewBox existent"
+  },
+  "edit_fill_tooltip": {
+    "message": "La cadena que s'aplicarà a la propietat fill dels SVG seleccionats. Substituirà l'emplenament existent"
+  },
+  "drop_files": {
+    "message": "Deixeu anar els fitxers"
+  },
+  "to_upload": {
+    "message": "per pujar-los"
+  },
+  "launch_gobbler": {
+    "message": "Inici de SVG Gobbler"
+  },
+  "launch_gobbler_desc": {
+    "message": "Configuració de com s'inicia l'extensió"
+  },
+  "context_title": {
+    "message": "Mostra SVG Gobbler al menú contextual"
+  },
+  "context_desc": {
+    "message": "Mostra una opció per iniciar l'extensió al menú contextual en fer clic amb el botó dret a la pàgina"
+  },
+  "storage_warning_title": {
+    "message": "L'emmagatzematge és gairebé ple"
+  },
+  "storage_warning_desc": {
+    "message": "Suprimiu col·leccions per evitar errors."
+  },
+  "storage_error_title": {
+    "message": "No s'han pogut desar els canvis"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler no ha pogut escriure a l'emmagatzematge del navegador. És possible que el darrer canvi es perdi quan es torni a carregar la pàgina."
+  }
+}

@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Hiển thị hộp thoại xác nhận trước khi xóa bộ sưu tập"
+  },
+  "confirm_delete": {
+    "message": "Xác nhận xóa bộ sưu tập"
+  },
+  "copy_base64_uri": {
+    "message": "Sao chép URI base64"
+  },
+  "copy_uri": {
+    "message": "Sao chép Data URI"
+  },
+  "you_sure": {
+    "message": "Bạn có chắc muốn xóa"
+  },
+  "undone": {
+    "message": "Không thể hoàn tác hành động này."
+  },
+  "remove": {
+    "message": "Xóa"
+  },
+  "cancel": {
+    "message": "Hủy"
+  },
+  "optimize": {
+    "message": "Tối ưu hóa"
+  },
+  "optimized": {
+    "message": "Đã tối ưu hóa"
+  },
+  "empty_title": {
+    "message": "Không tìm thấy SVG nào"
+  },
+  "empty_desc": {
+    "message": "Chọn hoặc kéo SVG vào khu vực này để tải lên bộ sưu tập này"
+  },
+  "empty_action": {
+    "message": "Tải lên SVG"
+  },
+  "error_title": {
+    "message": "Rất tiếc! Đã xảy ra lỗi"
+  },
+  "error_desc": {
+    "message": "Hãy cung cấp bất kỳ chi tiết hữu ích hoặc URL trang nguồn nào mà bạn sẵn lòng chia sẻ về thời điểm xảy ra lỗi để chúng tôi có thể khắc phục"
+  },
+  "error_action": {
+    "message": "Làm mới"
+  },
+  "error_primary_action": {
+    "message": "Gửi"
+  },
+  "error_input_label": {
+    "message": "Chi tiết lỗi"
+  },
+  "feedback_title": {
+    "message": "Hỏi nhanh: bạn nghĩ SVG Gobbler còn thiếu tính năng nào?"
+  },
+  "feedback_placeholder": {
+    "message": "Ước gì SVG Gobbler có thể..."
+  },
+  "feedback_primary_action": {
+    "message": "Gửi"
+  },
+  "feedback_secondary_action": {
+    "message": "Hủy"
+  },
+  "no_results_title": {
+    "message": "Không có SVG nào để hiển thị"
+  },
+  "no_results_desc": {
+    "message": "Hãy thử thay đổi bộ lọc, tìm kiếm hoặc cài đặt chế độ xem để hiển thị SVG"
+  },
+  "review_title": {
+    "message": "Dành chút thời gian đánh giá nhé?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler miễn phí và mã nguồn mở. Hãy giúp người khác khám phá nó bằng 5 sao."
+  },
+  "review_primary_action": {
+    "message": "Đánh giá"
+  },
+  "review_secondary_action": {
+    "message": "Bỏ qua"
+  },
+  "card_open": {
+    "message": "Mở"
+  },
+  "card_tooltip_cors": {
+    "message": "SVG này bị hạn chế bởi chia sẻ tài nguyên giữa các nguồn gốc (CORS) và không thể chỉnh sửa hoặc xuất trực tiếp từ SVG Gobbler"
+  },
+  "card_onboarding_context": {
+    "message": "Nhấp chuột phải để mở menu ngữ cảnh"
+  },
+  "card_action_copy": {
+    "message": "Sao chép bản gốc"
+  },
+  "card_action_copy_optimized": {
+    "message": "Sao chép bản tối ưu"
+  },
+  "card_action_download": {
+    "message": "Tải xuống bản gốc"
+  },
+  "card_action_duplicate": {
+    "message": "Nhân bản"
+  },
+  "card_action_delete": {
+    "message": "Xóa"
+  },
+  "card_action_original": {
+    "message": "Bản gốc"
+  },
+  "card_action_optimized": {
+    "message": "Bản tối ưu"
+  },
+  "export_size": {
+    "message": "Kích thước"
+  },
+  "export_quality": {
+    "message": "Chất lượng"
+  },
+  "export_optimize_exports": {
+    "message": "Tối ưu hóa khi xuất"
+  },
+  "export_pretty": {
+    "message": "Định dạng đầu ra đẹp"
+  },
+  "export_floating": {
+    "message": "Độ chính xác số thực"
+  },
+  "export_filename": {
+    "message": "Tên tệp"
+  },
+  "export_filetype": {
+    "message": "Loại tệp"
+  },
+  "export_export_filename": {
+    "message": "Tên tệp zip"
+  },
+  "export_filename_prefix": {
+    "message": "Tiền tố tệp"
+  },
+  "export_prefix_tooltip": {
+    "message": "Tiền tố sẽ được thêm vào đầu mỗi tên tệp."
+  },
+  "export_copy_clipboard": {
+    "message": "Sao chép vào bảng nhớ tạm"
+  },
+  "export_copied": {
+    "message": "Đã sao chép"
+  },
+  "export_download": {
+    "message": "Tải xuống"
+  },
+  "export_files": {
+    "message": "tệp"
+  },
+  "export_export": {
+    "message": "Xuất"
+  },
+  "export_settings": {
+    "message": "Cài đặt"
+  },
+  "main_copy": {
+    "message": "Sao chép"
+  },
+  "main_copy_collection": {
+    "message": "Sao chép mục vào bộ sưu tập"
+  },
+  "main_name": {
+    "message": "Tên"
+  },
+  "main_submit": {
+    "message": "Gửi"
+  },
+  "main_cancel": {
+    "message": "Hủy"
+  },
+  "main_delete": {
+    "message": "Xóa"
+  },
+  "main_move": {
+    "message": "Di chuyển"
+  },
+  "main_move_collection": {
+    "message": "Di chuyển mục vào bộ sưu tập"
+  },
+  "main_showing": {
+    "message": "Đang hiển thị"
+  },
+  "main_of": {
+    "message": "trên"
+  },
+  "main_results": {
+    "message": "kết quả"
+  },
+  "main_select": {
+    "message": "Chọn"
+  },
+  "main_all": {
+    "message": "tất cả"
+  },
+  "main_none": {
+    "message": "không chọn"
+  },
+  "main_load_more": {
+    "message": "Tải thêm"
+  },
+  "upload_upload": {
+    "message": "Tải lên"
+  },
+  "upload_file": {
+    "message": "Tệp"
+  },
+  "upload_clipboard": {
+    "message": "Bảng nhớ tạm"
+  },
+  "upload_upload_files": {
+    "message": "Tải tệp lên"
+  },
+  "upload_drag_files": {
+    "message": "hoặc kéo và thả"
+  },
+  "upload_file_limit": {
+    "message": "Tệp SVG tối đa 10 MB"
+  },
+  "upload_item": {
+    "message": "mục"
+  },
+  "upload_uploaded": {
+    "message": "đã tải lên"
+  },
+  "upload_error": {
+    "message": "SVG không hợp lệ, hãy kiểm tra lại chuỗi và thử lại"
+  },
+  "details_optimize": {
+    "message": "Tối ưu hóa"
+  },
+  "details_format": {
+    "message": "Định dạng"
+  },
+  "details_live": {
+    "message": "Đây là trình chỉnh sửa trực tiếp, hãy thử thay đổi mã"
+  },
+  "details_download": {
+    "message": "Tải xuống"
+  },
+  "details_settings": {
+    "message": "Cài đặt"
+  },
+  "details_floating_tooltip": {
+    "message": "Độ chính xác của số thực dấu phẩy động. Sẽ được truyền cho mỗi plugin hỗ trợ tham số này."
+  },
+  "details_plugin": {
+    "message": "Plugin"
+  },
+  "details_set_default": {
+    "message": "Đặt làm mặc định"
+  },
+  "details_default": {
+    "message": "Cài đặt mặc định"
+  },
+  "details_svgo_default": {
+    "message": "Mặc định của SVGO"
+  },
+  "details_deselect_all": {
+    "message": "Bỏ chọn tất cả"
+  },
+  "details_preview": {
+    "message": "Xem trước"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Data URI"
+  },
+  "details_svgr": {
+    "message": "Tùy chọn SVGR"
+  },
+  "details_component_name": {
+    "message": "Tên component"
+  },
+  "details_component_desc": {
+    "message": "Tên của component được xuất"
+  },
+  "details_dimensions": {
+    "message": "Kích thước"
+  },
+  "details_dimensions_desc": {
+    "message": "Giữ thuộc tính chiều rộng và chiều cao từ thẻ SVG gốc"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Cung cấp forward ref cho thẻ SVG gốc"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Chuyển tất cả các nút SVG sang chữ hoa và dùng một mẫu riêng với các import từ react-native-svg. Tất cả các nút không được hỗ trợ sẽ bị xóa."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Tạo định nghĩa kiểu cho TypeScript"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Bọc component được xuất trong React.memo"
+  },
+  "details_background_color": {
+    "message": "Màu nền"
+  },
+  "details_svgr_error": {
+    "message": "Lỗi khi tạo component SVGR"
+  },
+  "details_are_you_sure": {
+    "message": "Bạn có chắc muốn rời đi? Các thay đổi của bạn sẽ bị mất."
+  },
+  "details_edit_svg": {
+    "message": "Chỉnh sửa SVG"
+  },
+  "details_reset_changes": {
+    "message": "Đặt lại thay đổi"
+  },
+  "details_save_changes": {
+    "message": "Lưu thay đổi"
+  },
+  "onboarding_title": {
+    "message": "Bắt đầu"
+  },
+  "onboarding_new": {
+    "message": "Có gì mới"
+  },
+  "onboarding_version": {
+    "message": "Phiên bản 5"
+  },
+  "onboarding_desc": {
+    "message": "Khởi chạy SVG Gobbler bằng cách nhấp vào biểu tượng tiện ích trên thanh công cụ hoặc nhấp chuột phải vào trang và chọn mục menu SVG Gobbler."
+  },
+  "onboarding_launch": {
+    "message": "Ngốn trang này"
+  },
+  "onboarding_visit": {
+    "message": "Truy cập GitHub"
+  },
+  "settings_about": {
+    "message": "Giới thiệu"
+  },
+  "settings_about_desc": {
+    "message": "Đôi nét về lịch sử của tiện ích SVG Gobbler và cách ủng hộ."
+  },
+  "settings_contribute": {
+    "message": "Đóng góp"
+  },
+  "settings_contribute_desc": {
+    "message": "Tiện ích SVG Gobbler là mã nguồn mở và sẵn sàng cho"
+  },
+  "settings_contribute_desc_2": {
+    "message": "đóng góp trên GitHub"
+  },
+  "settings_bug": {
+    "message": "Báo lỗi"
+  },
+  "settings_bug_desc": {
+    "message": "Gặp lỗi hoặc có yêu cầu tính năng?"
+  },
+  "settings_open_issue": {
+    "message": "Mở issue trên GitHub"
+  },
+  "settings_disclaimer": {
+    "message": "Tuyên bố miễn trừ trách nhiệm"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Tiện ích trình duyệt mã nguồn mở này được tạo ra nhằm hỗ trợ việc tải xuống biểu tượng SVG từ các trang web cho mục đích cá nhân, giáo dục hoặc chuyên môn hợp pháp. Người dùng cần tôn trọng quyền sở hữu trí tuệ và không nên sử dụng công cụ này để vi phạm bản quyền hoặc cho mục đích thương mại khi chưa được cấp phép phù hợp."
+  },
+  "settings_default_svgo": {
+    "message": "Cấu hình SVGO mặc định"
+  },
+  "settings_default_svgo_desc": {
+    "message": "Cấu hình plugin SVGO mặc định sẽ được sử dụng khi khởi chạy SVG Gobbler."
+  },
+  "settings_export": {
+    "message": "Xuất"
+  },
+  "settings_export_desc": {
+    "message": "Cài đặt cấu hình cho bảng xuất."
+  },
+  "settings_general": {
+    "message": "Chung"
+  },
+  "settings_general_desc": {
+    "message": "Tùy chỉnh cách SVG Gobbler hoạt động trong trình duyệt của bạn. Các cài đặt này chỉ áp dụng cho hồ sơ trình duyệt này."
+  },
+  "settings_kbd": {
+    "message": "Phím tắt"
+  },
+  "settings_kbd_desc": {
+    "message": "Phím tắt hiện tại để khởi chạy SVG Gobbler là"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Để chỉnh sửa hoặc xóa phím tắt này"
+  },
+  "settings_kbd_desc_3": {
+    "message": "hãy truy cập trang phím tắt của tiện ích"
+  },
+  "settings_settings": {
+    "message": "Cài đặt"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Màu canvas"
+  },
+  "topbar_canvas": {
+    "message": "Đổi màu canvas"
+  },
+  "topbar_upload": {
+    "message": "Tải lên"
+  },
+  "topbar_size": {
+    "message": "Kích thước"
+  },
+  "topbar_sort_none": {
+    "message": "Không"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Kích thước tệp: nhỏ đến lớn"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Kích thước tệp: lớn đến nhỏ"
+  },
+  "topbar_sort": {
+    "message": "Sắp xếp"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Sửa lần cuối: mới nhất"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Sửa lần cuối: cũ nhất"
+  },
+  "topbar_color_tooltip": {
+    "message": "Chế độ màu"
+  },
+  "topbar_color": {
+    "message": "Chuyển chế độ màu"
+  },
+  "topbar_view": {
+    "message": "Chế độ xem"
+  },
+  "topbar_hide_cors": {
+    "message": "Ẩn SVG bị hạn chế CORS"
+  },
+  "topbar_collection": {
+    "message": "Bộ sưu tập"
+  },
+  "sidebar_create_new": {
+    "message": "Tạo bộ sưu tập mới"
+  },
+  "sidebar_name": {
+    "message": "Tên"
+  },
+  "sidebar_upload_files": {
+    "message": "Tải tệp lên"
+  },
+  "sidebar_drag_files": {
+    "message": "hoặc kéo và thả"
+  },
+  "sidebar_file_limit": {
+    "message": "Tệp SVG tối đa 10 MB"
+  },
+  "sidebar_item": {
+    "message": "mục"
+  },
+  "sidebar_uploaded": {
+    "message": "đã tải lên"
+  },
+  "sidebar_create_collection": {
+    "message": "Tạo bộ sưu tập"
+  },
+  "sidebar_cancel": {
+    "message": "Hủy"
+  },
+  "sidebar_close": {
+    "message": "Đóng thanh bên"
+  },
+  "sidebar_reset": {
+    "message": "Đặt lại môi trường"
+  },
+  "sidebar_review": {
+    "message": "Để lại đánh giá"
+  },
+  "sidebar_support": {
+    "message": "Ủng hộ SVG Gobbler"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler miễn phí,"
+  },
+  "sidebar_open": {
+    "message": "mã nguồn mở"
+  },
+  "sidebar_support_2": {
+    "message": "và hoạt động hoàn toàn nhờ năng lượng tích cực. Nếu bạn gặp sự cố hoặc muốn có tính năng còn thiếu, vui lòng mở issue hoặc gửi email đến ross@rossmoody.com để được khắc phục trước khi để lại đánh giá xấu."
+  },
+  "sidebar_support_3": {
+    "message": "Nếu bạn thích SVG Gobbler, hãy cân nhắc để lại đánh giá để giúp người khác khám phá nó."
+  },
+  "sidebar_support_submit": {
+    "message": "Gửi đánh giá"
+  },
+  "sidebar_new_collection": {
+    "message": "Bộ sưu tập mới"
+  },
+  "sidebar_settings": {
+    "message": "Cài đặt"
+  },
+  "export_apply": {
+    "message": "Áp dụng"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Dọn dẹp thuộc tính"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Xóa khoảng trắng thừa khỏi giá trị thuộc tính. Thao tác này không sửa đổi khóa thuộc tính, cũng không xóa chúng nếu giá trị trở nên trống sau khi tối ưu hóa."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "Dọn dẹp enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Xóa thuộc tính enable-background, trừ khi nó được dùng trong phần tử filter"
+  },
+  "svgo_cleanupIDs": {
+    "message": "Dọn dẹp ID"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Xóa các ID không dùng đến và rút gọn các ID được phần tử khác tham chiếu."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Dọn dẹp giá trị số"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Làm tròn giá trị số và bỏ đơn vị khi là 'px' vì đây là đơn vị mặc định."
+  },
+  "svgo_collapsGroups": {
+    "message": "Thu gọn nhóm"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Tìm các nhóm không có tác dụng thực tế và làm phẳng chúng, giữ nguyên nội dung của nhóm."
+  },
+  "svgo_convertColors": {
+    "message": "Chuyển đổi màu"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Chuyển đổi các tham chiếu màu sang dạng tương đương ngắn nhất."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Chuyển hình elip thành hình tròn"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Chuyển các hình elip có bán kính bằng nhau thành hình tròn."
+  },
+  "svgo_convertPathData": {
+    "message": "Chuyển đổi dữ liệu đường dẫn"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Tối ưu hóa các lệnh đường dẫn trong các phần tử <path>, <glyph> và <missing-glyph>. Lệnh đường dẫn là cú pháp dùng trong thuộc tính d, mỗi ký tự biểu thị một chỉ dẫn để vẽ đường dẫn."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Chuyển hình dạng thành đường dẫn"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Chuyển các hình dạng cơ bản thành phần tử <path>."
+  },
+  "svgo_convertTransform": {
+    "message": "Chuyển đổi transform"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Gộp nhiều transform thành một và chuyển ma trận sang dạng viết tắt"
+  },
+  "svgo_inlineStyles": {
+    "message": "Nội tuyến style"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Gộp style từ các phần tử <style> vào thuộc tính style của các phần tử khớp"
+  },
+  "svgo_mergePaths": {
+    "message": "Gộp đường dẫn"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Gộp nhiều đường dẫn thành một, hoặc vào một phần tử <g> nếu chúng có cùng thuộc tính"
+  },
+  "svgo_mergeStyles": {
+    "message": "Gộp style"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Gộp nhiều phần tử style thành một"
+  },
+  "svgo_minifyStyles": {
+    "message": "Rút gọn style"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "Rút gọn các phần tử <style> bằng CSSO"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Chuyển thuộc tính phần tử vào nhóm"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Chuyển thuộc tính của các phần tử lên nhóm bao quanh chúng"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Chuyển thuộc tính nhóm vào phần tử"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Chuyển một số thuộc tính của nhóm xuống các phần tử bên trong"
+  },
+  "svgo_removeComments": {
+    "message": "Xóa chú thích"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Xóa chú thích XML khỏi tài liệu. Chú thích XML là nội dung nằm giữa cú pháp '<!--' và '-->', và không ảnh hưởng đến việc hiển thị"
+  },
+  "svgo_removeDesc": {
+    "message": "Xóa mô tả"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Xóa phần tử <desc> khỏi tài liệu nếu phần tử <desc> trống hoặc dường như chỉ chứa thông tin ghi nhận trình chỉnh sửa"
+  },
+  "svgo_removeDoctype": {
+    "message": "Xóa doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Xóa Định nghĩa Loại Tài liệu, còn gọi là DOCTYPE, khỏi SVG"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Xóa dữ liệu namespace của trình chỉnh sửa"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Xóa tất cả namespace XML, phần tử và thuộc tính liên quan đến các phần mềm chỉnh sửa vector phổ biến"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Xóa thuộc tính trống"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Xóa các thuộc tính có giá trị trống"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Xóa vùng chứa trống"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Xóa các phần tử vùng chứa trong tài liệu không có phần tử con hoặc thuộc tính có ý nghĩa"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Xóa văn bản trống"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Xóa các phần tử văn bản không có thuộc tính có ý nghĩa"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Xóa phần tử ẩn"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Xóa các phần tử bị ẩn hoặc vô hình khỏi tài liệu. Đó có thể là các phần tử có chiều rộng và chiều cao bằng 0, hoặc các phần tử chỉ bị ẩn bằng CSS"
+  },
+  "svgo_removeMetadata": {
+    "message": "Xóa siêu dữ liệu"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Xóa phần tử <metadata> khỏi tài liệu. Siêu dữ liệu không ảnh hưởng đến việc hiển thị. Xét về tối ưu hóa, chúng luôn có thể được xóa an toàn"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Xóa thuộc tính nhóm không kế thừa được"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Xóa các thuộc tính trình bày không kế thừa được của nhóm khỏi phần tử con"
+  },
+  "svgo_removeTitle": {
+    "message": "Xóa tiêu đề"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Xóa phần tử <title> khỏi tài liệu."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Xóa phần tử lạ và giá trị mặc định"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Xóa các phần tử và thuộc tính không xác định, cũng như các thuộc tính được đặt về giá trị mặc định"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Xóa namespace không dùng"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Xóa các khai báo namespace không dùng đến khỏi tài liệu"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Xóa defs vô dụng"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Xóa các phần tử con của <defs> không có ID để tham chiếu."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Xóa stroke và fill vô dụng"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Xóa các thuộc tính stroke và fill vô dụng"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "Xóa chỉ thị XML"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Xóa các chỉ thị xử lý XML"
+  },
+  "svgo_sortAttrs": {
+    "message": "Sắp xếp thuộc tính"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Sắp xếp thuộc tính trong tất cả các phần tử của tài liệu. Thao tác này không giảm kích thước SVG nhưng cải thiện khả năng đọc và có thể giúp các thuật toán nén hoạt động tốt hơn"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Sắp xếp phần tử con của defs"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Sắp xếp tất cả phần tử con trong phần tử '<defs>'. Thao tác này không giảm kích thước SVG nhưng có thể giúp các thuật toán nén hoạt động tốt hơn"
+  },
+  "svgo_removeViewBox": {
+    "message": "Xóa viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Xóa thuộc tính viewBox khi nó trùng khớp với chiều cao và chiều rộng"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Dọn dẹp danh sách giá trị"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Làm tròn giá trị số trong thuộc tính, chẳng hạn như trong viewBox, enable-background và points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Chuyển đổi gradient một điểm dừng"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Chuyển các nút <linearGradient> và <radialGradient> thực chất là một màu đơn sắc thành màu đó"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Chuyển style thành thuộc tính"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Chuyển các thuộc tính trình bày trong style của phần tử thành thuộc tính XML tương đương"
+  },
+  "svgo_prefixIds": {
+    "message": "Thêm tiền tố cho ID"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Thêm tiền tố là tên tệp được cung cấp cho ID phần tử và tên class. Mặc định là 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Xóa kích thước"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Xóa thuộc tính width và height khỏi phần tử <svg> cấp cao nhất nếu có, và thay bằng thuộc tính viewBox nếu thuộc tính này bị thiếu"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Xóa đường dẫn ngoài canvas"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Xóa các phần tử <path> được vẽ bên ngoài viewBox"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Xóa ảnh raster"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Xóa các ảnh JPEG, PNG và GIF nội tuyến khỏi tài liệu"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Xóa phần tử script"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Xóa các phần tử <script> khỏi tài liệu"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Xóa phần tử style"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Xóa các phần tử <style> khỏi tài liệu"
+  },
+  "svgo_removeXMLNS": {
+    "message": "Xóa XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Xóa thuộc tính xmlns khỏi phần tử <svg> cấp cao nhất trong tài liệu"
+  },
+  "svgo_reusePaths": {
+    "message": "Tái sử dụng đường dẫn"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Tạo định nghĩa cho các đường dẫn tương tự và thay các phần tử <path> bằng phần tử <use> tham chiếu đến một định nghĩa <path> duy nhất"
+  },
+  "zoom_in": {
+    "message": "Phóng to"
+  },
+  "zoom_out": {
+    "message": "Thu nhỏ"
+  },
+  "name": {
+    "message": "Tên"
+  },
+  "export_prefix_names": {
+    "message": "Thêm tiền tố cho tên tệp"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Ghi đè tên biểu tượng liên kết bằng tiền tố được đánh số"
+  },
+  "settings_merge_label": {
+    "message": "Gộp các bộ sưu tập có cùng URL nguồn"
+  },
+  "settings_merge_tooltip": {
+    "message": "Tự động gộp các bộ sưu tập có SVG giống hệt nhau và cùng URL nguồn"
+  },
+  "settings_importing": {
+    "message": "Nhập"
+  },
+  "settings_importing_desc": {
+    "message": "Cài đặt cấu hình mặc định khi nhập bộ sưu tập."
+  },
+  "settings_collections_title": {
+    "message": "Bộ sưu tập"
+  },
+  "settings_collections_desc": {
+    "message": "Cài đặt và tùy chọn cấu hình cho dữ liệu và lịch sử bộ sưu tập"
+  },
+  "settings_reset_title": {
+    "message": "Đặt lại SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "Xóa tất cả bộ sưu tập và dữ liệu liên quan đến SVG Gobbler khỏi bộ nhớ cục bộ. Thao tác này sẽ đưa SVG Gobbler về trạng thái ban đầu"
+  },
+  "settings_reset_action": {
+    "message": "Đặt lại SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "Xuất dữ liệu dưới dạng JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "Xuất tất cả bộ sưu tập và dữ liệu liên quan đến SVG Gobbler dưới dạng tệp JSON."
+  },
+  "settings_export_all_svg_title": {
+    "message": "Xuất SVG dưới dạng zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Tải xuống toàn bộ dữ liệu dưới dạng SVG từ tất cả bộ sưu tập trong một tệp zip."
+  },
+  "settings_export_all_svg_button": {
+    "message": "Xuất SVG"
+  },
+  "onboarding_card_color": {
+    "message": "Khó nhìn thấy SVG màu trắng? Hãy đổi màu canvas 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Bạn có biết có thể dán SVG vào đây không?"
+  },
+  "paste_cue_desc": {
+    "message": "Thêm nhanh SVG vào bất kỳ bộ sưu tập nào bằng cách dán trực tiếp vào chế độ xem bộ sưu tập."
+  },
+  "paste_cue_action": {
+    "message": "Xong"
+  },
+  "view_always_show_size": {
+    "message": "Xem kích thước tệp SVG"
+  },
+  "download_all": {
+    "message": "Tải xuống tất cả"
+  },
+  "selected": {
+    "message": "đã chọn"
+  },
+  "export_download_sprite": {
+    "message": "Tải xuống"
+  },
+  "export_sprite_prefix": {
+    "message": "Tiền tố ID"
+  },
+  "export_sprite_suffix": {
+    "message": "Hậu tố ID"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Thêm tiền tố vào ID của mỗi biểu tượng"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Thêm hậu tố vào ID của mỗi biểu tượng"
+  },
+  "view_show_name": {
+    "message": "Xem tên SVG"
+  },
+  "view_show_feature_notice": {
+    "message": "Chế độ xem mới!"
+  },
+  "sidebar_feedback": {
+    "message": "Gửi phản hồi"
+  },
+  "feedback_email": {
+    "message": "Email"
+  },
+  "feedback_email_optional": {
+    "message": "(không bắt buộc)"
+  },
+  "feedback_feedback": {
+    "message": "Phản hồi"
+  },
+  "feedback_email_optional_description": {
+    "message": "Dành cho trường hợp bạn muốn nhận phản hồi từ nhà phát triển và được ghi nhận cho góp ý của mình"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Bảng chữ cái: A đến Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Bảng chữ cái: Z đến A"
+  },
+  "settings_sort_collections_label": {
+    "message": "Sắp xếp bộ sưu tập theo bảng chữ cái"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Tự động sắp xếp bộ sưu tập trong thanh bên theo bảng chữ cái mỗi khi khởi chạy SVG Gobbler"
+  },
+  "settings_export_title": {
+    "message": "Xuất"
+  },
+  "settings_export__desc": {
+    "message": "Quản lý và xuất dữ liệu ở nhiều định dạng khác nhau ngay trong SVG Gobbler."
+  },
+  "edit_apply": {
+    "message": "Áp dụng"
+  },
+  "edit_applied": {
+    "message": "Đã áp dụng"
+  },
+  "edit_properties": {
+    "message": "Thuộc tính"
+  },
+  "edit_custom_name": {
+    "message": "Tên thuộc tính tùy chỉnh"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "Tên của thuộc tính sẽ áp dụng cho phần tử SVG"
+  },
+  "edit_custom_value": {
+    "message": "Giá trị thuộc tính tùy chỉnh"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "Giá trị của thuộc tính sẽ áp dụng cho phần tử SVG"
+  },
+  "edit_reset": {
+    "message": "Đặt lại"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Class"
+  },
+  "edit_style": {
+    "message": "Style"
+  },
+  "edit_height": {
+    "message": "Chiều cao"
+  },
+  "edit_width": {
+    "message": "Chiều rộng"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Màu tô"
+  },
+  "edit_id_tooltip": {
+    "message": "Chuỗi sẽ áp dụng cho thuộc tính id của các SVG đã chọn. Sẽ thay thế id hiện có"
+  },
+  "edit_class_tooltip": {
+    "message": "Chuỗi sẽ áp dụng cho thuộc tính class của các SVG đã chọn. Sẽ thay thế class hiện có"
+  },
+  "edit_style_tooltip": {
+    "message": "Chuỗi sẽ áp dụng cho thuộc tính style của các SVG đã chọn. Sẽ thay thế style hiện có"
+  },
+  "edit_height_tooltip": {
+    "message": "Chuỗi sẽ áp dụng cho thuộc tính height của các SVG đã chọn. Sẽ thay thế height hiện có"
+  },
+  "edit_width_tooltip": {
+    "message": "Chuỗi sẽ áp dụng cho thuộc tính width của các SVG đã chọn. Sẽ thay thế width hiện có"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "Chuỗi sẽ áp dụng cho thuộc tính viewBox của các SVG đã chọn. Sẽ thay thế viewBox hiện có"
+  },
+  "edit_fill_tooltip": {
+    "message": "Chuỗi sẽ áp dụng cho thuộc tính fill của các SVG đã chọn. Sẽ thay thế fill hiện có"
+  },
+  "drop_files": {
+    "message": "Thả tệp"
+  },
+  "to_upload": {
+    "message": "để tải lên"
+  },
+  "launch_gobbler": {
+    "message": "Khởi chạy SVG Gobbler"
+  },
+  "launch_gobbler_desc": {
+    "message": "Cài đặt cho cách khởi chạy tiện ích"
+  },
+  "context_title": {
+    "message": "Hiển thị SVG Gobbler trong menu ngữ cảnh"
+  },
+  "context_desc": {
+    "message": "Hiển thị tùy chọn khởi chạy tiện ích trong menu ngữ cảnh khi nhấp chuột phải vào trang"
+  },
+  "storage_warning_title": {
+    "message": "Bộ nhớ sắp đầy"
+  },
+  "storage_warning_desc": {
+    "message": "Hãy xóa bớt bộ sưu tập để tránh lỗi."
+  },
+  "storage_error_title": {
+    "message": "Không thể lưu thay đổi"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler không thể ghi vào bộ nhớ trình duyệt. Thay đổi gần nhất của bạn có thể bị mất khi tải lại trang."
+  }
+}

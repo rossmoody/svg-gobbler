@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Kuva enne kogu kustutamist kinnitusdialoog"
+  },
+  "confirm_delete": {
+    "message": "Kinnita kogu kustutamine"
+  },
+  "copy_base64_uri": {
+    "message": "Kopeeri base64 URI"
+  },
+  "copy_uri": {
+    "message": "Kopeeri andme-URI"
+  },
+  "you_sure": {
+    "message": "Kas soovite kindlasti eemaldada"
+  },
+  "undone": {
+    "message": "Seda toimingut ei saa tagasi võtta."
+  },
+  "remove": {
+    "message": "Eemalda"
+  },
+  "cancel": {
+    "message": "Tühista"
+  },
+  "optimize": {
+    "message": "Optimeeri"
+  },
+  "optimized": {
+    "message": "Optimeeritud"
+  },
+  "empty_title": {
+    "message": "SVG-sid ei leitud"
+  },
+  "empty_desc": {
+    "message": "Valige või lohistage SVG-d sellele alale, et need sellesse kogusse üles laadida"
+  },
+  "empty_action": {
+    "message": "Laadi SVG-d üles"
+  },
+  "error_title": {
+    "message": "Oih! Ilmnes viga"
+  },
+  "error_desc": {
+    "message": "Esitage kõik kasulikud üksikasjad või lähtelehe URL-id, mida olete nõus jagama, et saaksime selle vea parandada"
+  },
+  "error_action": {
+    "message": "Värskenda"
+  },
+  "error_primary_action": {
+    "message": "Saada"
+  },
+  "error_input_label": {
+    "message": "Vea üksikasjad"
+  },
+  "feedback_title": {
+    "message": "Kiire küsimus: millist funktsiooni SVG Gobbleris teie arvates puudu on?"
+  },
+  "feedback_placeholder": {
+    "message": "Soovin, et SVG Gobbler oskaks..."
+  },
+  "feedback_primary_action": {
+    "message": "Esita"
+  },
+  "feedback_secondary_action": {
+    "message": "Tühista"
+  },
+  "no_results_title": {
+    "message": "Kuvatavaid SVG-sid pole"
+  },
+  "no_results_desc": {
+    "message": "SVG-de kuvamiseks proovige muuta filtrit, otsingut või vaate seadeid"
+  },
+  "review_title": {
+    "message": "Kas leiate hetke arvustuse jaoks?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler on tasuta ja avatud lähtekoodiga. Aidake teistel see avastada, andes 5 tärni."
+  },
+  "review_primary_action": {
+    "message": "Arvusta"
+  },
+  "review_secondary_action": {
+    "message": "Loobu"
+  },
+  "card_open": {
+    "message": "Ava"
+  },
+  "card_tooltip_cors": {
+    "message": "Sellele SVG-le kehtivad päritoluülese ressursijagamise (CORS) piirangud ja seda ei saa SVG Gobbleris otse muuta ega eksportida"
+  },
+  "card_onboarding_context": {
+    "message": "Paremklõps avab kontekstimenüü"
+  },
+  "card_action_copy": {
+    "message": "Kopeeri originaal"
+  },
+  "card_action_copy_optimized": {
+    "message": "Kopeeri optimeeritud"
+  },
+  "card_action_download": {
+    "message": "Laadi alla originaal"
+  },
+  "card_action_duplicate": {
+    "message": "Tee duplikaat"
+  },
+  "card_action_delete": {
+    "message": "Kustuta"
+  },
+  "card_action_original": {
+    "message": "Originaal"
+  },
+  "card_action_optimized": {
+    "message": "Optimeeritud"
+  },
+  "export_size": {
+    "message": "Suurus"
+  },
+  "export_quality": {
+    "message": "Kvaliteet"
+  },
+  "export_optimize_exports": {
+    "message": "Optimeeri eksporditavad failid"
+  },
+  "export_pretty": {
+    "message": "Vormindatud väljund"
+  },
+  "export_floating": {
+    "message": "Ujukoma täpsus"
+  },
+  "export_filename": {
+    "message": "Faili nimi"
+  },
+  "export_filetype": {
+    "message": "Faili tüüp"
+  },
+  "export_export_filename": {
+    "message": "Zip-faili nimi"
+  },
+  "export_filename_prefix": {
+    "message": "Faili eesliide"
+  },
+  "export_prefix_tooltip": {
+    "message": "Eesliide, mis lisatakse iga failinime algusesse."
+  },
+  "export_copy_clipboard": {
+    "message": "Kopeeri lõikelauale"
+  },
+  "export_copied": {
+    "message": "Kopeeritud"
+  },
+  "export_download": {
+    "message": "Laadi alla"
+  },
+  "export_files": {
+    "message": "faili"
+  },
+  "export_export": {
+    "message": "Ekspordi"
+  },
+  "export_settings": {
+    "message": "Seaded"
+  },
+  "main_copy": {
+    "message": "Kopeeri"
+  },
+  "main_copy_collection": {
+    "message": "Kopeeri üksused kogusse"
+  },
+  "main_name": {
+    "message": "Nimi"
+  },
+  "main_submit": {
+    "message": "Esita"
+  },
+  "main_cancel": {
+    "message": "Tühista"
+  },
+  "main_delete": {
+    "message": "Kustuta"
+  },
+  "main_move": {
+    "message": "Teisalda"
+  },
+  "main_move_collection": {
+    "message": "Teisalda üksused kogusse"
+  },
+  "main_showing": {
+    "message": "Kuvatakse"
+  },
+  "main_of": {
+    "message": "/"
+  },
+  "main_results": {
+    "message": "tulemust"
+  },
+  "main_select": {
+    "message": "Vali"
+  },
+  "main_all": {
+    "message": "kõik"
+  },
+  "main_none": {
+    "message": "mitte ükski"
+  },
+  "main_load_more": {
+    "message": "Laadi rohkem"
+  },
+  "upload_upload": {
+    "message": "Laadi üles"
+  },
+  "upload_file": {
+    "message": "Fail"
+  },
+  "upload_clipboard": {
+    "message": "Lõikelaud"
+  },
+  "upload_upload_files": {
+    "message": "Laadi failid üles"
+  },
+  "upload_drag_files": {
+    "message": "või lohistage siia"
+  },
+  "upload_file_limit": {
+    "message": "SVG-failid kuni 10 MB"
+  },
+  "upload_item": {
+    "message": "üksus"
+  },
+  "upload_uploaded": {
+    "message": "üles laaditud"
+  },
+  "upload_error": {
+    "message": "Sobimatu SVG, kontrollige stringi ja proovige uuesti"
+  },
+  "details_optimize": {
+    "message": "Optimeeri"
+  },
+  "details_format": {
+    "message": "Vorminda"
+  },
+  "details_live": {
+    "message": "See on reaalajas redaktor, proovige koodi muuta"
+  },
+  "details_download": {
+    "message": "Laadi alla"
+  },
+  "details_settings": {
+    "message": "Seaded"
+  },
+  "details_floating_tooltip": {
+    "message": "Ujukomaarvude täpsus. Edastatakse igale pistikprogrammile, mis seda parameetrit toetab."
+  },
+  "details_plugin": {
+    "message": "Pistikprogrammid"
+  },
+  "details_set_default": {
+    "message": "Määra vaikeseadeks"
+  },
+  "details_default": {
+    "message": "Vaikeseaded"
+  },
+  "details_svgo_default": {
+    "message": "SVGO vaikeseade"
+  },
+  "details_deselect_all": {
+    "message": "Tühista kõigi valik"
+  },
+  "details_preview": {
+    "message": "Eelvaade"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Andme-URI"
+  },
+  "details_svgr": {
+    "message": "SVGR-i valikud"
+  },
+  "details_component_name": {
+    "message": "Komponendi nimi"
+  },
+  "details_component_desc": {
+    "message": "Eksporditava komponendi nimi"
+  },
+  "details_dimensions": {
+    "message": "Mõõtmed"
+  },
+  "details_dimensions_desc": {
+    "message": "Säilita juur-SVG-sildi atribuudid width ja height"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Lisa juur-SVG-sildile forward ref"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Muuda kõik SVG-sõlmed suurtäheliseks ja kasuta react-native-svg importidega kindlat malli. Kõik toetamata sõlmed eemaldatakse."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Loo TypeScripti tüübimääratlused"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Mähi eksporditav komponent React.memo sisse"
+  },
+  "details_background_color": {
+    "message": "Taustavärv"
+  },
+  "details_svgr_error": {
+    "message": "Viga SVGR-komponendi loomisel"
+  },
+  "details_are_you_sure": {
+    "message": "Kas soovite kindlasti lahkuda? Teie muudatused lähevad kaotsi."
+  },
+  "details_edit_svg": {
+    "message": "Muuda SVG-d"
+  },
+  "details_reset_changes": {
+    "message": "Lähtesta muudatused"
+  },
+  "details_save_changes": {
+    "message": "Salvesta muudatused"
+  },
+  "onboarding_title": {
+    "message": "Alustamine"
+  },
+  "onboarding_new": {
+    "message": "Mis on uut"
+  },
+  "onboarding_version": {
+    "message": "Versioon 5"
+  },
+  "onboarding_desc": {
+    "message": "Käivitage SVG Gobbler, klõpsates tööriistaribal laienduse ikooni või paremklõpsates lehel ja valides menüüst SVG Gobbleri."
+  },
+  "onboarding_launch": {
+    "message": "Skanni seda lehte"
+  },
+  "onboarding_visit": {
+    "message": "Külasta GitHubi"
+  },
+  "settings_about": {
+    "message": "Teave"
+  },
+  "settings_about_desc": {
+    "message": "Natuke SVG Gobbleri laienduse ajaloost ja sellest, kuidas seda toetada."
+  },
+  "settings_contribute": {
+    "message": "Panusta"
+  },
+  "settings_contribute_desc": {
+    "message": "SVG Gobbleri laiendus on avatud lähtekoodiga ja sellesse saab"
+  },
+  "settings_contribute_desc_2": {
+    "message": "panustada GitHubis"
+  },
+  "settings_bug": {
+    "message": "Teata veast"
+  },
+  "settings_bug_desc": {
+    "message": "Kas leidsite vea või soovite uut funktsiooni?"
+  },
+  "settings_open_issue": {
+    "message": "Ava GitHubis probleemiteade"
+  },
+  "settings_disclaimer": {
+    "message": "Lahtiütlus"
+  },
+  "settings_disclaimer_desc": {
+    "message": "See avatud lähtekoodiga brauserilaiendus on loodud ja mõeldud SVG-ikoonide allalaadimise hõlbustamiseks veebisaitidelt isiklikuks, hariduslikuks või õiguspäraseks professionaalseks kasutamiseks. Kasutajad peavad austama intellektuaalomandi õigusi ega tohi kasutada seda tööriista autoriõiguste rikkumiseks ega ilma nõuetekohase loata kaubanduslikel eesmärkidel."
+  },
+  "settings_default_svgo": {
+    "message": "SVGO vaikekonfiguratsioon"
+  },
+  "settings_default_svgo_desc": {
+    "message": "SVGO pistikprogrammide vaikekonfiguratsioon, mida kasutatakse SVG Gobbleri käivitamisel."
+  },
+  "settings_export": {
+    "message": "Eksport"
+  },
+  "settings_export_desc": {
+    "message": "Ekspordipaneeli konfiguratsiooniseaded."
+  },
+  "settings_general": {
+    "message": "Üldine"
+  },
+  "settings_general_desc": {
+    "message": "Kohandage, kuidas SVG Gobbler teie brauseris töötab. Need seaded kehtivad ainult selle brauseriprofiili kohta."
+  },
+  "settings_kbd": {
+    "message": "Kiirklahv"
+  },
+  "settings_kbd_desc": {
+    "message": "Praegune kiirklahv SVG Gobbleri käivitamiseks on"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Selle kiirklahvi muutmiseks või eemaldamiseks"
+  },
+  "settings_kbd_desc_3": {
+    "message": "külastage laienduste kiirklahvide lehte"
+  },
+  "settings_settings": {
+    "message": "Seaded"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Lõuendi värv"
+  },
+  "topbar_canvas": {
+    "message": "Muuda lõuendi värvi"
+  },
+  "topbar_upload": {
+    "message": "Laadi üles"
+  },
+  "topbar_size": {
+    "message": "Suurus"
+  },
+  "topbar_sort_none": {
+    "message": "Puudub"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Faili suurus: väiksemast suuremani"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Faili suurus: suuremast väiksemani"
+  },
+  "topbar_sort": {
+    "message": "Sordi"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Viimati muudetud: uusimad"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Viimati muudetud: vanimad"
+  },
+  "topbar_color_tooltip": {
+    "message": "Värvirežiim"
+  },
+  "topbar_color": {
+    "message": "Vaheta värvirežiimi"
+  },
+  "topbar_view": {
+    "message": "Vaade"
+  },
+  "topbar_hide_cors": {
+    "message": "Peida CORS-piiranguga"
+  },
+  "topbar_collection": {
+    "message": "Kogu"
+  },
+  "sidebar_create_new": {
+    "message": "Loo uus kogu"
+  },
+  "sidebar_name": {
+    "message": "Nimi"
+  },
+  "sidebar_upload_files": {
+    "message": "Laadi failid üles"
+  },
+  "sidebar_drag_files": {
+    "message": "või lohistage siia"
+  },
+  "sidebar_file_limit": {
+    "message": "SVG-failid kuni 10 MB"
+  },
+  "sidebar_item": {
+    "message": "üksus"
+  },
+  "sidebar_uploaded": {
+    "message": "üles laaditud"
+  },
+  "sidebar_create_collection": {
+    "message": "Loo kogu"
+  },
+  "sidebar_cancel": {
+    "message": "Tühista"
+  },
+  "sidebar_close": {
+    "message": "Sulge külgriba"
+  },
+  "sidebar_reset": {
+    "message": "Lähtesta keskkond"
+  },
+  "sidebar_review": {
+    "message": "Jäta arvustus"
+  },
+  "sidebar_support": {
+    "message": "Toeta SVG Gobblerit"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler on tasuta,"
+  },
+  "sidebar_open": {
+    "message": "avatud lähtekoodiga"
+  },
+  "sidebar_support_2": {
+    "message": "ja töötab üksnes positiivse energia toel. Kui teil on probleeme või soovite puuduvat funktsiooni, avage enne halva arvustuse jätmist probleemiteade või kirjutage aadressil ross@rossmoody.com, et see saaks parandatud."
+  },
+  "sidebar_support_3": {
+    "message": "Kui SVG Gobbler teile meeldib, kaaluge arvustuse jätmist, et aidata teistel seda avastada."
+  },
+  "sidebar_support_submit": {
+    "message": "Esita arvustus"
+  },
+  "sidebar_new_collection": {
+    "message": "Uus kogu"
+  },
+  "sidebar_settings": {
+    "message": "Seaded"
+  },
+  "export_apply": {
+    "message": "Rakenda"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Puhasta atribuudid"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Eemaldab atribuutide väärtustest liigsed tühikud. See ei muuda atribuutide võtmeid ega eemalda neid, kui väärtus jääb pärast optimeerimist tühjaks."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "Puhasta enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Eemaldab atribuudi enable-background, välja arvatud juhul, kui seda kasutatakse filtrielemendis"
+  },
+  "svgo_cleanupIDs": {
+    "message": "Puhasta ID-d"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Eemaldab kasutamata ID-d ja lühendab ID-sid, millele viitavad teised elemendid."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Puhasta arvväärtused"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Ümardab arvväärtused ja eemaldab ühiku, kui see on 'px', kuna see on vaikimisi."
+  },
+  "svgo_collapsGroups": {
+    "message": "Ahenda rühmad"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Leiab rühmad, mis sisuliselt midagi ei tee, ja lamendab need, säilitades rühmade sisu."
+  },
+  "svgo_convertColors": {
+    "message": "Teisenda värvid"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Teisendab värviviited lühimaks samaväärseks kujuks."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Teisenda ellips ringiks"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Teisendab võrdsete raadiustega ellipsid ringideks."
+  },
+  "svgo_convertPathData": {
+    "message": "Teisenda teeandmed"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Optimeerib elementides <path>, <glyph> ja <missing-glyph> leiduvaid teekäske. Teekäsud on atribuudis d kasutatav süntaks, kus iga märk tähistab teede joonistamise juhist."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Teisenda kujund teeks"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Teisendab põhikujundid elementideks <path>."
+  },
+  "svgo_convertTransform": {
+    "message": "Teisenda teisendused"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Ühendab mitu teisendust üheks ja teisendab maatriksid lühikesteks aliasteks"
+  },
+  "svgo_inlineStyles": {
+    "message": "Reasisesed stiilid"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Ühendab elementide <style> stiilid vastavate elementide atribuuti style"
+  },
+  "svgo_mergePaths": {
+    "message": "Ühenda teed"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Ühendab mitu teed üheks või elemendiks <g>, kui neil on samad atribuudid"
+  },
+  "svgo_mergeStyles": {
+    "message": "Ühenda stiilid"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Ühendab mitu style-elementi üheks"
+  },
+  "svgo_minifyStyles": {
+    "message": "Minimeeri stiilid"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "Minimeerib elemendid <style> CSSO abil"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Teisalda elementide atribuudid rühma"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Teisaldab elementide atribuudid neid ümbritsevasse rühma"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Teisalda rühma atribuudid elementidesse"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Teisaldab osa rühma atribuute selles sisalduvatesse elementidesse"
+  },
+  "svgo_removeComments": {
+    "message": "Eemalda kommentaarid"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Eemaldab dokumendist XML-kommentaarid. XML-kommentaarid on sisu süntaksi '<!--' ja '-->' vahel ning need ei mõjuta renderdamist"
+  },
+  "svgo_removeDesc": {
+    "message": "Eemalda kirjeldus"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Eemaldab dokumendist elemendi <desc>, kui element <desc> on tühi või näib sisaldavat ainult redaktori viidet"
+  },
+  "svgo_removeDoctype": {
+    "message": "Eemalda doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Eemaldab SVG-st dokumenditüübi määratluse ehk DOCTYPE'i"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Eemalda redaktorite nimeruumi andmed"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Eemaldab kõik populaarsete vektorgraafikaredaktoritega seotud XML-nimeruumid, elemendid ja atribuudid"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Eemalda tühjad atribuudid"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Eemaldab tühjade väärtustega atribuudid"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Eemalda tühjad konteinerid"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Eemaldab dokumendist konteinerelemendid, millel pole alamelemente ega tähenduslikke atribuute"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Eemalda tühi tekst"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Eemaldab tekstielemendid, millel pole tähenduslikke atribuute"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Eemalda peidetud elemendid"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Eemaldab dokumendist peidetud või nähtamatud elemendid. Need võivad olla elemendid, mille laius ja kõrgus on 0, või elemendid, mis on lihtsalt CSS-iga peidetud"
+  },
+  "svgo_removeMetadata": {
+    "message": "Eemalda metaandmed"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Eemaldab dokumendist elemendi <metadata>. Metaandmed ei mõjuta renderdamist. Optimeerimise seisukohast saab need alati ohutult eemaldada"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Eemalda mittepäritavad rühma atribuudid"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Eemaldab alamelementidelt rühmade mittepäritavad esitlusatribuudid"
+  },
+  "svgo_removeTitle": {
+    "message": "Eemalda pealkiri"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Eemaldab dokumendist elemendi <title>."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Eemalda tundmatud ja vaikeväärtused"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Eemaldab tundmatud elemendid ja atribuudid ning atribuudid, mis on seatud vaikeväärtusele"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Eemalda kasutamata nimeruumid"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Eemaldab dokumendist kasutamata nimeruumide deklaratsioonid"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Eemalda kasutud defs-elemendid"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Eemaldab elemendi <defs> alamelemendid, millel pole viitamiseks ID-d."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Eemalda kasutu stroke ja fill"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Eemaldab kasutud atribuudid stroke ja fill"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "Eemalda XML-juhised"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Eemaldab XML-i töötlusjuhised"
+  },
+  "svgo_sortAttrs": {
+    "message": "Sordi atribuudid"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Sordib dokumendi kõigi elementide atribuudid. See ei vähenda SVG suurust, kuid parandab loetavust ja võib parandada tihendusalgoritmide toimimist"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Sordi defs-i alamelemendid"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Sordib kõik elemendi '<defs>' alamelemendid. See ei vähenda SVG suurust, kuid võib parandada tihendusalgoritmide toimimist"
+  },
+  "svgo_removeViewBox": {
+    "message": "Eemalda viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Eemaldab atribuudi viewBox, kui kõrgus ja laius on samad"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Puhasta väärtuste loend"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Ümardab atribuutides olevad arvväärtused, näiteks atribuutides viewBox, enable-background ja points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Teisenda üheastmelised gradiendid"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Teisendab sõlmed <linearGradient> ja <radialGradient>, mis on sisuliselt ühtlane värv, sellesse värvi"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Teisenda stiil atribuutideks"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Teisendab elementide stiilides olevad esitlusatribuudid samaväärseteks XML-atribuutideks"
+  },
+  "svgo_prefixIds": {
+    "message": "Lisa ID-dele eesliide"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Lisab elementide ID-dele ja klassinimedele eesliiteks antud failinime. Vaikimisi 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Eemalda mõõtmed"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Eemaldab ülemiselt elemendilt <svg> atribuudid width ja height, kui need on määratud, ning asendab need atribuudiga viewBox, kui see puudub"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Eemalda lõuendivälised teed"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Eemaldab elemendid <path>, mis on joonistatud väljapoole viewBoxi"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Eemalda rasterpildid"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Eemaldab dokumendist reasisesed JPEG-, PNG- ja GIF-pildid"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Eemalda script-elemendid"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Eemaldab dokumendist elemendid <script>"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Eemalda style-elemendid"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Eemaldab dokumendist elemendid <style>"
+  },
+  "svgo_removeXMLNS": {
+    "message": "Eemalda XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Eemaldab dokumendi ülemiselt elemendilt <svg> atribuudi xmlns"
+  },
+  "svgo_reusePaths": {
+    "message": "Taaskasuta teid"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Loob sarnastele teedele määratluse ja asendab elemendid <path> elementidega <use>, mis viitavad ühele <path>-määratlusele"
+  },
+  "zoom_in": {
+    "message": "Suurenda"
+  },
+  "zoom_out": {
+    "message": "Vähenda"
+  },
+  "name": {
+    "message": "Nimi"
+  },
+  "export_prefix_names": {
+    "message": "Lisa failinimedele eesliide"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Asenda ikoonide nimed nummerdatud eesliitega"
+  },
+  "settings_merge_label": {
+    "message": "Ühenda sama lähte-URL-iga kogud"
+  },
+  "settings_merge_tooltip": {
+    "message": "Ühenda automaatselt identsete SVG-dega kogud, millel on sama lähte-URL"
+  },
+  "settings_importing": {
+    "message": "Importimine"
+  },
+  "settings_importing_desc": {
+    "message": "Kogude importimise vaikekonfiguratsiooni seaded."
+  },
+  "settings_collections_title": {
+    "message": "Kogud"
+  },
+  "settings_collections_desc": {
+    "message": "Andmete ja kogude ajaloo seaded ning konfiguratsioonivalikud"
+  },
+  "settings_reset_title": {
+    "message": "Lähtesta SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "Kustutab kohalikust salvestusruumist kõik SVG Gobbleriga seotud kogud ja andmed. See lähtestab SVG Gobbleri algolekusse"
+  },
+  "settings_reset_action": {
+    "message": "Lähtesta SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "Ekspordi andmed JSON-ina"
+  },
+  "settings_export_data_desc": {
+    "message": "Ekspordi kõik SVG Gobbleriga seotud kogud ja andmed JSON-failina."
+  },
+  "settings_export_all_svg_title": {
+    "message": "Ekspordi SVG-d zip-failina"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Laadi kõigi kogude andmed SVG-na alla zip-failina."
+  },
+  "settings_export_all_svg_button": {
+    "message": "Ekspordi SVG-d"
+  },
+  "onboarding_card_color": {
+    "message": "Kas valgeid SVG-sid on raske näha? Muutke lõuendi värvi 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Kas teadsite, et saate SVG-sid siia kleepida?"
+  },
+  "paste_cue_desc": {
+    "message": "Lisage SVG-sid kiiresti mis tahes kogusse, kleepides need otse kogu vaatesse."
+  },
+  "paste_cue_action": {
+    "message": "Valmis"
+  },
+  "view_always_show_size": {
+    "message": "Kuva SVG-failide suurused"
+  },
+  "download_all": {
+    "message": "Laadi kõik alla"
+  },
+  "selected": {
+    "message": "valitud"
+  },
+  "export_download_sprite": {
+    "message": "Laadi alla"
+  },
+  "export_sprite_prefix": {
+    "message": "ID-de eesliide"
+  },
+  "export_sprite_suffix": {
+    "message": "ID-de järelliide"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Lisa iga ikooni ID-le eesliide"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Lisa iga ikooni ID-le järelliide"
+  },
+  "view_show_name": {
+    "message": "Kuva SVG-de nimed"
+  },
+  "view_show_feature_notice": {
+    "message": "Uued vaated!"
+  },
+  "sidebar_feedback": {
+    "message": "Saada tagasisidet"
+  },
+  "feedback_email": {
+    "message": "E-post"
+  },
+  "feedback_email_optional": {
+    "message": "(valikuline)"
+  },
+  "feedback_feedback": {
+    "message": "Tagasiside"
+  },
+  "feedback_email_optional_description": {
+    "message": "Kui soovite arendajalt vastust ja tunnustust tagasiside eest"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Tähestikuliselt: A–Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Tähestikuliselt: Z–A"
+  },
+  "settings_sort_collections_label": {
+    "message": "Sordi kogud tähestikuliselt"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Sordi kogud külgribal automaatselt tähestikuliselt igal SVG Gobbleri käivitamisel"
+  },
+  "settings_export_title": {
+    "message": "Eksport"
+  },
+  "settings_export__desc": {
+    "message": "Hallake ja eksportige andmeid SVG Gobbleris eri vormingutes."
+  },
+  "edit_apply": {
+    "message": "Rakenda"
+  },
+  "edit_applied": {
+    "message": "Rakendatud"
+  },
+  "edit_properties": {
+    "message": "Atribuudid"
+  },
+  "edit_custom_name": {
+    "message": "Kohandatud atribuudi nimi"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "SVG-elemendile rakendatava atribuudi nimi"
+  },
+  "edit_custom_value": {
+    "message": "Kohandatud atribuudi väärtus"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "SVG-elemendile rakendatava atribuudi väärtus"
+  },
+  "edit_reset": {
+    "message": "Lähtesta"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Klass"
+  },
+  "edit_style": {
+    "message": "Stiil"
+  },
+  "edit_height": {
+    "message": "Kõrgus"
+  },
+  "edit_width": {
+    "message": "Laius"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Täide"
+  },
+  "edit_id_tooltip": {
+    "message": "String, mis rakendatakse valitud SVG-de atribuudile id. Asendab olemasoleva id"
+  },
+  "edit_class_tooltip": {
+    "message": "String, mis rakendatakse valitud SVG-de atribuudile class. Asendab olemasoleva class'i"
+  },
+  "edit_style_tooltip": {
+    "message": "String, mis rakendatakse valitud SVG-de atribuudile style. Asendab olemasoleva style'i"
+  },
+  "edit_height_tooltip": {
+    "message": "String, mis rakendatakse valitud SVG-de atribuudile height. Asendab olemasoleva height'i"
+  },
+  "edit_width_tooltip": {
+    "message": "String, mis rakendatakse valitud SVG-de atribuudile width. Asendab olemasoleva width'i"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "String, mis rakendatakse valitud SVG-de atribuudile viewBox. Asendab olemasoleva viewBoxi"
+  },
+  "edit_fill_tooltip": {
+    "message": "String, mis rakendatakse valitud SVG-de atribuudile fill. Asendab olemasoleva fill'i"
+  },
+  "drop_files": {
+    "message": "Lohistage failid siia"
+  },
+  "to_upload": {
+    "message": "üleslaadimiseks"
+  },
+  "launch_gobbler": {
+    "message": "SVG Gobbleri käivitamine"
+  },
+  "launch_gobbler_desc": {
+    "message": "Laienduse käivitamise seaded"
+  },
+  "context_title": {
+    "message": "Kuva SVG Gobbler kontekstimenüüs"
+  },
+  "context_desc": {
+    "message": "Kuva lehel paremklõpsamisel kontekstimenüüs laienduse käivitamise valik"
+  },
+  "storage_warning_title": {
+    "message": "Salvestusruum on peaaegu täis"
+  },
+  "storage_warning_desc": {
+    "message": "Vigade vältimiseks kustutage kogusid."
+  },
+  "storage_error_title": {
+    "message": "Muudatusi ei saanud salvestada"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler ei saanud brauseri salvestusruumi kirjutada. Teie viimane muudatus võib lehe uuesti laadimisel kaotsi minna."
+  }
+}

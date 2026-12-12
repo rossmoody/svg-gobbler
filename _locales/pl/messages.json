@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Pokazuj okno potwierdzenia przed usunięciem kolekcji"
+  },
+  "confirm_delete": {
+    "message": "Potwierdzaj usuwanie kolekcji"
+  },
+  "copy_base64_uri": {
+    "message": "Kopiuj URI base64"
+  },
+  "copy_uri": {
+    "message": "Kopiuj data URI"
+  },
+  "you_sure": {
+    "message": "Czy na pewno chcesz usunąć"
+  },
+  "undone": {
+    "message": "Tej operacji nie można cofnąć."
+  },
+  "remove": {
+    "message": "Usuń"
+  },
+  "cancel": {
+    "message": "Anuluj"
+  },
+  "optimize": {
+    "message": "Optymalizuj"
+  },
+  "optimized": {
+    "message": "Zoptymalizowano"
+  },
+  "empty_title": {
+    "message": "Nie znaleziono plików SVG"
+  },
+  "empty_desc": {
+    "message": "Wybierz lub przeciągnij pliki SVG do tego obszaru, aby przesłać je do tej kolekcji"
+  },
+  "empty_action": {
+    "message": "Prześlij pliki SVG"
+  },
+  "error_title": {
+    "message": "Ups! Wystąpił błąd"
+  },
+  "error_desc": {
+    "message": "Podaj wszelkie przydatne szczegóły lub adresy URL stron źródłowych, którymi chcesz się podzielić, gdzie wystąpił ten błąd, abyśmy mogli go naprawić"
+  },
+  "error_action": {
+    "message": "Odśwież"
+  },
+  "error_primary_action": {
+    "message": "Wyślij"
+  },
+  "error_input_label": {
+    "message": "Szczegóły błędu"
+  },
+  "feedback_title": {
+    "message": "Szybkie pytanie: jakiej jednej funkcji Twoim zdaniem brakuje w SVG Gobbler?"
+  },
+  "feedback_placeholder": {
+    "message": "Chciałbym, żeby SVG Gobbler potrafił..."
+  },
+  "feedback_primary_action": {
+    "message": "Wyślij"
+  },
+  "feedback_secondary_action": {
+    "message": "Anuluj"
+  },
+  "no_results_title": {
+    "message": "Brak plików SVG do wyświetlenia"
+  },
+  "no_results_desc": {
+    "message": "Spróbuj zmienić filtr, wyszukiwanie lub ustawienia widoku, aby wyświetlić pliki SVG"
+  },
+  "review_title": {
+    "message": "Masz chwilę na ocenę?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler jest darmowy i open source. Pomóż innym go odkryć, wystawiając 5 gwiazdek."
+  },
+  "review_primary_action": {
+    "message": "Oceń"
+  },
+  "review_secondary_action": {
+    "message": "Zamknij"
+  },
+  "card_open": {
+    "message": "Otwórz"
+  },
+  "card_tooltip_cors": {
+    "message": "Ten plik SVG jest objęty ograniczeniami współdzielenia zasobów między źródłami (CORS) i nie można go edytować ani eksportować bezpośrednio z SVG Gobbler"
+  },
+  "card_onboarding_context": {
+    "message": "Kliknij prawym przyciskiem, aby otworzyć menu kontekstowe"
+  },
+  "card_action_copy": {
+    "message": "Kopiuj oryginał"
+  },
+  "card_action_copy_optimized": {
+    "message": "Kopiuj zoptymalizowany"
+  },
+  "card_action_download": {
+    "message": "Pobierz oryginał"
+  },
+  "card_action_duplicate": {
+    "message": "Duplikuj"
+  },
+  "card_action_delete": {
+    "message": "Usuń"
+  },
+  "card_action_original": {
+    "message": "Oryginał"
+  },
+  "card_action_optimized": {
+    "message": "Zoptymalizowany"
+  },
+  "export_size": {
+    "message": "Rozmiar"
+  },
+  "export_quality": {
+    "message": "Jakość"
+  },
+  "export_optimize_exports": {
+    "message": "Optymalizuj eksporty"
+  },
+  "export_pretty": {
+    "message": "Sformatowane wyjście"
+  },
+  "export_floating": {
+    "message": "Precyzja liczb zmiennoprzecinkowych"
+  },
+  "export_filename": {
+    "message": "Nazwa pliku"
+  },
+  "export_filetype": {
+    "message": "Typ pliku"
+  },
+  "export_export_filename": {
+    "message": "Nazwa pliku zip"
+  },
+  "export_filename_prefix": {
+    "message": "Prefiks pliku"
+  },
+  "export_prefix_tooltip": {
+    "message": "Prefiks, który zostanie dodany na początku nazwy każdego pliku."
+  },
+  "export_copy_clipboard": {
+    "message": "Kopiuj do schowka"
+  },
+  "export_copied": {
+    "message": "Skopiowano"
+  },
+  "export_download": {
+    "message": "Pobierz"
+  },
+  "export_files": {
+    "message": "plików"
+  },
+  "export_export": {
+    "message": "Eksportuj"
+  },
+  "export_settings": {
+    "message": "Ustawienia"
+  },
+  "main_copy": {
+    "message": "Kopiuj"
+  },
+  "main_copy_collection": {
+    "message": "Kopiuj elementy do kolekcji"
+  },
+  "main_name": {
+    "message": "Nazwa"
+  },
+  "main_submit": {
+    "message": "Wyślij"
+  },
+  "main_cancel": {
+    "message": "Anuluj"
+  },
+  "main_delete": {
+    "message": "Usuń"
+  },
+  "main_move": {
+    "message": "Przenieś"
+  },
+  "main_move_collection": {
+    "message": "Przenieś elementy do kolekcji"
+  },
+  "main_showing": {
+    "message": "Wyświetlono"
+  },
+  "main_of": {
+    "message": "z"
+  },
+  "main_results": {
+    "message": "wyników"
+  },
+  "main_select": {
+    "message": "Zaznacz"
+  },
+  "main_all": {
+    "message": "wszystko"
+  },
+  "main_none": {
+    "message": "nic"
+  },
+  "main_load_more": {
+    "message": "Wczytaj więcej"
+  },
+  "upload_upload": {
+    "message": "Prześlij"
+  },
+  "upload_file": {
+    "message": "Plik"
+  },
+  "upload_clipboard": {
+    "message": "Schowek"
+  },
+  "upload_upload_files": {
+    "message": "Prześlij pliki"
+  },
+  "upload_drag_files": {
+    "message": "lub przeciągnij i upuść"
+  },
+  "upload_file_limit": {
+    "message": "Pliki SVG do 10 MB"
+  },
+  "upload_item": {
+    "message": "element"
+  },
+  "upload_uploaded": {
+    "message": "przesłano"
+  },
+  "upload_error": {
+    "message": "Nieprawidłowy SVG, sprawdź ciąg znaków i spróbuj ponownie"
+  },
+  "details_optimize": {
+    "message": "Optymalizuj"
+  },
+  "details_format": {
+    "message": "Formatuj"
+  },
+  "details_live": {
+    "message": "To edytor na żywo, spróbuj zmienić kod"
+  },
+  "details_download": {
+    "message": "Pobierz"
+  },
+  "details_settings": {
+    "message": "Ustawienia"
+  },
+  "details_floating_tooltip": {
+    "message": "Precyzja liczb zmiennoprzecinkowych. Zostanie przekazana do każdej wtyczki, która obsługuje ten parametr."
+  },
+  "details_plugin": {
+    "message": "Wtyczki"
+  },
+  "details_set_default": {
+    "message": "Ustaw jako domyślne"
+  },
+  "details_default": {
+    "message": "Ustawienia domyślne"
+  },
+  "details_svgo_default": {
+    "message": "Domyślne SVGO"
+  },
+  "details_deselect_all": {
+    "message": "Odznacz wszystko"
+  },
+  "details_preview": {
+    "message": "Podgląd"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Data URI"
+  },
+  "details_svgr": {
+    "message": "Opcje SVGR"
+  },
+  "details_component_name": {
+    "message": "Nazwa komponentu"
+  },
+  "details_component_desc": {
+    "message": "Nazwa eksportowanego komponentu"
+  },
+  "details_dimensions": {
+    "message": "Wymiary"
+  },
+  "details_dimensions_desc": {
+    "message": "Zachowaj atrybuty width i height z głównego znacznika SVG"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Przekaż forward ref do głównego znacznika SVG"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Zmień wszystkie węzły SVG na wielkie litery i użyj określonego szablonu z importami react-native-svg. Wszystkie nieobsługiwane węzły zostaną usunięte."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Generuj definicje typów dla TypeScript"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Opakuj eksportowany komponent w React.memo"
+  },
+  "details_background_color": {
+    "message": "Kolor tła"
+  },
+  "details_svgr_error": {
+    "message": "Błąd podczas tworzenia komponentu SVGR"
+  },
+  "details_are_you_sure": {
+    "message": "Czy na pewno chcesz wyjść? Twoje zmiany zostaną utracone."
+  },
+  "details_edit_svg": {
+    "message": "Edytuj SVG"
+  },
+  "details_reset_changes": {
+    "message": "Odrzuć zmiany"
+  },
+  "details_save_changes": {
+    "message": "Zapisz zmiany"
+  },
+  "onboarding_title": {
+    "message": "Pierwsze kroki"
+  },
+  "onboarding_new": {
+    "message": "Co nowego"
+  },
+  "onboarding_version": {
+    "message": "Wersja 5"
+  },
+  "onboarding_desc": {
+    "message": "Uruchom SVG Gobbler, klikając ikonę rozszerzenia na pasku narzędzi lub klikając prawym przyciskiem stronę i wybierając pozycję SVG Gobbler z menu."
+  },
+  "onboarding_launch": {
+    "message": "Przetwórz tę stronę"
+  },
+  "onboarding_visit": {
+    "message": "Odwiedź GitHub"
+  },
+  "settings_about": {
+    "message": "Informacje"
+  },
+  "settings_about_desc": {
+    "message": "Trochę historii rozszerzenia SVG Gobbler i informacje, jak je wesprzeć."
+  },
+  "settings_contribute": {
+    "message": "Współtwórz"
+  },
+  "settings_contribute_desc": {
+    "message": "Rozszerzenie SVG Gobbler jest open source i można"
+  },
+  "settings_contribute_desc_2": {
+    "message": "współtworzyć je na GitHubie"
+  },
+  "settings_bug": {
+    "message": "Zgłoś błąd"
+  },
+  "settings_bug_desc": {
+    "message": "Napotkałeś błąd lub masz propozycję nowej funkcji?"
+  },
+  "settings_open_issue": {
+    "message": "Utwórz zgłoszenie na GitHubie"
+  },
+  "settings_disclaimer": {
+    "message": "Zastrzeżenie"
+  },
+  "settings_disclaimer_desc": {
+    "message": "To rozszerzenie przeglądarki typu open source zostało stworzone i jest przeznaczone do ułatwienia pobierania ikon SVG ze stron internetowych do użytku osobistego, edukacyjnego lub zgodnego z prawem użytku zawodowego. Od użytkowników oczekuje się poszanowania praw własności intelektualnej oraz niewykorzystywania tego narzędzia do naruszania praw autorskich ani do celów komercyjnych bez odpowiedniej zgody."
+  },
+  "settings_default_svgo": {
+    "message": "Domyślna konfiguracja SVGO"
+  },
+  "settings_default_svgo_desc": {
+    "message": "Domyślna konfiguracja wtyczek SVGO, która będzie używana podczas uruchamiania SVG Gobbler."
+  },
+  "settings_export": {
+    "message": "Eksport"
+  },
+  "settings_export_desc": {
+    "message": "Ustawienia konfiguracji panelu eksportu."
+  },
+  "settings_general": {
+    "message": "Ogólne"
+  },
+  "settings_general_desc": {
+    "message": "Dostosuj działanie SVG Gobbler w swojej przeglądarce. Te ustawienia dotyczą tylko tego profilu przeglądarki."
+  },
+  "settings_kbd": {
+    "message": "Skrót klawiszowy"
+  },
+  "settings_kbd_desc": {
+    "message": "Obecny skrót do uruchamiania SVG Gobbler to"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Aby edytować lub usunąć ten skrót"
+  },
+  "settings_kbd_desc_3": {
+    "message": "odwiedź stronę skrótów rozszerzeń"
+  },
+  "settings_settings": {
+    "message": "Ustawienia"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Kolor obszaru roboczego"
+  },
+  "topbar_canvas": {
+    "message": "Zmień kolor obszaru roboczego"
+  },
+  "topbar_upload": {
+    "message": "Prześlij"
+  },
+  "topbar_size": {
+    "message": "Rozmiar"
+  },
+  "topbar_sort_none": {
+    "message": "Brak"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Rozmiar pliku: od najmniejszego"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Rozmiar pliku: od największego"
+  },
+  "topbar_sort": {
+    "message": "Sortuj"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Ostatnia edycja: najnowsze"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Ostatnia edycja: najstarsze"
+  },
+  "topbar_color_tooltip": {
+    "message": "Tryb kolorów"
+  },
+  "topbar_color": {
+    "message": "Przełącz tryb kolorów"
+  },
+  "topbar_view": {
+    "message": "Widok"
+  },
+  "topbar_hide_cors": {
+    "message": "Ukryj objęte ograniczeniami CORS"
+  },
+  "topbar_collection": {
+    "message": "Kolekcja"
+  },
+  "sidebar_create_new": {
+    "message": "Utwórz nową kolekcję"
+  },
+  "sidebar_name": {
+    "message": "Nazwa"
+  },
+  "sidebar_upload_files": {
+    "message": "Prześlij pliki"
+  },
+  "sidebar_drag_files": {
+    "message": "lub przeciągnij i upuść"
+  },
+  "sidebar_file_limit": {
+    "message": "Pliki SVG do 10 MB"
+  },
+  "sidebar_item": {
+    "message": "element"
+  },
+  "sidebar_uploaded": {
+    "message": "przesłano"
+  },
+  "sidebar_create_collection": {
+    "message": "Utwórz kolekcję"
+  },
+  "sidebar_cancel": {
+    "message": "Anuluj"
+  },
+  "sidebar_close": {
+    "message": "Zamknij panel boczny"
+  },
+  "sidebar_reset": {
+    "message": "Zresetuj środowisko"
+  },
+  "sidebar_review": {
+    "message": "Wystaw opinię"
+  },
+  "sidebar_support": {
+    "message": "Wesprzyj SVG Gobbler"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler jest darmowy"
+  },
+  "sidebar_open": {
+    "message": "open source"
+  },
+  "sidebar_support_2": {
+    "message": "i działa wyłącznie na pozytywnej energii. Jeśli masz problem lub brakuje Ci jakiejś funkcji, utwórz zgłoszenie lub napisz na ross@rossmoody.com, abyśmy mogli to naprawić, zanim wystawisz negatywną opinię."
+  },
+  "sidebar_support_3": {
+    "message": "Jeśli lubisz SVG Gobbler, rozważ wystawienie opinii, aby pomóc innym go odkryć."
+  },
+  "sidebar_support_submit": {
+    "message": "Wystaw opinię"
+  },
+  "sidebar_new_collection": {
+    "message": "Nowa kolekcja"
+  },
+  "sidebar_settings": {
+    "message": "Ustawienia"
+  },
+  "export_apply": {
+    "message": "Zastosuj"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Oczyść atrybuty"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Usuwa zbędne białe znaki z wartości atrybutów. Nie zmienia kluczy atrybutów ani ich nie usuwa, jeśli wartość po optymalizacji stanie się pusta."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "Oczyść enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Usuwa atrybut enable-background, chyba że jest używany w elemencie filter"
+  },
+  "svgo_cleanupIDs": {
+    "message": "Oczyść identyfikatory"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Usuwa nieużywane identyfikatory i skraca identyfikatory, do których odwołują się inne elementy."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Oczyść wartości liczbowe"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Zaokrągla wartości liczbowe i usuwa jednostkę, gdy jest to 'px', ponieważ jest ona domyślna."
+  },
+  "svgo_collapsGroups": {
+    "message": "Zwiń grupy"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Znajduje grupy, które w praktyce nic nie robią, i spłaszcza je, zachowując ich zawartość."
+  },
+  "svgo_convertColors": {
+    "message": "Konwertuj kolory"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Konwertuje odwołania do kolorów na najkrótszy odpowiednik."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Konwertuj elipsę na okrąg"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Konwertuje elipsy o równych promieniach na okręgi."
+  },
+  "svgo_convertPathData": {
+    "message": "Konwertuj dane ścieżek"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Optymalizuje polecenia ścieżek w elementach <path>, <glyph> i <missing-glyph>. Polecenia ścieżek to składnia używana w atrybucie d, gdzie każdy znak oznacza instrukcję rysowania ścieżek."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Konwertuj kształt na ścieżkę"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Konwertuje podstawowe kształty na elementy <path>."
+  },
+  "svgo_convertTransform": {
+    "message": "Konwertuj transformacje"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Łączy wiele transformacji w jedną i konwertuje macierze na krótkie aliasy"
+  },
+  "svgo_inlineStyles": {
+    "message": "Osadź style w elementach"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Scala style z elementów <style> z atrybutem style pasujących elementów"
+  },
+  "svgo_mergePaths": {
+    "message": "Scal ścieżki"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Scala wiele ścieżek w jedną lub w element <g>, jeśli mają te same atrybuty"
+  },
+  "svgo_mergeStyles": {
+    "message": "Scal style"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Scala wiele elementów style w jeden"
+  },
+  "svgo_minifyStyles": {
+    "message": "Minifikuj style"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "Minifikuje elementy <style> za pomocą CSSO"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Przenieś atrybuty elementów do grupy"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Przenosi atrybuty elementów do otaczającej je grupy"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Przenieś atrybuty grupy do elementów"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Przenosi niektóre atrybuty grupy do zawartych w niej elementów"
+  },
+  "svgo_removeComments": {
+    "message": "Usuń komentarze"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Usuwa komentarze XML z dokumentu. Komentarze XML to treść między składnią '<!--' i '-->' i nie wpływają na renderowanie"
+  },
+  "svgo_removeDesc": {
+    "message": "Usuń opis"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Usuwa element <desc> z dokumentu, jeśli jest pusty lub wydaje się zawierać tylko informacje o edytorze"
+  },
+  "svgo_removeDoctype": {
+    "message": "Usuń doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Usuwa definicję typu dokumentu, znaną także jako DOCTYPE, z pliku SVG"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Usuń dane przestrzeni nazw edytorów"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Usuwa wszystkie przestrzenie nazw XML, elementy i atrybuty powiązane z popularnymi edytorami grafiki wektorowej"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Usuń puste atrybuty"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Usuwa atrybuty z pustymi wartościami"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Usuń puste kontenery"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Usuwa z dokumentu elementy kontenerowe, które nie mają elementów podrzędnych ani istotnych atrybutów"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Usuń pusty tekst"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Usuwa elementy tekstowe, które nie mają istotnych atrybutów"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Usuń ukryte elementy"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Usuwa z dokumentu ukryte lub niewidoczne elementy. Mogą to być elementy o zerowej szerokości i wysokości lub elementy ukryte za pomocą CSS"
+  },
+  "svgo_removeMetadata": {
+    "message": "Usuń metadane"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Usuwa element <metadata> z dokumentu. Metadane nie wpływają na renderowanie. Z punktu widzenia optymalizacji zawsze można je bezpiecznie usunąć"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Usuń niedziedziczone atrybuty grup"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Usuwa niedziedziczone atrybuty prezentacyjne grup z elementów podrzędnych"
+  },
+  "svgo_removeTitle": {
+    "message": "Usuń tytuł"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Usuwa element <title> z dokumentu."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Usuń nieznane i domyślne"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Usuwa nieznane elementy i atrybuty, a także atrybuty ustawione na wartość domyślną"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Usuń nieużywane przestrzenie nazw"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Usuwa nieużywane deklaracje przestrzeni nazw z dokumentu"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Usuń zbędne defs"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Usuwa elementy podrzędne elementu <defs>, które nie mają identyfikatora, do którego można się odwołać."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Usuń zbędne stroke i fill"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Usuwa zbędne atrybuty stroke i fill"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "Usuń instrukcje XML"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Usuwa instrukcje przetwarzania XML"
+  },
+  "svgo_sortAttrs": {
+    "message": "Sortuj atrybuty"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Sortuje atrybuty we wszystkich elementach dokumentu. Nie zmniejsza to rozmiaru SVG, ale poprawia czytelność i może poprawić działanie algorytmów kompresji"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Sortuj elementy podrzędne defs"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Sortuje wszystkie elementy podrzędne w elemencie '<defs>'. Nie zmniejsza to rozmiaru SVG, ale może poprawić działanie algorytmów kompresji"
+  },
+  "svgo_removeViewBox": {
+    "message": "Usuń viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Usuwa atrybut viewBox, gdy wysokość i szerokość są identyczne"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Oczyść listy wartości"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Zaokrągla wartości liczbowe w atrybutach, takich jak viewBox, enable-background i points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Konwertuj gradienty jednopunktowe"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Konwertuje węzły <linearGradient> i <radialGradient>, które w praktyce są jednolitym kolorem, na ten kolor"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Konwertuj style na atrybuty"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Konwertuje właściwości prezentacyjne w stylach elementów na równoważne atrybuty XML"
+  },
+  "svgo_prefixIds": {
+    "message": "Dodaj prefiks do identyfikatorów"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Dodaje do identyfikatorów elementów i nazw klas prefiks na podstawie podanej nazwy pliku. Domyślnie 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Usuń wymiary"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Usuwa atrybuty width i height z najwyższego elementu <svg>, jeśli są określone, i zastępuje je atrybutem viewBox, jeśli go brakuje"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Usuń ścieżki poza obszarem roboczym"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Usuwa elementy <path>, które są rysowane poza viewBox"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Usuń obrazy rastrowe"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Usuwa osadzone obrazy JPEG, PNG i GIF z dokumentu"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Usuń elementy script"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Usuwa elementy <script> z dokumentu"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Usuń elementy style"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Usuwa elementy <style> z dokumentu"
+  },
+  "svgo_removeXMLNS": {
+    "message": "Usuń XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Usuwa atrybut xmlns z najwyższego elementu <svg> w dokumencie"
+  },
+  "svgo_reusePaths": {
+    "message": "Użyj ponownie ścieżek"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Tworzy definicję dla podobnych ścieżek i zamienia elementy <path> na elementy <use>, które odwołują się do jednej definicji <path>"
+  },
+  "zoom_in": {
+    "message": "Powiększ"
+  },
+  "zoom_out": {
+    "message": "Pomniejsz"
+  },
+  "name": {
+    "message": "Nazwa"
+  },
+  "export_prefix_names": {
+    "message": "Prefiks nazw plików"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Zastąp powiązane nazwy ikon numerowanym prefiksem"
+  },
+  "settings_merge_label": {
+    "message": "Scalaj kolekcje z tym samym źródłowym adresem URL"
+  },
+  "settings_merge_tooltip": {
+    "message": "Automatycznie scalaj kolekcje z identycznymi plikami SVG, które mają ten sam źródłowy adres URL"
+  },
+  "settings_importing": {
+    "message": "Importowanie"
+  },
+  "settings_importing_desc": {
+    "message": "Domyślne ustawienia konfiguracji importowania kolekcji."
+  },
+  "settings_collections_title": {
+    "message": "Kolekcje"
+  },
+  "settings_collections_desc": {
+    "message": "Ustawienia i opcje konfiguracji danych oraz historii kolekcji"
+  },
+  "settings_reset_title": {
+    "message": "Zresetuj SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "Usuwa wszystkie kolekcje i dane związane z SVG Gobbler z pamięci lokalnej. Spowoduje to przywrócenie SVG Gobbler do stanu początkowego"
+  },
+  "settings_reset_action": {
+    "message": "Zresetuj SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "Eksportuj dane jako JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "Eksportuj wszystkie kolekcje i dane związane z SVG Gobbler jako plik JSON."
+  },
+  "settings_export_all_svg_title": {
+    "message": "Eksportuj pliki SVG jako zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Pobierz wszystkie dane jako SVG ze wszystkich kolekcji w pliku zip."
+  },
+  "settings_export_all_svg_button": {
+    "message": "Eksportuj pliki SVG"
+  },
+  "onboarding_card_color": {
+    "message": "Słabo widzisz białe pliki SVG? Zmień kolor obszaru roboczego 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Czy wiesz, że możesz tu wklejać pliki SVG?"
+  },
+  "paste_cue_desc": {
+    "message": "Szybko dodawaj pliki SVG do dowolnej kolekcji, wklejając je bezpośrednio do widoku kolekcji."
+  },
+  "paste_cue_action": {
+    "message": "Gotowe"
+  },
+  "view_always_show_size": {
+    "message": "Pokaż rozmiary plików SVG"
+  },
+  "download_all": {
+    "message": "Pobierz wszystko"
+  },
+  "selected": {
+    "message": "zaznaczono"
+  },
+  "export_download_sprite": {
+    "message": "Pobierz"
+  },
+  "export_sprite_prefix": {
+    "message": "Prefiks identyfikatorów"
+  },
+  "export_sprite_suffix": {
+    "message": "Sufiks identyfikatorów"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Dodaj prefiks do identyfikatora każdej ikony"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Dodaj sufiks do identyfikatora każdej ikony"
+  },
+  "view_show_name": {
+    "message": "Pokaż nazwy plików SVG"
+  },
+  "view_show_feature_notice": {
+    "message": "Nowe widoki!"
+  },
+  "sidebar_feedback": {
+    "message": "Wyślij opinię"
+  },
+  "feedback_email": {
+    "message": "E-mail"
+  },
+  "feedback_email_optional": {
+    "message": "(opcjonalnie)"
+  },
+  "feedback_feedback": {
+    "message": "Opinia"
+  },
+  "feedback_email_optional_description": {
+    "message": "Jeśli chcesz otrzymać odpowiedź od twórcy i podziękowanie za opinię"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Alfabetycznie: od A do Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Alfabetycznie: od Z do A"
+  },
+  "settings_sort_collections_label": {
+    "message": "Sortuj kolekcje alfabetycznie"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Automatycznie sortuj kolekcje na panelu bocznym alfabetycznie przy każdym uruchomieniu SVG Gobbler"
+  },
+  "settings_export_title": {
+    "message": "Eksport"
+  },
+  "settings_export__desc": {
+    "message": "Zarządzaj danymi i eksportuj je w różnych formatach bezpośrednio z SVG Gobbler."
+  },
+  "edit_apply": {
+    "message": "Zastosuj"
+  },
+  "edit_applied": {
+    "message": "Zastosowano"
+  },
+  "edit_properties": {
+    "message": "Właściwości"
+  },
+  "edit_custom_name": {
+    "message": "Nazwa właściwości niestandardowej"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "Nazwa właściwości do zastosowania w elemencie SVG"
+  },
+  "edit_custom_value": {
+    "message": "Wartość właściwości niestandardowej"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "Wartość właściwości do zastosowania w elemencie SVG"
+  },
+  "edit_reset": {
+    "message": "Resetuj"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Klasa"
+  },
+  "edit_style": {
+    "message": "Styl"
+  },
+  "edit_height": {
+    "message": "Wysokość"
+  },
+  "edit_width": {
+    "message": "Szerokość"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Wypełnienie"
+  },
+  "edit_id_tooltip": {
+    "message": "Ciąg znaków do zastosowania we właściwości id zaznaczonych plików SVG. Zastąpi istniejący id"
+  },
+  "edit_class_tooltip": {
+    "message": "Ciąg znaków do zastosowania we właściwości class zaznaczonych plików SVG. Zastąpi istniejący class"
+  },
+  "edit_style_tooltip": {
+    "message": "Ciąg znaków do zastosowania we właściwości style zaznaczonych plików SVG. Zastąpi istniejący style"
+  },
+  "edit_height_tooltip": {
+    "message": "Ciąg znaków do zastosowania we właściwości height zaznaczonych plików SVG. Zastąpi istniejący height"
+  },
+  "edit_width_tooltip": {
+    "message": "Ciąg znaków do zastosowania we właściwości width zaznaczonych plików SVG. Zastąpi istniejący width"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "Ciąg znaków do zastosowania we właściwości viewBox zaznaczonych plików SVG. Zastąpi istniejący viewBox"
+  },
+  "edit_fill_tooltip": {
+    "message": "Ciąg znaków do zastosowania we właściwości fill zaznaczonych plików SVG. Zastąpi istniejący fill"
+  },
+  "drop_files": {
+    "message": "Upuść pliki"
+  },
+  "to_upload": {
+    "message": "aby przesłać"
+  },
+  "launch_gobbler": {
+    "message": "Uruchamianie SVG Gobbler"
+  },
+  "launch_gobbler_desc": {
+    "message": "Ustawienia sposobu uruchamiania rozszerzenia"
+  },
+  "context_title": {
+    "message": "Pokaż SVG Gobbler w menu kontekstowym"
+  },
+  "context_desc": {
+    "message": "Pokaż opcję uruchomienia rozszerzenia w menu kontekstowym po kliknięciu prawym przyciskiem na stronie"
+  },
+  "storage_warning_title": {
+    "message": "Pamięć prawie pełna"
+  },
+  "storage_warning_desc": {
+    "message": "Usuń kolekcje, aby uniknąć błędów."
+  },
+  "storage_error_title": {
+    "message": "Nie udało się zapisać zmian"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler nie mógł zapisać danych w pamięci przeglądarki. Twoja ostatnia zmiana może zostać utracona po ponownym załadowaniu strony."
+  }
+}

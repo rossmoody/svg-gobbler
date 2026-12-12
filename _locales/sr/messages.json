@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Прикажи дијалог за потврду пре брисања колекције"
+  },
+  "confirm_delete": {
+    "message": "Потврди брисање колекције"
+  },
+  "copy_base64_uri": {
+    "message": "Копирај base64 URI"
+  },
+  "copy_uri": {
+    "message": "Копирај data URI"
+  },
+  "you_sure": {
+    "message": "Да ли сте сигурни да желите да уклоните"
+  },
+  "undone": {
+    "message": "Ова радња се не може опозвати."
+  },
+  "remove": {
+    "message": "Уклони"
+  },
+  "cancel": {
+    "message": "Откажи"
+  },
+  "optimize": {
+    "message": "Оптимизуј"
+  },
+  "optimized": {
+    "message": "Оптимизовано"
+  },
+  "empty_title": {
+    "message": "Нису пронађени SVG-ови"
+  },
+  "empty_desc": {
+    "message": "Изаберите или превуците SVG-ове у ову област да бисте их отпремили у ову колекцију"
+  },
+  "empty_action": {
+    "message": "Отпреми SVG-ове"
+  },
+  "error_title": {
+    "message": "Упс! Дошло је до грешке"
+  },
+  "error_desc": {
+    "message": "Наведите корисне детаље или URL адресе страница које сте спремни да поделите, на којима је дошло до грешке, како бисмо могли да је исправимо"
+  },
+  "error_action": {
+    "message": "Освежи"
+  },
+  "error_primary_action": {
+    "message": "Пошаљи"
+  },
+  "error_input_label": {
+    "message": "Детаљи грешке"
+  },
+  "feedback_title": {
+    "message": "Укратко, која функција по вашем мишљењу недостаје у SVG Gobbler-у?"
+  },
+  "feedback_placeholder": {
+    "message": "Волео бих да SVG Gobbler може да..."
+  },
+  "feedback_primary_action": {
+    "message": "Пошаљи"
+  },
+  "feedback_secondary_action": {
+    "message": "Откажи"
+  },
+  "no_results_title": {
+    "message": "Нема SVG-ова за приказ"
+  },
+  "no_results_desc": {
+    "message": "Покушајте да промените филтер, претрагу или подешавања приказа да бисте приказали SVG-ове"
+  },
+  "review_title": {
+    "message": "Имате ли тренутак за рецензију?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler је бесплатан и отвореног кода. Помозите другима да га открију са 5 звездица."
+  },
+  "review_primary_action": {
+    "message": "Оцени"
+  },
+  "review_secondary_action": {
+    "message": "Одбаци"
+  },
+  "card_open": {
+    "message": "Отвори"
+  },
+  "card_tooltip_cors": {
+    "message": "Овај SVG је ограничен политиком дељења ресурса између порекла (CORS) и не може се уређивати нити извозити директно из SVG Gobbler-а"
+  },
+  "card_onboarding_context": {
+    "message": "Кликните десним тастером за контекстни мени"
+  },
+  "card_action_copy": {
+    "message": "Копирај оригинал"
+  },
+  "card_action_copy_optimized": {
+    "message": "Копирај оптимизовано"
+  },
+  "card_action_download": {
+    "message": "Преузми оригинал"
+  },
+  "card_action_duplicate": {
+    "message": "Дуплирај"
+  },
+  "card_action_delete": {
+    "message": "Избриши"
+  },
+  "card_action_original": {
+    "message": "Оригинал"
+  },
+  "card_action_optimized": {
+    "message": "Оптимизовано"
+  },
+  "export_size": {
+    "message": "Величина"
+  },
+  "export_quality": {
+    "message": "Квалитет"
+  },
+  "export_optimize_exports": {
+    "message": "Оптимизуј извоз"
+  },
+  "export_pretty": {
+    "message": "Форматиран излаз"
+  },
+  "export_floating": {
+    "message": "Прецизност децималних бројева"
+  },
+  "export_filename": {
+    "message": "Назив датотеке"
+  },
+  "export_filetype": {
+    "message": "Тип датотеке"
+  },
+  "export_export_filename": {
+    "message": "Назив zip датотеке"
+  },
+  "export_filename_prefix": {
+    "message": "Префикс датотеке"
+  },
+  "export_prefix_tooltip": {
+    "message": "Префикс који ће бити додат на почетак назива сваке датотеке."
+  },
+  "export_copy_clipboard": {
+    "message": "Копирај у привремену меморију"
+  },
+  "export_copied": {
+    "message": "Копирано"
+  },
+  "export_download": {
+    "message": "Преузми"
+  },
+  "export_files": {
+    "message": "датотека"
+  },
+  "export_export": {
+    "message": "Извези"
+  },
+  "export_settings": {
+    "message": "Подешавања"
+  },
+  "main_copy": {
+    "message": "Копирај"
+  },
+  "main_copy_collection": {
+    "message": "Копирај ставке у колекцију"
+  },
+  "main_name": {
+    "message": "Назив"
+  },
+  "main_submit": {
+    "message": "Пошаљи"
+  },
+  "main_cancel": {
+    "message": "Откажи"
+  },
+  "main_delete": {
+    "message": "Избриши"
+  },
+  "main_move": {
+    "message": "Премести"
+  },
+  "main_move_collection": {
+    "message": "Премести ставке у колекцију"
+  },
+  "main_showing": {
+    "message": "Приказано"
+  },
+  "main_of": {
+    "message": "од"
+  },
+  "main_results": {
+    "message": "резултата"
+  },
+  "main_select": {
+    "message": "Изабери"
+  },
+  "main_all": {
+    "message": "све"
+  },
+  "main_none": {
+    "message": "ништа"
+  },
+  "main_load_more": {
+    "message": "Учитај још"
+  },
+  "upload_upload": {
+    "message": "Отпреми"
+  },
+  "upload_file": {
+    "message": "Датотека"
+  },
+  "upload_clipboard": {
+    "message": "Привремена меморија"
+  },
+  "upload_upload_files": {
+    "message": "Отпреми датотеке"
+  },
+  "upload_drag_files": {
+    "message": "или превуците и отпустите"
+  },
+  "upload_file_limit": {
+    "message": "SVG датотеке до 10 MB"
+  },
+  "upload_item": {
+    "message": "ставки"
+  },
+  "upload_uploaded": {
+    "message": "отпремљено"
+  },
+  "upload_error": {
+    "message": "Неважећи SVG, проверите стринг и покушајте поново"
+  },
+  "details_optimize": {
+    "message": "Оптимизуј"
+  },
+  "details_format": {
+    "message": "Форматирај"
+  },
+  "details_live": {
+    "message": "Ово је уређивач уживо, покушајте да промените код"
+  },
+  "details_download": {
+    "message": "Преузми"
+  },
+  "details_settings": {
+    "message": "Подешавања"
+  },
+  "details_floating_tooltip": {
+    "message": "Прецизност децималних бројева. Прослеђује се сваком додатку који подржава овај параметар."
+  },
+  "details_plugin": {
+    "message": "Додаци"
+  },
+  "details_set_default": {
+    "message": "Постави као подразумевано"
+  },
+  "details_default": {
+    "message": "Подразумевана подешавања"
+  },
+  "details_svgo_default": {
+    "message": "SVGO подразумевано"
+  },
+  "details_deselect_all": {
+    "message": "Поништи избор свих"
+  },
+  "details_preview": {
+    "message": "Преглед"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Data URI"
+  },
+  "details_svgr": {
+    "message": "SVGR опције"
+  },
+  "details_component_name": {
+    "message": "Назив компоненте"
+  },
+  "details_component_desc": {
+    "message": "Назив извезене компоненте"
+  },
+  "details_dimensions": {
+    "message": "Димензије"
+  },
+  "details_dimensions_desc": {
+    "message": "Задржи атрибуте width и height из корене SVG ознаке"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Проследи forward ref кореној SVG ознаци"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Измени све SVG чворове великим словима и користи посебан шаблон са react-native-svg увозима. Сви неподржани чворови биће уклоњени."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Генериши дефиниције типова за TypeScript"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Обмотај извезену компоненту у React.memo"
+  },
+  "details_background_color": {
+    "message": "Боја позадине"
+  },
+  "details_svgr_error": {
+    "message": "Грешка при креирању SVGR компоненте"
+  },
+  "details_are_you_sure": {
+    "message": "Да ли сте сигурни да желите да изађете? Ваше измене ће бити изгубљене."
+  },
+  "details_edit_svg": {
+    "message": "Уреди SVG"
+  },
+  "details_reset_changes": {
+    "message": "Поништи измене"
+  },
+  "details_save_changes": {
+    "message": "Сачувај измене"
+  },
+  "onboarding_title": {
+    "message": "Први кораци"
+  },
+  "onboarding_new": {
+    "message": "Шта је ново"
+  },
+  "onboarding_version": {
+    "message": "Верзија 5"
+  },
+  "onboarding_desc": {
+    "message": "Покрените SVG Gobbler кликом на икону проширења на траци са алаткама или десним кликом на страницу и избором ставке менија SVG Gobbler."
+  },
+  "onboarding_launch": {
+    "message": "Прогутај ову страницу"
+  },
+  "onboarding_visit": {
+    "message": "Посети GitHub"
+  },
+  "settings_about": {
+    "message": "О проширењу"
+  },
+  "settings_about_desc": {
+    "message": "Мало историје проширења SVG Gobbler и како да га подржите."
+  },
+  "settings_contribute": {
+    "message": "Допринесите"
+  },
+  "settings_contribute_desc": {
+    "message": "Проширење SVG Gobbler је отвореног кода и доступно за"
+  },
+  "settings_contribute_desc_2": {
+    "message": "доприносе на GitHub-у"
+  },
+  "settings_bug": {
+    "message": "Пријави грешку"
+  },
+  "settings_bug_desc": {
+    "message": "Наишли сте на грешку или имате захтев за нову функцију?"
+  },
+  "settings_open_issue": {
+    "message": "Отворите issue на GitHub-у"
+  },
+  "settings_disclaimer": {
+    "message": "Одрицање одговорности"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Ово проширење прегледача отвореног кода направљено је с циљем да олакша преузимање SVG икона са веб-сајтова за личну, образовну или легитимну професионалну употребу. Од корисника се очекује да поштују права интелектуалне својине и да овај алат не користе за кршење ауторских права нити у комерцијалне сврхе без одговарајућег овлашћења."
+  },
+  "settings_default_svgo": {
+    "message": "Подразумевана SVGO конфигурација"
+  },
+  "settings_default_svgo_desc": {
+    "message": "Подразумевана конфигурација SVGO додатака која ће се користити при покретању SVG Gobbler-а."
+  },
+  "settings_export": {
+    "message": "Извоз"
+  },
+  "settings_export_desc": {
+    "message": "Подешавања конфигурације за панел за извоз."
+  },
+  "settings_general": {
+    "message": "Опште"
+  },
+  "settings_general_desc": {
+    "message": "Прилагодите како SVG Gobbler ради у вашем прегледачу. Ова подешавања важе само за овај профил прегледача."
+  },
+  "settings_kbd": {
+    "message": "Пречица на тастатури"
+  },
+  "settings_kbd_desc": {
+    "message": "Тренутна пречица за покретање SVG Gobbler-а је"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Да бисте изменили или уклонили ову пречицу"
+  },
+  "settings_kbd_desc_3": {
+    "message": "посетите страницу са пречицама за проширења"
+  },
+  "settings_settings": {
+    "message": "Подешавања"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Боја платна"
+  },
+  "topbar_canvas": {
+    "message": "Промени боју платна"
+  },
+  "topbar_upload": {
+    "message": "Отпреми"
+  },
+  "topbar_size": {
+    "message": "Величина"
+  },
+  "topbar_sort_none": {
+    "message": "Без"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Величина датотеке: од најмање до највеће"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Величина датотеке: од највеће до најмање"
+  },
+  "topbar_sort": {
+    "message": "Сортирај"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Последња измена: најновије"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Последња измена: најстарије"
+  },
+  "topbar_color_tooltip": {
+    "message": "Режим боја"
+  },
+  "topbar_color": {
+    "message": "Промени режим боја"
+  },
+  "topbar_view": {
+    "message": "Приказ"
+  },
+  "topbar_hide_cors": {
+    "message": "Сакриј ограничене CORS-ом"
+  },
+  "topbar_collection": {
+    "message": "Колекција"
+  },
+  "sidebar_create_new": {
+    "message": "Направи нову колекцију"
+  },
+  "sidebar_name": {
+    "message": "Назив"
+  },
+  "sidebar_upload_files": {
+    "message": "Отпреми датотеке"
+  },
+  "sidebar_drag_files": {
+    "message": "или превуците и отпустите"
+  },
+  "sidebar_file_limit": {
+    "message": "SVG датотеке до 10 MB"
+  },
+  "sidebar_item": {
+    "message": "ставки"
+  },
+  "sidebar_uploaded": {
+    "message": "отпремљено"
+  },
+  "sidebar_create_collection": {
+    "message": "Направи колекцију"
+  },
+  "sidebar_cancel": {
+    "message": "Откажи"
+  },
+  "sidebar_close": {
+    "message": "Затвори бочну траку"
+  },
+  "sidebar_reset": {
+    "message": "Ресетуј окружење"
+  },
+  "sidebar_review": {
+    "message": "Оставите рецензију"
+  },
+  "sidebar_support": {
+    "message": "Подржите SVG Gobbler"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler је бесплатан,"
+  },
+  "sidebar_open": {
+    "message": "отвореног кода"
+  },
+  "sidebar_support_2": {
+    "message": "и ради искључиво на позитивној енергији. Ако имате проблем или вам недостаје нека функција, отворите issue или пишите на ross@rossmoody.com како би било исправљено пре него што оставите лошу рецензију."
+  },
+  "sidebar_support_3": {
+    "message": "Ако уживате у SVG Gobbler-у, размислите о остављању рецензије како бисте помогли другима да га открију."
+  },
+  "sidebar_support_submit": {
+    "message": "Пошаљи рецензију"
+  },
+  "sidebar_new_collection": {
+    "message": "Нова колекција"
+  },
+  "sidebar_settings": {
+    "message": "Подешавања"
+  },
+  "export_apply": {
+    "message": "Примени"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Очисти атрибуте"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Уклања сувишне размаке из вредности атрибута. Кључеви атрибута се не мењају нити уклањају ако вредност постане празна након оптимизације."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "Очисти enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Уклања атрибут enable-background, осим ако се користи у елементу filter"
+  },
+  "svgo_cleanupIDs": {
+    "message": "Очисти ID-ове"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Уклања некоришћене ID-ове и скраћује ID-ове на које упућују други елементи."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Очисти бројчане вредности"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Заокружује бројчане вредности и уклања јединицу када је 'px', јер је она подразумевана."
+  },
+  "svgo_collapsGroups": {
+    "message": "Сажми групе"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Проналази групе које у ствари ништа не раде и поравнава их, чувајући садржај група."
+  },
+  "svgo_convertColors": {
+    "message": "Конвертуј боје"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Конвертује референце на боје у најкраћи еквивалент."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Конвертуј елипсу у круг"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Конвертује елипсе са једнаким полупречницима у кругове."
+  },
+  "svgo_convertPathData": {
+    "message": "Конвертуј податке путања"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Оптимизује команде путања у елементима <path>, <glyph> и <missing-glyph>. Команде путања су синтакса која се користи у атрибуту d, а сваки знак представља инструкцију за цртање путања."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Конвертуј облик у путању"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Конвертује основне облике у елементе <path>."
+  },
+  "svgo_convertTransform": {
+    "message": "Конвертуј трансформације"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Спаја више трансформација у једну и конвертује матрице у кратке алијасе"
+  },
+  "svgo_inlineStyles": {
+    "message": "Уметни стилове"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Премешта стилове из елемената <style> у атрибут style одговарајућих елемената"
+  },
+  "svgo_mergePaths": {
+    "message": "Споји путање"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Спаја више путања у једну или у елемент <g> ако имају исте атрибуте"
+  },
+  "svgo_mergeStyles": {
+    "message": "Споји стилове"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Спаја више style елемената у један"
+  },
+  "svgo_minifyStyles": {
+    "message": "Минификуј стилове"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "Минификује елементе <style> помоћу CSSO"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Премести атрибуте елемената у групу"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Премешта атрибуте елемената у групу која их обухвата"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Премести атрибуте групе у елементе"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Премешта неке атрибуте групе у садржане елементе"
+  },
+  "svgo_removeComments": {
+    "message": "Уклони коментаре"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Уклања XML коментаре из документа. XML коментари су садржај између '<!--' и '-->' и не утичу на приказ"
+  },
+  "svgo_removeDesc": {
+    "message": "Уклони опис"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Уклања елемент <desc> из документа ако је празан или изгледа да садржи само навод о уређивачу"
+  },
+  "svgo_removeDoctype": {
+    "message": "Уклони doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Уклања дефиницију типа документа, познату и као DOCTYPE, из SVG-а"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Уклони податке именских простора уређивача"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Уклања све XML именске просторе, елементе и атрибуте повезане са популарним софтвером за векторску графику"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Уклони празне атрибуте"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Уклања атрибуте са празним вредностима"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Уклони празне контејнере"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Уклања елементе контејнера у документу који немају потомке нити значајне атрибуте"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Уклони празан текст"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Уклања текстуалне елементе који немају значајне атрибуте"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Уклони скривене елементе"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Уклања скривене или невидљиве елементе из документа. То могу бити елементи са дефинисаном ширином и висином 0 или елементи који су само скривени помоћу CSS-а"
+  },
+  "svgo_removeMetadata": {
+    "message": "Уклони метаподатке"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Уклања елемент <metadata> из документа. Метаподаци не утичу на приказ, па се са становишта оптимизације увек могу безбедно уклонити"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Уклони ненаследне атрибуте група"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Уклања ненаследне презентационе атрибуте група из потомака"
+  },
+  "svgo_removeTitle": {
+    "message": "Уклони наслов"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Уклања елемент <title> из документа."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Уклони непознато и подразумевано"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Уклања непознате елементе и атрибуте, као и атрибуте постављене на подразумевану вредност"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Уклони некоришћене именске просторе"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Уклања некоришћене декларације именских простора из документа"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Уклони непотребне defs"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Уклања потомке елемента <defs> који немају ID на који се може упутити."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Уклони непотребне stroke и fill"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Уклања непотребне атрибуте stroke и fill"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "Уклони XML инструкције"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Уклања XML инструкције за обраду"
+  },
+  "svgo_sortAttrs": {
+    "message": "Сортирај атрибуте"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Сортира атрибуте у свим елементима документа. Ово не смањује величину SVG-а, али побољшава читљивост и може побољшати рад алгоритама за компресију"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Сортирај потомке defs"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Сортира све потомке у елементу '<defs>'. Ово не смањује величину SVG-а, али може побољшати рад алгоритама за компресију"
+  },
+  "svgo_removeViewBox": {
+    "message": "Уклони viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Уклања атрибут viewBox када су висина и ширина идентичне"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Очисти листе вредности"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Заокружује бројчане вредности у атрибутима као што су viewBox, enable-background и points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Конвертуј градијенте са једном тачком"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Конвертује чворове <linearGradient> и <radialGradient> који су у ствари једнобојни у ту боју"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Конвертуј стил у атрибуте"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Конвертује презентационе атрибуте у стиловима елемената у еквивалентне XML атрибуте"
+  },
+  "svgo_prefixIds": {
+    "message": "Префикси за ID-ове"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Додаје назив датотеке као префикс ID-овима елемената и називима класа. Подразумевано 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Уклони димензије"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Уклања атрибуте width и height из највишег елемента <svg> ако су наведени и замењује их атрибутом viewBox ако недостаје"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Уклони путање ван платна"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Уклања елементе <path> који су исцртани ван viewBox-а"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Уклони растерске слике"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Уклања уметнуте JPEG, PNG и GIF слике из документа"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Уклони script елементе"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Уклања елементе <script> из документа"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Уклони style елементе"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Уклања елементе <style> из документа"
+  },
+  "svgo_removeXMLNS": {
+    "message": "Уклони XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Уклања атрибут xmlns из највишег елемента <svg> у документу"
+  },
+  "svgo_reusePaths": {
+    "message": "Поново користи путање"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Креира дефиницију за сличне путање и замењује елементе <path> елементима <use> који упућују на једну дефиницију <path>"
+  },
+  "zoom_in": {
+    "message": "Увећај"
+  },
+  "zoom_out": {
+    "message": "Умањи"
+  },
+  "name": {
+    "message": "Назив"
+  },
+  "export_prefix_names": {
+    "message": "Префикси назива датотека"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Замени називе икона нумерисаним префиксом"
+  },
+  "settings_merge_label": {
+    "message": "Споји колекције са истом URL адресом извора"
+  },
+  "settings_merge_tooltip": {
+    "message": "Аутоматски спаја колекције са идентичним SVG-овима које имају исту URL адресу извора"
+  },
+  "settings_importing": {
+    "message": "Увоз"
+  },
+  "settings_importing_desc": {
+    "message": "Подразумевана подешавања за увоз колекција."
+  },
+  "settings_collections_title": {
+    "message": "Колекције"
+  },
+  "settings_collections_desc": {
+    "message": "Подешавања и опције за податке и историју колекција"
+  },
+  "settings_reset_title": {
+    "message": "Ресетуј SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "Обриши све колекције и податке SVG Gobbler-а из локалног складишта. Ово ће вратити SVG Gobbler у почетно стање"
+  },
+  "settings_reset_action": {
+    "message": "Ресетуј SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "Извези податке као JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "Извези све колекције и податке SVG Gobbler-а као JSON датотеку."
+  },
+  "settings_export_all_svg_title": {
+    "message": "Извези SVG-ове као zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Преузми све податке као SVG из свих колекција у zip датотеци."
+  },
+  "settings_export_all_svg_button": {
+    "message": "Извези SVG-ове"
+  },
+  "onboarding_card_color": {
+    "message": "Тешко вам је да видите беле SVG-ове? Промените боју платна 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Да ли сте знали да овде можете да налепите SVG-ове?"
+  },
+  "paste_cue_desc": {
+    "message": "Брзо додајте SVG-ове у било коју колекцију тако што ћете их налепити директно у приказ колекције."
+  },
+  "paste_cue_action": {
+    "message": "Готово"
+  },
+  "view_always_show_size": {
+    "message": "Прикажи величине SVG датотека"
+  },
+  "download_all": {
+    "message": "Преузми све"
+  },
+  "selected": {
+    "message": "изабрано"
+  },
+  "export_download_sprite": {
+    "message": "Преузми"
+  },
+  "export_sprite_prefix": {
+    "message": "Префикси за ID-ове"
+  },
+  "export_sprite_suffix": {
+    "message": "Суфикси за ID-ове"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Додај префикс ID-у сваке иконе"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Додај суфикс ID-у сваке иконе"
+  },
+  "view_show_name": {
+    "message": "Прикажи називе SVG-ова"
+  },
+  "view_show_feature_notice": {
+    "message": "Нови прикази!"
+  },
+  "sidebar_feedback": {
+    "message": "Пошаљи повратне информације"
+  },
+  "feedback_email": {
+    "message": "Имејл"
+  },
+  "feedback_email_optional": {
+    "message": "(опционално)"
+  },
+  "feedback_feedback": {
+    "message": "Повратне информације"
+  },
+  "feedback_email_optional_description": {
+    "message": "Ако желите одговор од програмера и заслуге за повратне информације"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Абецедно: од А до Ш"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Абецедно: од Ш до А"
+  },
+  "settings_sort_collections_label": {
+    "message": "Сортирај колекције абецедно"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Аутоматски сортирај колекције на бочној траци абецедно при сваком покретању SVG Gobbler-а"
+  },
+  "settings_export_title": {
+    "message": "Извоз"
+  },
+  "settings_export__desc": {
+    "message": "Управљајте подацима и извозите их у различитим форматима из SVG Gobbler-а."
+  },
+  "edit_apply": {
+    "message": "Примени"
+  },
+  "edit_applied": {
+    "message": "Примењено"
+  },
+  "edit_properties": {
+    "message": "Својства"
+  },
+  "edit_custom_name": {
+    "message": "Назив прилагођеног својства"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "Назив својства које ће се применити на SVG елемент"
+  },
+  "edit_custom_value": {
+    "message": "Вредност прилагођеног својства"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "Вредност својства која ће се применити на SVG елемент"
+  },
+  "edit_reset": {
+    "message": "Ресетуј"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Класа"
+  },
+  "edit_style": {
+    "message": "Стил"
+  },
+  "edit_height": {
+    "message": "Висина"
+  },
+  "edit_width": {
+    "message": "Ширина"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Испуна"
+  },
+  "edit_id_tooltip": {
+    "message": "Стринг који ће се применити на својство id изабраних SVG-ова. Замениће постојећи id"
+  },
+  "edit_class_tooltip": {
+    "message": "Стринг који ће се применити на својство class изабраних SVG-ова. Замениће постојећи class"
+  },
+  "edit_style_tooltip": {
+    "message": "Стринг који ће се применити на својство style изабраних SVG-ова. Замениће постојећи style"
+  },
+  "edit_height_tooltip": {
+    "message": "Стринг који ће се применити на својство height изабраних SVG-ова. Замениће постојећи height"
+  },
+  "edit_width_tooltip": {
+    "message": "Стринг који ће се применити на својство width изабраних SVG-ова. Замениће постојећи width"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "Стринг који ће се применити на својство viewBox изабраних SVG-ова. Замениће постојећи viewBox"
+  },
+  "edit_fill_tooltip": {
+    "message": "Стринг који ће се применити на својство fill изабраних SVG-ова. Замениће постојећи fill"
+  },
+  "drop_files": {
+    "message": "Отпустите датотеке"
+  },
+  "to_upload": {
+    "message": "да бисте их отпремили"
+  },
+  "launch_gobbler": {
+    "message": "Покретање SVG Gobbler-а"
+  },
+  "launch_gobbler_desc": {
+    "message": "Подешавања за начин покретања проширења"
+  },
+  "context_title": {
+    "message": "Прикажи SVG Gobbler у контекстном менију"
+  },
+  "context_desc": {
+    "message": "Прикажи опцију за покретање проширења у контекстном менију при десном клику на страницу"
+  },
+  "storage_warning_title": {
+    "message": "Складиште је скоро пуно"
+  },
+  "storage_warning_desc": {
+    "message": "Избришите колекције да бисте спречили грешке."
+  },
+  "storage_error_title": {
+    "message": "Измене нису могле да буду сачуване"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler није могао да упише податке у складиште прегледача. Ваша последња измена може бити изгубљена када се страница поново учита."
+  }
+}

@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Onyesha kidirisha cha uthibitisho kabla ya kufuta mkusanyiko"
+  },
+  "confirm_delete": {
+    "message": "Thibitisha kufuta mkusanyiko"
+  },
+  "copy_base64_uri": {
+    "message": "Nakili URI ya base64"
+  },
+  "copy_uri": {
+    "message": "Nakili URI ya data"
+  },
+  "you_sure": {
+    "message": "Una uhakika unataka kuondoa"
+  },
+  "undone": {
+    "message": "Kitendo hiki hakiwezi kutenduliwa."
+  },
+  "remove": {
+    "message": "Ondoa"
+  },
+  "cancel": {
+    "message": "Ghairi"
+  },
+  "optimize": {
+    "message": "Boresha"
+  },
+  "optimized": {
+    "message": "Imeboreshwa"
+  },
+  "empty_title": {
+    "message": "Hakuna SVG zilizopatikana"
+  },
+  "empty_desc": {
+    "message": "Chagua au buruta SVG kwenye eneo hili ili kuzipakia kwenye mkusanyiko huu"
+  },
+  "empty_action": {
+    "message": "Pakia SVG"
+  },
+  "error_title": {
+    "message": "Lo! Kulitokea hitilafu"
+  },
+  "error_desc": {
+    "message": "Toa maelezo yoyote yenye manufaa au URL za ukurasa chanzo ambazo uko huru kushiriki hitilafu hii ilipotokea ili tuweze kuirekebisha"
+  },
+  "error_action": {
+    "message": "Onyesha upya"
+  },
+  "error_primary_action": {
+    "message": "Tuma"
+  },
+  "error_input_label": {
+    "message": "Maelezo ya hitilafu"
+  },
+  "feedback_title": {
+    "message": "Kwa haraka, ni kipengele gani kimoja unachofikiri SVG Gobbler inakikosa?"
+  },
+  "feedback_placeholder": {
+    "message": "Ningependa SVG Gobbler iweze..."
+  },
+  "feedback_primary_action": {
+    "message": "Wasilisha"
+  },
+  "feedback_secondary_action": {
+    "message": "Ghairi"
+  },
+  "no_results_title": {
+    "message": "Hakuna SVG za kuonyesha"
+  },
+  "no_results_desc": {
+    "message": "Jaribu kubadilisha kichujio, utafutaji au mipangilio ya mwonekano ili kuonyesha SVG"
+  },
+  "review_title": {
+    "message": "Je, una muda wa tathmini fupi?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler ni bure na ya chanzo huria. Wasaidie wengine kuigundua kwa nyota 5."
+  },
+  "review_primary_action": {
+    "message": "Toa tathmini"
+  },
+  "review_secondary_action": {
+    "message": "Puuza"
+  },
+  "card_open": {
+    "message": "Fungua"
+  },
+  "card_tooltip_cors": {
+    "message": "SVG hii imezuiwa na sera ya kushiriki rasilimali kati ya asili tofauti (CORS) na haiwezi kuhaririwa au kuhamishwa moja kwa moja kutoka SVG Gobbler"
+  },
+  "card_onboarding_context": {
+    "message": "Bofya kulia kwa menyu ya muktadha"
+  },
+  "card_action_copy": {
+    "message": "Nakili asili"
+  },
+  "card_action_copy_optimized": {
+    "message": "Nakili iliyoboreshwa"
+  },
+  "card_action_download": {
+    "message": "Pakua asili"
+  },
+  "card_action_duplicate": {
+    "message": "Rudufu"
+  },
+  "card_action_delete": {
+    "message": "Futa"
+  },
+  "card_action_original": {
+    "message": "Asili"
+  },
+  "card_action_optimized": {
+    "message": "Iliyoboreshwa"
+  },
+  "export_size": {
+    "message": "Ukubwa"
+  },
+  "export_quality": {
+    "message": "Ubora"
+  },
+  "export_optimize_exports": {
+    "message": "Boresha faili zinazohamishwa"
+  },
+  "export_pretty": {
+    "message": "Matokeo yaliyopangwa vizuri"
+  },
+  "export_floating": {
+    "message": "Usahihi wa desimali"
+  },
+  "export_filename": {
+    "message": "Jina la faili"
+  },
+  "export_filetype": {
+    "message": "Aina ya faili"
+  },
+  "export_export_filename": {
+    "message": "Jina la faili la zip"
+  },
+  "export_filename_prefix": {
+    "message": "Kiambishi awali cha faili"
+  },
+  "export_prefix_tooltip": {
+    "message": "Kiambishi awali kitakachoongezwa mwanzoni mwa kila jina la faili."
+  },
+  "export_copy_clipboard": {
+    "message": "Nakili kwenye ubao wa kunakili"
+  },
+  "export_copied": {
+    "message": "Imenakiliwa"
+  },
+  "export_download": {
+    "message": "Pakua"
+  },
+  "export_files": {
+    "message": "faili"
+  },
+  "export_export": {
+    "message": "Hamisha"
+  },
+  "export_settings": {
+    "message": "Mipangilio"
+  },
+  "main_copy": {
+    "message": "Nakili"
+  },
+  "main_copy_collection": {
+    "message": "Nakili vipengee kwenye mkusanyiko"
+  },
+  "main_name": {
+    "message": "Jina"
+  },
+  "main_submit": {
+    "message": "Wasilisha"
+  },
+  "main_cancel": {
+    "message": "Ghairi"
+  },
+  "main_delete": {
+    "message": "Futa"
+  },
+  "main_move": {
+    "message": "Hamishia"
+  },
+  "main_move_collection": {
+    "message": "Hamishia vipengee kwenye mkusanyiko"
+  },
+  "main_showing": {
+    "message": "Inaonyesha"
+  },
+  "main_of": {
+    "message": "kati ya"
+  },
+  "main_results": {
+    "message": "matokeo"
+  },
+  "main_select": {
+    "message": "Chagua"
+  },
+  "main_all": {
+    "message": "zote"
+  },
+  "main_none": {
+    "message": "hakuna"
+  },
+  "main_load_more": {
+    "message": "Pakia zaidi"
+  },
+  "upload_upload": {
+    "message": "Pakia"
+  },
+  "upload_file": {
+    "message": "Faili"
+  },
+  "upload_clipboard": {
+    "message": "Ubao wa kunakili"
+  },
+  "upload_upload_files": {
+    "message": "Pakia faili"
+  },
+  "upload_drag_files": {
+    "message": "au buruta na udondoshe"
+  },
+  "upload_file_limit": {
+    "message": "Faili za SVG hadi MB 10"
+  },
+  "upload_item": {
+    "message": "kipengee"
+  },
+  "upload_uploaded": {
+    "message": "kimepakiwa"
+  },
+  "upload_error": {
+    "message": "SVG si sahihi, kagua mfuatano tena kisha ujaribu tena"
+  },
+  "details_optimize": {
+    "message": "Boresha"
+  },
+  "details_format": {
+    "message": "Panga"
+  },
+  "details_live": {
+    "message": "Hiki ni kihariri cha moja kwa moja, jaribu kubadilisha msimbo"
+  },
+  "details_download": {
+    "message": "Pakua"
+  },
+  "details_settings": {
+    "message": "Mipangilio"
+  },
+  "details_floating_tooltip": {
+    "message": "Usahihi wa namba za desimali. Utapitishwa kwa kila programu-jalizi inayoauni kigezo hiki."
+  },
+  "details_plugin": {
+    "message": "Programu-jalizi"
+  },
+  "details_set_default": {
+    "message": "Weka kama chaguomsingi"
+  },
+  "details_default": {
+    "message": "Mipangilio chaguomsingi"
+  },
+  "details_svgo_default": {
+    "message": "Chaguomsingi la SVGO"
+  },
+  "details_deselect_all": {
+    "message": "Acha kuchagua zote"
+  },
+  "details_preview": {
+    "message": "Onyesho la kukagua"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "URI ya data"
+  },
+  "details_svgr": {
+    "message": "Chaguo za SVGR"
+  },
+  "details_component_name": {
+    "message": "Jina la kijenzi"
+  },
+  "details_component_desc": {
+    "message": "Jina la kijenzi kinachohamishwa"
+  },
+  "details_dimensions": {
+    "message": "Vipimo"
+  },
+  "details_dimensions_desc": {
+    "message": "Hifadhi sifa za upana na urefu kutoka kwenye lebo ya SVG ya msingi"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Toa forward ref kwa lebo ya SVG ya msingi"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Badilisha nodi zote za SVG ziwe na herufi kubwa na utumie kiolezo maalum chenye uingizaji wa react-native-svg. Nodi zote zisizoauniwa zitaondolewa."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Tengeneza ufafanuzi wa aina kwa TypeScript"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Funika kijenzi kinachohamishwa kwa React.memo"
+  },
+  "details_background_color": {
+    "message": "Rangi ya mandharinyuma"
+  },
+  "details_svgr_error": {
+    "message": "Hitilafu wakati wa kuunda kijenzi cha SVGR"
+  },
+  "details_are_you_sure": {
+    "message": "Una uhakika unataka kuondoka? Mabadiliko yako yatapotea."
+  },
+  "details_edit_svg": {
+    "message": "Hariri SVG"
+  },
+  "details_reset_changes": {
+    "message": "Weka upya mabadiliko"
+  },
+  "details_save_changes": {
+    "message": "Hifadhi mabadiliko"
+  },
+  "onboarding_title": {
+    "message": "Kuanza"
+  },
+  "onboarding_new": {
+    "message": "Mapya"
+  },
+  "onboarding_version": {
+    "message": "Toleo la 5"
+  },
+  "onboarding_desc": {
+    "message": "Fungua SVG Gobbler kwa kubofya aikoni ya kiendelezi kwenye upau wa zana au kwa kubofya kulia kwenye ukurasa na kuchagua kipengee cha menyu cha SVG Gobbler."
+  },
+  "onboarding_launch": {
+    "message": "Gobble ukurasa huu"
+  },
+  "onboarding_visit": {
+    "message": "Tembelea GitHub"
+  },
+  "settings_about": {
+    "message": "Kuhusu"
+  },
+  "settings_about_desc": {
+    "message": "Historia fupi ya kiendelezi cha SVG Gobbler na jinsi ya kukiunga mkono."
+  },
+  "settings_contribute": {
+    "message": "Changia"
+  },
+  "settings_contribute_desc": {
+    "message": "Kiendelezi cha SVG Gobbler ni cha chanzo huria na kinapatikana kwa"
+  },
+  "settings_contribute_desc_2": {
+    "message": "michango kwenye GitHub"
+  },
+  "settings_bug": {
+    "message": "Ripoti hitilafu"
+  },
+  "settings_bug_desc": {
+    "message": "Umekumbana na hitilafu au una ombi la kipengele?"
+  },
+  "settings_open_issue": {
+    "message": "Fungua suala kwenye GitHub"
+  },
+  "settings_disclaimer": {
+    "message": "Kanusho"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Kiendelezi hiki cha kivinjari cha chanzo huria kimetengenezwa, na kinakusudiwa kurahisisha upakuaji wa aikoni za SVG kutoka kwenye tovuti kwa matumizi binafsi, ya kielimu au ya kitaaluma halali. Watumiaji wanatarajiwa kuheshimu haki miliki na hawapaswi kutumia zana hii kukiuka hakimiliki au kwa madhumuni ya kibiashara bila idhini inayofaa."
+  },
+  "settings_default_svgo": {
+    "message": "Usanidi Chaguomsingi wa SVGO"
+  },
+  "settings_default_svgo_desc": {
+    "message": "Usanidi chaguomsingi wa programu-jalizi za SVGO utakaotumika wakati wa kufungua SVG Gobbler."
+  },
+  "settings_export": {
+    "message": "Hamisha"
+  },
+  "settings_export_desc": {
+    "message": "Mipangilio ya usanidi wa kidirisha cha kuhamisha."
+  },
+  "settings_general": {
+    "message": "Jumla"
+  },
+  "settings_general_desc": {
+    "message": "Weka mapendeleo ya jinsi SVG Gobbler inavyofanya kazi kwenye kivinjari chako. Mipangilio hii ni mahususi kwa wasifu huu wa kivinjari."
+  },
+  "settings_kbd": {
+    "message": "Njia ya mkato ya kibodi"
+  },
+  "settings_kbd_desc": {
+    "message": "Njia ya mkato ya sasa ya kufungua SVG Gobbler ni"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Ili kuhariri au kuondoa njia hii ya mkato"
+  },
+  "settings_kbd_desc_3": {
+    "message": "tembelea ukurasa wa njia za mkato za viendelezi"
+  },
+  "settings_settings": {
+    "message": "Mipangilio"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Rangi ya turubai"
+  },
+  "topbar_canvas": {
+    "message": "Badilisha rangi ya turubai"
+  },
+  "topbar_upload": {
+    "message": "Pakia"
+  },
+  "topbar_size": {
+    "message": "Ukubwa"
+  },
+  "topbar_sort_none": {
+    "message": "Hakuna"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Ukubwa wa faili: mdogo hadi mkubwa"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Ukubwa wa faili: mkubwa hadi mdogo"
+  },
+  "topbar_sort": {
+    "message": "Panga"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Ilihaririwa mwisho: karibuni"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Ilihaririwa mwisho: zamani zaidi"
+  },
+  "topbar_color_tooltip": {
+    "message": "Hali ya rangi"
+  },
+  "topbar_color": {
+    "message": "Badili hali ya rangi"
+  },
+  "topbar_view": {
+    "message": "Mwonekano"
+  },
+  "topbar_hide_cors": {
+    "message": "Ficha zilizozuiwa na CORS"
+  },
+  "topbar_collection": {
+    "message": "Mkusanyiko"
+  },
+  "sidebar_create_new": {
+    "message": "Unda mkusanyiko mpya"
+  },
+  "sidebar_name": {
+    "message": "Jina"
+  },
+  "sidebar_upload_files": {
+    "message": "Pakia faili"
+  },
+  "sidebar_drag_files": {
+    "message": "au buruta na udondoshe"
+  },
+  "sidebar_file_limit": {
+    "message": "Faili za SVG hadi MB 10"
+  },
+  "sidebar_item": {
+    "message": "kipengee"
+  },
+  "sidebar_uploaded": {
+    "message": "kimepakiwa"
+  },
+  "sidebar_create_collection": {
+    "message": "Unda mkusanyiko"
+  },
+  "sidebar_cancel": {
+    "message": "Ghairi"
+  },
+  "sidebar_close": {
+    "message": "Funga utepe wa pembeni"
+  },
+  "sidebar_reset": {
+    "message": "Weka upya mazingira"
+  },
+  "sidebar_review": {
+    "message": "Acha tathmini"
+  },
+  "sidebar_support": {
+    "message": "Iunge mkono SVG Gobbler"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler ni bure"
+  },
+  "sidebar_open": {
+    "message": "ya chanzo huria"
+  },
+  "sidebar_support_2": {
+    "message": "na inaendeshwa kabisa na nia njema. Ikiwa unakumbana na tatizo au unataka utendaji unaokosekana, tafadhali fungua suala au tuma barua pepe kwa ross@rossmoody.com ili lirekebishwe kabla ya kuwasilisha tathmini mbaya."
+  },
+  "sidebar_support_3": {
+    "message": "Ikiwa unafurahia SVG Gobbler, tafadhali fikiria kuacha tathmini ili kuwasaidia wengine kuigundua."
+  },
+  "sidebar_support_submit": {
+    "message": "Wasilisha tathmini"
+  },
+  "sidebar_new_collection": {
+    "message": "Mkusanyiko mpya"
+  },
+  "sidebar_settings": {
+    "message": "Mipangilio"
+  },
+  "export_apply": {
+    "message": "Tumia"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Safisha sifa"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Huondoa nafasi tupu zisizohitajika kwenye thamani za sifa. Hii haitabadilisha funguo za sifa, wala kuziondoa ikiwa thamani itakuwa tupu baada ya uboreshaji."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "Safisha enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Huondoa sifa ya enable-background, isipokuwa inatumika kwenye kipengele cha filter"
+  },
+  "svgo_cleanupIDs": {
+    "message": "Safisha ID"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Huondoa ID zisizotumika, na hufupisha ID zinazorejelewa na vipengele vingine."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Safisha thamani za namba"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Hukadiria thamani za namba, na huondoa kipimo kikiwa 'px' kwa kuwa hicho ndicho chaguomsingi."
+  },
+  "svgo_collapsGroups": {
+    "message": "Kunja vikundi"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Hupata vikundi visivyofanya chochote na kuvibapatisha, huku ikihifadhi maudhui ya vikundi hivyo."
+  },
+  "svgo_convertColors": {
+    "message": "Geuza rangi"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Hugeuza marejeleo ya rangi kuwa sawa nayo fupi zaidi."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Geuza duaradufu kuwa duara"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Hugeuza duaradufu zenye nusukipenyo sawa kuwa duara."
+  },
+  "svgo_convertPathData": {
+    "message": "Geuza data ya njia"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Boresha amri za njia zinazopatikana katika vipengele vya <path>, <glyph> na <missing-glyph>. Amri za njia ni sintaksia inayotumika katika sifa ya d, kila herufi inawakilisha maagizo ya kuchora njia."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Geuza umbo kuwa njia"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Geuza maumbo ya msingi kuwa vipengele vya <path>."
+  },
+  "svgo_convertTransform": {
+    "message": "Geuza transform"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Unganisha transform nyingi kuwa moja na ugeuze matriki kuwa majina mafupi mbadala"
+  },
+  "svgo_inlineStyles": {
+    "message": "Mitindo ya ndani"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Huunganisha mitindo kutoka kwenye vipengele vya <style> hadi kwenye sifa ya style ya vipengele vinavyolingana"
+  },
+  "svgo_mergePaths": {
+    "message": "Unganisha njia"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Huunganisha njia nyingi kuwa moja, au kuwa kipengele cha <g> ikiwa zina sifa zilezile"
+  },
+  "svgo_mergeStyles": {
+    "message": "Unganisha mitindo"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Huunganisha vipengele vingi vya style kuwa kimoja"
+  },
+  "svgo_minifyStyles": {
+    "message": "Punguza mitindo"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "Punguza vipengele vya <style> kwa CSSO"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Hamishia sifa za vipengele kwenye kikundi"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Hamishia sifa za vipengele kwenye kikundi kinachovizunguka"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Hamishia sifa za kikundi kwenye vipengele"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Hamishia baadhi ya sifa za kikundi kwenye vipengele vilivyomo"
+  },
+  "svgo_removeComments": {
+    "message": "Ondoa maoni"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Huondoa maoni ya XML kwenye hati. Maoni ya XML ni maudhui kati ya sintaksia ya '<!--' na '-->', na hayaathiri uonyeshaji"
+  },
+  "svgo_removeDesc": {
+    "message": "Ondoa maelezo"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Huondoa kipengele cha <desc> kwenye hati ikiwa kipengele cha <desc> ni tupu au kinaonekana kuwa na sifa za kihariri pekee"
+  },
+  "svgo_removeDoctype": {
+    "message": "Ondoa doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Huondoa Ufafanuzi wa Aina ya Hati, unaojulikana pia kama DOCTYPE, kutoka kwenye svg"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Ondoa data ya namespace ya kihariri"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Huondoa namespace zote za XML, vipengele na sifa zinazohusishwa na programu maarufu za kuhariri vekta"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Ondoa sifa tupu"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Huondoa sifa zenye thamani tupu"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Ondoa vyombo tupu"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Ondoa vipengele vya chombo kwenye hati visivyo na vipengele vidogo au sifa zenye maana"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Ondoa maandishi tupu"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Huondoa vipengele vya maandishi visivyo na sifa zenye maana"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Ondoa vipengele vilivyofichwa"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Ondoa vipengele vilivyofichwa au visivyoonekana kwenye hati. Hivi vinaweza kuwa vipengele vyenye upana na urefu wa 0, au vipengele vilivyofichwa tu kwa CSS"
+  },
+  "svgo_removeMetadata": {
+    "message": "Ondoa metadata"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Huondoa kipengele cha <metadata> kwenye hati. Metadata haiathiri uonyeshaji. Kwa mtazamo wa uboreshaji, hivi vinaweza kuondolewa kwa usalama kila wakati"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Ondoa sifa za kikundi zisizorithika"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Huondoa sifa za uwasilishaji za kikundi zisizorithika kutoka kwa vipengele vidogo"
+  },
+  "svgo_removeTitle": {
+    "message": "Ondoa kichwa"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Huondoa kipengele cha <title> kwenye hati."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Ondoa visivyojulikana na chaguomsingi"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Huondoa vipengele na sifa zisizojulikana, pamoja na sifa zilizowekwa kwenye thamani yake chaguomsingi"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Ondoa namespace zisizotumika"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Huondoa matamko ya namespace yasiyotumika kwenye hati"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Ondoa defs zisizo na maana"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Huondoa vipengele vidogo vya kipengele cha <defs> visivyo na ID ya kurejelea."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Ondoa stroke na fill zisizo na maana"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Huondoa sifa za stroke na fill zisizo na maana"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "Ondoa maagizo ya XML"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Ondoa maagizo ya uchakataji ya XML"
+  },
+  "svgo_sortAttrs": {
+    "message": "Panga sifa"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Hupanga sifa katika vipengele vyote kwenye hati. Hii haipunguzi ukubwa wa SVG, lakini huboresha usomekaji na inaweza kuboresha jinsi algoriti za kubana zinavyofanya kazi juu yake"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Panga vipengele vidogo vya defs"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Hupanga vipengele vidogo vyote katika kipengele cha '<defs>'. Hii haipunguzi ukubwa wa SVG, lakini inaweza kuboresha jinsi algoriti za kubana zinavyofanya kazi juu yake"
+  },
+  "svgo_removeViewBox": {
+    "message": "Ondoa viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Huondoa sifa ya viewBox wakati urefu na upana vinafanana"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Safisha orodha ya thamani"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Hukadiria thamani za namba katika sifa, kama zile zinazopatikana katika viewBox, enable-background na points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Geuza gradienti za kituo kimoja"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Hugeuza nodi za <linearGradient> na <radialGradient> ambazo kimsingi ni rangi moja kuwa rangi hiyo"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Geuza mtindo kuwa sifa"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Hugeuza sifa za uwasilishaji katika mitindo ya vipengele kuwa sifa sawa za XML"
+  },
+  "svgo_prefixIds": {
+    "message": "Weka kiambishi awali kwa ID"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Weka kiambishi awali kwa ID za vipengele na majina ya class kwa kutumia jina la faili lililotolewa. Chaguomsingi ni 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Ondoa vipimo"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Huondoa sifa za width na height kutoka kwenye kipengele cha juu kabisa cha <svg> ikiwa zimebainishwa, na huziweka badala yake sifa ya viewBox ikiwa haipo"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Ondoa njia zilizo nje ya turubai"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Huondoa vipengele vya <path> vilivyochorwa nje ya viewBox"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Ondoa picha za raster"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Huondoa picha za JPEG, PNG na GIF zilizo ndani kwenye hati"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Ondoa vipengele vya script"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Huondoa vipengele vya <script> kwenye hati"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Ondoa vipengele vya style"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Huondoa vipengele vya <style> kwenye hati"
+  },
+  "svgo_removeXMLNS": {
+    "message": "Ondoa XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Huondoa sifa ya xmlns kutoka kwenye kipengele cha juu kabisa cha <svg> kwenye hati"
+  },
+  "svgo_reusePaths": {
+    "message": "Tumia tena njia"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Huunda ufafanuzi kwa njia zinazofanana, na hubadilisha vipengele vya <path> kuwa vipengele vya <use> vitakavyorejelea ufafanuzi mmoja wa <path>"
+  },
+  "zoom_in": {
+    "message": "Kuza"
+  },
+  "zoom_out": {
+    "message": "Fifiza"
+  },
+  "name": {
+    "message": "Jina"
+  },
+  "export_prefix_names": {
+    "message": "Weka kiambishi awali kwa majina ya faili"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Badilisha majina ya aikoni husika kwa kiambishi awali cha nambari mfuatano"
+  },
+  "settings_merge_label": {
+    "message": "Unganisha mikusanyiko yenye URL chanzo sawa"
+  },
+  "settings_merge_tooltip": {
+    "message": "Unganisha kiotomatiki mikusanyiko yenye SVG zinazofanana inayoshiriki URL chanzo sawa"
+  },
+  "settings_importing": {
+    "message": "Kuingiza"
+  },
+  "settings_importing_desc": {
+    "message": "Mipangilio chaguomsingi ya usanidi wa kuingiza mikusanyiko."
+  },
+  "settings_collections_title": {
+    "message": "Mikusanyiko"
+  },
+  "settings_collections_desc": {
+    "message": "Mipangilio na chaguo za usanidi kwa data na historia ya mikusanyiko"
+  },
+  "settings_reset_title": {
+    "message": "Weka upya SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "Futa mikusanyiko na data yote inayohusiana na SVG Gobbler kwenye hifadhi ya ndani. Hii itarejesha SVG Gobbler katika hali yake ya mwanzo"
+  },
+  "settings_reset_action": {
+    "message": "Weka upya SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "Hamisha data kama JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "Hamisha mikusanyiko na data yote inayohusiana na SVG Gobbler kama faili ya JSON."
+  },
+  "settings_export_all_svg_title": {
+    "message": "Hamisha SVG kama zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Pakua data yote kama SVG kutoka kwenye mikusanyiko yote kama faili ya zip."
+  },
+  "settings_export_all_svg_button": {
+    "message": "Hamisha SVG"
+  },
+  "onboarding_card_color": {
+    "message": "Unatatizika kuona SVG nyeupe? Badilisha rangi ya turubai 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Je, ulijua unaweza kubandika SVG hapa?"
+  },
+  "paste_cue_desc": {
+    "message": "Ongeza SVG kwa haraka kwenye mkusanyiko wowote kwa kuzibandika moja kwa moja kwenye mwonekano wa mkusanyiko."
+  },
+  "paste_cue_action": {
+    "message": "Nimemaliza"
+  },
+  "view_always_show_size": {
+    "message": "Onyesha ukubwa wa faili za SVG"
+  },
+  "download_all": {
+    "message": "Pakua zote"
+  },
+  "selected": {
+    "message": "zimechaguliwa"
+  },
+  "export_download_sprite": {
+    "message": "Pakua"
+  },
+  "export_sprite_prefix": {
+    "message": "Viambishi awali vya ID"
+  },
+  "export_sprite_suffix": {
+    "message": "Viambishi tamati vya ID"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Ongeza kiambishi awali kwenye ID ya kila aikoni"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Ongeza kiambishi tamati kwenye ID ya kila aikoni"
+  },
+  "view_show_name": {
+    "message": "Onyesha majina ya SVG"
+  },
+  "view_show_feature_notice": {
+    "message": "Mionekano Mipya!"
+  },
+  "sidebar_feedback": {
+    "message": "Tuma maoni"
+  },
+  "feedback_email": {
+    "message": "Barua pepe"
+  },
+  "feedback_email_optional": {
+    "message": "(si lazima)"
+  },
+  "feedback_feedback": {
+    "message": "Maoni"
+  },
+  "feedback_email_optional_description": {
+    "message": "Ikiwa unataka jibu kutoka kwa msanidi programu na kutambuliwa kwa maoni yako"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Kialfabeti: A hadi Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Kialfabeti: Z hadi A"
+  },
+  "settings_sort_collections_label": {
+    "message": "Panga mikusanyiko kialfabeti"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Panga kiotomatiki mikusanyiko kwenye utepe wa pembeni kialfabeti kila SVG Gobbler inapofunguliwa"
+  },
+  "settings_export_title": {
+    "message": "Hamisha"
+  },
+  "settings_export__desc": {
+    "message": "Dhibiti na uhamishe data katika miundo mbalimbali kutoka ndani ya SVG Gobbler."
+  },
+  "edit_apply": {
+    "message": "Tumia"
+  },
+  "edit_applied": {
+    "message": "Imetumika"
+  },
+  "edit_properties": {
+    "message": "Sifa"
+  },
+  "edit_custom_name": {
+    "message": "Jina maalum la sifa"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "Jina la sifa ya kutumia kwenye kipengele cha SVG"
+  },
+  "edit_custom_value": {
+    "message": "Thamani maalum ya sifa"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "Thamani ya sifa ya kutumia kwenye kipengele cha SVG"
+  },
+  "edit_reset": {
+    "message": "Weka upya"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Class"
+  },
+  "edit_style": {
+    "message": "Mtindo"
+  },
+  "edit_height": {
+    "message": "Urefu"
+  },
+  "edit_width": {
+    "message": "Upana"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Kujaza"
+  },
+  "edit_id_tooltip": {
+    "message": "Mfuatano wa kutumia kwenye sifa ya id katika SVG zilizochaguliwa. Utachukua nafasi ya id iliyopo"
+  },
+  "edit_class_tooltip": {
+    "message": "Mfuatano wa kutumia kwenye sifa ya class katika SVG zilizochaguliwa. Utachukua nafasi ya class iliyopo"
+  },
+  "edit_style_tooltip": {
+    "message": "Mfuatano wa kutumia kwenye sifa ya style katika SVG zilizochaguliwa. Utachukua nafasi ya style iliyopo"
+  },
+  "edit_height_tooltip": {
+    "message": "Mfuatano wa kutumia kwenye sifa ya height katika SVG zilizochaguliwa. Utachukua nafasi ya height iliyopo"
+  },
+  "edit_width_tooltip": {
+    "message": "Mfuatano wa kutumia kwenye sifa ya width katika SVG zilizochaguliwa. Utachukua nafasi ya width iliyopo"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "Mfuatano wa kutumia kwenye sifa ya viewBox katika SVG zilizochaguliwa. Utachukua nafasi ya viewBox iliyopo"
+  },
+  "edit_fill_tooltip": {
+    "message": "Mfuatano wa kutumia kwenye sifa ya fill katika SVG zilizochaguliwa. Utachukua nafasi ya fill iliyopo"
+  },
+  "drop_files": {
+    "message": "Dondosha faili"
+  },
+  "to_upload": {
+    "message": "ili kupakia"
+  },
+  "launch_gobbler": {
+    "message": "Kufungua SVG Gobbler"
+  },
+  "launch_gobbler_desc": {
+    "message": "Mipangilio ya jinsi kiendelezi kinavyofunguliwa"
+  },
+  "context_title": {
+    "message": "Onyesha SVG Gobbler kwenye menyu ya muktadha"
+  },
+  "context_desc": {
+    "message": "Onyesha chaguo la kufungua kiendelezi kwenye menyu ya muktadha unapobofya kulia kwenye ukurasa"
+  },
+  "storage_warning_title": {
+    "message": "Hifadhi karibu kujaa"
+  },
+  "storage_warning_desc": {
+    "message": "Futa mikusanyiko ili kuzuia hitilafu."
+  },
+  "storage_error_title": {
+    "message": "Mabadiliko hayakuweza kuhifadhiwa"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler haikuweza kuandika kwenye hifadhi ya kivinjari. Mabadiliko yako ya hivi karibuni yanaweza kupotea ukurasa ukipakiwa upya."
+  }
+}

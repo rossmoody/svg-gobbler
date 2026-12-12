@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "ശേഖരം ഇല്ലാതാക്കുന്നതിന് മുമ്പ് സ്ഥിരീകരണ ഡയലോഗ് കാണിക്കുക"
+  },
+  "confirm_delete": {
+    "message": "ശേഖരം ഇല്ലാതാക്കുന്നത് സ്ഥിരീകരിക്കുക"
+  },
+  "copy_base64_uri": {
+    "message": "base64 URI പകർത്തുക"
+  },
+  "copy_uri": {
+    "message": "ഡാറ്റ URI പകർത്തുക"
+  },
+  "you_sure": {
+    "message": "നീക്കം ചെയ്യണമെന്ന് ഉറപ്പാണോ"
+  },
+  "undone": {
+    "message": "ഈ പ്രവർത്തനം പഴയപടിയാക്കാനാകില്ല."
+  },
+  "remove": {
+    "message": "നീക്കം ചെയ്യുക"
+  },
+  "cancel": {
+    "message": "റദ്ദാക്കുക"
+  },
+  "optimize": {
+    "message": "ഒപ്റ്റിമൈസ് ചെയ്യുക"
+  },
+  "optimized": {
+    "message": "ഒപ്റ്റിമൈസ് ചെയ്തു"
+  },
+  "empty_title": {
+    "message": "SVG-കളൊന്നും കണ്ടെത്തിയില്ല"
+  },
+  "empty_desc": {
+    "message": "ഈ ശേഖരത്തിലേക്ക് അപ്‌ലോഡ് ചെയ്യാൻ SVG-കൾ തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ ഈ ഭാഗത്തേക്ക് വലിച്ചിടുക"
+  },
+  "empty_action": {
+    "message": "SVG-കൾ അപ്‌ലോഡ് ചെയ്യുക"
+  },
+  "error_title": {
+    "message": "അയ്യോ! ഒരു പിശക് സംഭവിച്ചു"
+  },
+  "error_desc": {
+    "message": "ഈ പിശക് സംഭവിച്ചപ്പോൾ പങ്കിടാൻ നിങ്ങൾക്ക് സമ്മതമുള്ള സഹായകരമായ വിശദാംശങ്ങളോ ഉറവിട പേജ് URL-കളോ നൽകുക, അതുവഴി ഞങ്ങൾക്ക് ഇത് പരിഹരിക്കാനാകും"
+  },
+  "error_action": {
+    "message": "പുതുക്കുക"
+  },
+  "error_primary_action": {
+    "message": "അയയ്ക്കുക"
+  },
+  "error_input_label": {
+    "message": "പിശകിന്റെ വിശദാംശങ്ങൾ"
+  },
+  "feedback_title": {
+    "message": "ചുരുക്കത്തിൽ, SVG Gobbler-ൽ ഇല്ലെന്ന് നിങ്ങൾ കരുതുന്ന ഒരു ഫീച്ചർ ഏതാണ്?"
+  },
+  "feedback_placeholder": {
+    "message": "SVG Gobbler-ന് ഇത് ചെയ്യാൻ കഴിഞ്ഞിരുന്നെങ്കിൽ..."
+  },
+  "feedback_primary_action": {
+    "message": "സമർപ്പിക്കുക"
+  },
+  "feedback_secondary_action": {
+    "message": "റദ്ദാക്കുക"
+  },
+  "no_results_title": {
+    "message": "കാണിക്കാൻ SVG-കളില്ല"
+  },
+  "no_results_desc": {
+    "message": "SVG-കൾ കാണിക്കാൻ നിങ്ങളുടെ ഫിൽട്ടർ, തിരയൽ അല്ലെങ്കിൽ കാഴ്ച ക്രമീകരണങ്ങൾ മാറ്റി നോക്കുക"
+  },
+  "review_title": {
+    "message": "ഒരു ചെറിയ അവലോകനത്തിന് സമയമുണ്ടോ?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler സൗജന്യവും ഓപ്പൺ സോഴ്‌സുമാണ്. 5 നക്ഷത്രങ്ങൾ നൽകി മറ്റുള്ളവരെ ഇത് കണ്ടെത്താൻ സഹായിക്കൂ."
+  },
+  "review_primary_action": {
+    "message": "അവലോകനം ചെയ്യുക"
+  },
+  "review_secondary_action": {
+    "message": "നിരസിക്കുക"
+  },
+  "card_open": {
+    "message": "തുറക്കുക"
+  },
+  "card_tooltip_cors": {
+    "message": "ഈ SVG ക്രോസ്-ഒറിജിൻ റിസോഴ്‌സ് ഷെയറിംഗ് (CORS) വഴി നിയന്ത്രിച്ചിരിക്കുന്നതിനാൽ SVG Gobbler-ൽ നിന്ന് നേരിട്ട് എഡിറ്റ് ചെയ്യാനോ എക്‌സ്‌പോർട്ട് ചെയ്യാനോ കഴിയില്ല"
+  },
+  "card_onboarding_context": {
+    "message": "സന്ദർഭ മെനുവിനായി റൈറ്റ് ക്ലിക്ക് ചെയ്യുക"
+  },
+  "card_action_copy": {
+    "message": "ഒറിജിനൽ പകർത്തുക"
+  },
+  "card_action_copy_optimized": {
+    "message": "ഒപ്റ്റിമൈസ് ചെയ്തത് പകർത്തുക"
+  },
+  "card_action_download": {
+    "message": "ഒറിജിനൽ ഡൗൺലോഡ് ചെയ്യുക"
+  },
+  "card_action_duplicate": {
+    "message": "തനിപ്പകർപ്പെടുക്കുക"
+  },
+  "card_action_delete": {
+    "message": "ഇല്ലാതാക്കുക"
+  },
+  "card_action_original": {
+    "message": "ഒറിജിനൽ"
+  },
+  "card_action_optimized": {
+    "message": "ഒപ്റ്റിമൈസ് ചെയ്തത്"
+  },
+  "export_size": {
+    "message": "വലുപ്പം"
+  },
+  "export_quality": {
+    "message": "ഗുണനിലവാരം"
+  },
+  "export_optimize_exports": {
+    "message": "എക്‌സ്‌പോർട്ടുകൾ ഒപ്റ്റിമൈസ് ചെയ്യുക"
+  },
+  "export_pretty": {
+    "message": "ഭംഗിയുള്ള ഔട്ട്‌പുട്ട്"
+  },
+  "export_floating": {
+    "message": "ദശാംശ കൃത്യത"
+  },
+  "export_filename": {
+    "message": "ഫയലിന്റെ പേര്"
+  },
+  "export_filetype": {
+    "message": "ഫയൽ തരം"
+  },
+  "export_export_filename": {
+    "message": "Zip ഫയലിന്റെ പേര്"
+  },
+  "export_filename_prefix": {
+    "message": "ഫയൽ പ്രിഫിക്‌സ്"
+  },
+  "export_prefix_tooltip": {
+    "message": "ഓരോ ഫയൽ നാമത്തിന്റെയും തുടക്കത്തിൽ ചേർക്കുന്ന പ്രിഫിക്‌സ്."
+  },
+  "export_copy_clipboard": {
+    "message": "ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തുക"
+  },
+  "export_copied": {
+    "message": "പകർത്തി"
+  },
+  "export_download": {
+    "message": "ഡൗൺലോഡ് ചെയ്യുക"
+  },
+  "export_files": {
+    "message": "ഫയലുകൾ"
+  },
+  "export_export": {
+    "message": "എക്‌സ്‌പോർട്ട് ചെയ്യുക"
+  },
+  "export_settings": {
+    "message": "ക്രമീകരണങ്ങൾ"
+  },
+  "main_copy": {
+    "message": "പകർത്തുക"
+  },
+  "main_copy_collection": {
+    "message": "ഇനങ്ങൾ ശേഖരത്തിലേക്ക് പകർത്തുക"
+  },
+  "main_name": {
+    "message": "പേര്"
+  },
+  "main_submit": {
+    "message": "സമർപ്പിക്കുക"
+  },
+  "main_cancel": {
+    "message": "റദ്ദാക്കുക"
+  },
+  "main_delete": {
+    "message": "ഇല്ലാതാക്കുക"
+  },
+  "main_move": {
+    "message": "നീക്കുക"
+  },
+  "main_move_collection": {
+    "message": "ഇനങ്ങൾ ശേഖരത്തിലേക്ക് നീക്കുക"
+  },
+  "main_showing": {
+    "message": "കാണിക്കുന്നു"
+  },
+  "main_of": {
+    "message": "/"
+  },
+  "main_results": {
+    "message": "ഫലങ്ങൾ"
+  },
+  "main_select": {
+    "message": "തിരഞ്ഞെടുക്കുക"
+  },
+  "main_all": {
+    "message": "എല്ലാം"
+  },
+  "main_none": {
+    "message": "ഒന്നുമില്ല"
+  },
+  "main_load_more": {
+    "message": "കൂടുതൽ ലോഡ് ചെയ്യുക"
+  },
+  "upload_upload": {
+    "message": "അപ്‌ലോഡ് ചെയ്യുക"
+  },
+  "upload_file": {
+    "message": "ഫയൽ"
+  },
+  "upload_clipboard": {
+    "message": "ക്ലിപ്പ്ബോർഡ്"
+  },
+  "upload_upload_files": {
+    "message": "ഫയലുകൾ അപ്‌ലോഡ് ചെയ്യുക"
+  },
+  "upload_drag_files": {
+    "message": "അല്ലെങ്കിൽ വലിച്ചിടുക"
+  },
+  "upload_file_limit": {
+    "message": "10mb വരെയുള്ള SVG ഫയലുകൾ"
+  },
+  "upload_item": {
+    "message": "ഇനം"
+  },
+  "upload_uploaded": {
+    "message": "അപ്‌ലോഡ് ചെയ്തു"
+  },
+  "upload_error": {
+    "message": "അസാധുവായ SVG, സ്ട്രിംഗ് പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക"
+  },
+  "details_optimize": {
+    "message": "ഒപ്റ്റിമൈസ് ചെയ്യുക"
+  },
+  "details_format": {
+    "message": "ഫോർമാറ്റ് ചെയ്യുക"
+  },
+  "details_live": {
+    "message": "ഇതൊരു ലൈവ് എഡിറ്ററാണ്, കോഡ് മാറ്റി നോക്കൂ"
+  },
+  "details_download": {
+    "message": "ഡൗൺലോഡ് ചെയ്യുക"
+  },
+  "details_settings": {
+    "message": "ക്രമീകരണങ്ങൾ"
+  },
+  "details_floating_tooltip": {
+    "message": "ദശാംശ സംഖ്യകളുടെ കൃത്യത. ഈ പാരാമീറ്റർ പിന്തുണയ്ക്കുന്ന ഓരോ പ്ലഗിനിലേക്കും കൈമാറും."
+  },
+  "details_plugin": {
+    "message": "പ്ലഗിനുകൾ"
+  },
+  "details_set_default": {
+    "message": "ഡിഫോൾട്ടായി സജ്ജമാക്കുക"
+  },
+  "details_default": {
+    "message": "ഡിഫോൾട്ട് ക്രമീകരണങ്ങൾ"
+  },
+  "details_svgo_default": {
+    "message": "SVGO ഡിഫോൾട്ട്"
+  },
+  "details_deselect_all": {
+    "message": "എല്ലാം തിരഞ്ഞെടുത്തത് മാറ്റുക"
+  },
+  "details_preview": {
+    "message": "പ്രിവ്യൂ"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "ഡാറ്റ URI"
+  },
+  "details_svgr": {
+    "message": "SVGR ഓപ്ഷനുകൾ"
+  },
+  "details_component_name": {
+    "message": "കമ്പോണന്റിന്റെ പേര്"
+  },
+  "details_component_desc": {
+    "message": "എക്‌സ്‌പോർട്ട് ചെയ്യുന്ന കമ്പോണന്റിന്റെ പേര്"
+  },
+  "details_dimensions": {
+    "message": "അളവുകൾ"
+  },
+  "details_dimensions_desc": {
+    "message": "റൂട്ട് SVG ടാഗിലെ width, height ആട്രിബ്യൂട്ടുകൾ നിലനിർത്തുക"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "റൂട്ട് SVG ടാഗിന് ഒരു forward ref നൽകുക"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "എല്ലാ SVG നോഡുകളും വലിയക്ഷരത്തിലേക്ക് മാറ്റി react-native-svg ഇമ്പോർട്ടുകളുള്ള ഒരു പ്രത്യേക ടെംപ്ലേറ്റ് ഉപയോഗിക്കുക. പിന്തുണയില്ലാത്ത എല്ലാ നോഡുകളും നീക്കം ചെയ്യും."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "TypeScript-നായി ടൈപ്പ് നിർവചനങ്ങൾ സൃഷ്ടിക്കുക"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "എക്‌സ്‌പോർട്ട് ചെയ്യുന്ന കമ്പോണന്റിനെ React.memo-യിൽ പൊതിയുക"
+  },
+  "details_background_color": {
+    "message": "പശ്ചാത്തല നിറം"
+  },
+  "details_svgr_error": {
+    "message": "SVGR കമ്പോണന്റ് സൃഷ്ടിക്കുന്നതിൽ പിശക്"
+  },
+  "details_are_you_sure": {
+    "message": "പുറത്തുപോകണമെന്ന് ഉറപ്പാണോ? നിങ്ങളുടെ മാറ്റങ്ങൾ നഷ്ടപ്പെടും."
+  },
+  "details_edit_svg": {
+    "message": "SVG എഡിറ്റ് ചെയ്യുക"
+  },
+  "details_reset_changes": {
+    "message": "മാറ്റങ്ങൾ റീസെറ്റ് ചെയ്യുക"
+  },
+  "details_save_changes": {
+    "message": "മാറ്റങ്ങൾ സംരക്ഷിക്കുക"
+  },
+  "onboarding_title": {
+    "message": "ആരംഭിക്കാം"
+  },
+  "onboarding_new": {
+    "message": "പുതിയതെന്ത്"
+  },
+  "onboarding_version": {
+    "message": "പതിപ്പ് 5"
+  },
+  "onboarding_desc": {
+    "message": "ടൂൾബാറിലെ എക്സ്റ്റൻഷൻ ഐക്കണിൽ ക്ലിക്ക് ചെയ്തോ, പേജിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്ത് SVG Gobbler മെനു ഇനം തിരഞ്ഞെടുത്തോ SVG Gobbler ലോഞ്ച് ചെയ്യുക."
+  },
+  "onboarding_launch": {
+    "message": "ഈ പേജ് Gobble ചെയ്യുക"
+  },
+  "onboarding_visit": {
+    "message": "GitHub സന്ദർശിക്കുക"
+  },
+  "settings_about": {
+    "message": "വിവരം"
+  },
+  "settings_about_desc": {
+    "message": "SVG Gobbler എക്സ്റ്റൻഷന്റെ ചെറിയൊരു ചരിത്രവും അതിനെ എങ്ങനെ പിന്തുണയ്ക്കാമെന്നും."
+  },
+  "settings_contribute": {
+    "message": "സംഭാവന ചെയ്യുക"
+  },
+  "settings_contribute_desc": {
+    "message": "SVG Gobbler എക്സ്റ്റൻഷൻ ഓപ്പൺ സോഴ്‌സാണ്, കൂടാതെ"
+  },
+  "settings_contribute_desc_2": {
+    "message": "GitHub-ൽ സംഭാവനയ്ക്കായി ലഭ്യമാണ്"
+  },
+  "settings_bug": {
+    "message": "ബഗ് റിപ്പോർട്ട് ചെയ്യുക"
+  },
+  "settings_bug_desc": {
+    "message": "ഒരു ബഗ് നേരിട്ടോ അല്ലെങ്കിൽ ഒരു ഫീച്ചർ അഭ്യർത്ഥനയുണ്ടോ?"
+  },
+  "settings_open_issue": {
+    "message": "GitHub-ൽ ഒരു ഇഷ്യൂ തുറക്കുക"
+  },
+  "settings_disclaimer": {
+    "message": "നിരാകരണം"
+  },
+  "settings_disclaimer_desc": {
+    "message": "വ്യക്തിപരമോ വിദ്യാഭ്യാസപരമോ നിയമാനുസൃതമായ തൊഴിൽപരമോ ആയ ഉപയോഗത്തിനായി വെബ്‌സൈറ്റുകളിൽ നിന്ന് SVG ഐക്കണുകൾ ഡൗൺലോഡ് ചെയ്യുന്നത് എളുപ്പമാക്കാനാണ് ഈ ഓപ്പൺ സോഴ്‌സ് ബ്രൗസർ എക്സ്റ്റൻഷൻ നിർമ്മിച്ചത്. ഉപയോക്താക്കൾ ബൗദ്ധിക സ്വത്തവകാശങ്ങളെ മാനിക്കണം; പകർപ്പവകാശം ലംഘിക്കുന്നതിനോ ശരിയായ അനുമതിയില്ലാതെ വാണിജ്യ ആവശ്യങ്ങൾക്കോ ഈ ഉപകരണം ഉപയോഗിക്കരുത്."
+  },
+  "settings_default_svgo": {
+    "message": "ഡിഫോൾട്ട് SVGO കോൺഫിഗറേഷൻ"
+  },
+  "settings_default_svgo_desc": {
+    "message": "SVG Gobbler ലോഞ്ച് ചെയ്യുമ്പോൾ ഉപയോഗിക്കുന്ന ഡിഫോൾട്ട് SVGO പ്ലഗിൻ കോൺഫിഗറേഷൻ."
+  },
+  "settings_export": {
+    "message": "എക്‌സ്‌പോർട്ട്"
+  },
+  "settings_export_desc": {
+    "message": "എക്‌സ്‌പോർട്ട് പാനലിനായുള്ള കോൺഫിഗറേഷൻ ക്രമീകരണങ്ങൾ."
+  },
+  "settings_general": {
+    "message": "പൊതുവായവ"
+  },
+  "settings_general_desc": {
+    "message": "നിങ്ങളുടെ ബ്രൗസറിൽ SVG Gobbler എങ്ങനെ പ്രവർത്തിക്കണമെന്ന് ഇഷ്ടാനുസൃതമാക്കുക. ഈ ക്രമീകരണങ്ങൾ ഈ ബ്രൗസർ പ്രൊഫൈലിന് മാത്രം ബാധകമാണ്."
+  },
+  "settings_kbd": {
+    "message": "കീബോർഡ് കുറുക്കുവഴി"
+  },
+  "settings_kbd_desc": {
+    "message": "SVG Gobbler ലോഞ്ച് ചെയ്യാനുള്ള നിലവിലെ കുറുക്കുവഴി"
+  },
+  "settings_kbd_desc_2": {
+    "message": "ഈ കുറുക്കുവഴി എഡിറ്റ് ചെയ്യാനോ നീക്കം ചെയ്യാനോ"
+  },
+  "settings_kbd_desc_3": {
+    "message": "എക്സ്റ്റൻഷൻ കുറുക്കുവഴികളുടെ പേജ് സന്ദർശിക്കുക"
+  },
+  "settings_settings": {
+    "message": "ക്രമീകരണങ്ങൾ"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "ക്യാൻവാസ് നിറം"
+  },
+  "topbar_canvas": {
+    "message": "ക്യാൻവാസ് നിറം മാറ്റുക"
+  },
+  "topbar_upload": {
+    "message": "അപ്‌ലോഡ് ചെയ്യുക"
+  },
+  "topbar_size": {
+    "message": "വലുപ്പം"
+  },
+  "topbar_sort_none": {
+    "message": "ഒന്നുമില്ല"
+  },
+  "topbar_sort_size_asc": {
+    "message": "ഫയൽ വലുപ്പം: കുറഞ്ഞതിൽ നിന്ന് കൂടിയതിലേക്ക്"
+  },
+  "topbar_sort_size_desc": {
+    "message": "ഫയൽ വലുപ്പം: കൂടിയതിൽ നിന്ന് കുറഞ്ഞതിലേക്ക്"
+  },
+  "topbar_sort": {
+    "message": "അടുക്കുക"
+  },
+  "topbar_sort_last_asc": {
+    "message": "അവസാനം എഡിറ്റ് ചെയ്തത്: പുതിയവ"
+  },
+  "topbar_sort_last_desc": {
+    "message": "അവസാനം എഡിറ്റ് ചെയ്തത്: പഴയവ"
+  },
+  "topbar_color_tooltip": {
+    "message": "വർണ്ണ മോഡ്"
+  },
+  "topbar_color": {
+    "message": "വർണ്ണ മോഡ് മാറ്റുക"
+  },
+  "topbar_view": {
+    "message": "കാഴ്ച"
+  },
+  "topbar_hide_cors": {
+    "message": "CORS നിയന്ത്രിതമായവ മറയ്ക്കുക"
+  },
+  "topbar_collection": {
+    "message": "ശേഖരം"
+  },
+  "sidebar_create_new": {
+    "message": "പുതിയ ശേഖരം സൃഷ്ടിക്കുക"
+  },
+  "sidebar_name": {
+    "message": "പേര്"
+  },
+  "sidebar_upload_files": {
+    "message": "ഫയലുകൾ അപ്‌ലോഡ് ചെയ്യുക"
+  },
+  "sidebar_drag_files": {
+    "message": "അല്ലെങ്കിൽ വലിച്ചിടുക"
+  },
+  "sidebar_file_limit": {
+    "message": "10mb വരെയുള്ള SVG ഫയലുകൾ"
+  },
+  "sidebar_item": {
+    "message": "ഇനം"
+  },
+  "sidebar_uploaded": {
+    "message": "അപ്‌ലോഡ് ചെയ്തു"
+  },
+  "sidebar_create_collection": {
+    "message": "ശേഖരം സൃഷ്ടിക്കുക"
+  },
+  "sidebar_cancel": {
+    "message": "റദ്ദാക്കുക"
+  },
+  "sidebar_close": {
+    "message": "സൈഡ്ബാർ അടയ്ക്കുക"
+  },
+  "sidebar_reset": {
+    "message": "എൻവയോൺമെന്റ് റീസെറ്റ് ചെയ്യുക"
+  },
+  "sidebar_review": {
+    "message": "ഒരു അവലോകനം എഴുതുക"
+  },
+  "sidebar_support": {
+    "message": "SVG Gobbler-നെ പിന്തുണയ്ക്കുക"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler സൗജന്യവും"
+  },
+  "sidebar_open": {
+    "message": "ഓപ്പൺ സോഴ്‌സുമാണ്"
+  },
+  "sidebar_support_2": {
+    "message": "പൂർണ്ണമായും നല്ല വൈബുകളിലാണ് പ്രവർത്തിക്കുന്നത്. നിങ്ങൾക്ക് എന്തെങ്കിലും പ്രശ്നം നേരിടുന്നുണ്ടെങ്കിലോ ഏതെങ്കിലും ഫീച്ചർ ആവശ്യമുണ്ടെങ്കിലോ, മോശം അവലോകനം നൽകുന്നതിന് മുമ്പ് പരിഹരിക്കാനായി ദയവായി ഒരു ഇഷ്യൂ ഉന്നയിക്കുകയോ ross@rossmoody.com എന്ന വിലാസത്തിലേക്ക് ഇമെയിൽ അയയ്ക്കുകയോ ചെയ്യുക."
+  },
+  "sidebar_support_3": {
+    "message": "നിങ്ങൾക്ക് SVG Gobbler ഇഷ്ടമാണെങ്കിൽ, മറ്റുള്ളവർക്ക് ഇത് കണ്ടെത്താൻ സഹായിക്കുന്നതിന് ഒരു അവലോകനം എഴുതുന്നത് പരിഗണിക്കുക."
+  },
+  "sidebar_support_submit": {
+    "message": "അവലോകനം സമർപ്പിക്കുക"
+  },
+  "sidebar_new_collection": {
+    "message": "പുതിയ ശേഖരം"
+  },
+  "sidebar_settings": {
+    "message": "ക്രമീകരണങ്ങൾ"
+  },
+  "export_apply": {
+    "message": "പ്രയോഗിക്കുക"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "ആട്രിബ്യൂട്ടുകൾ വൃത്തിയാക്കുക"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "ആട്രിബ്യൂട്ട് മൂല്യങ്ങളിൽ നിന്ന് അനാവശ്യ സ്‌പേസുകൾ നീക്കം ചെയ്യുന്നു. ഇത് ആട്രിബ്യൂട്ട് കീകൾ മാറ്റുകയോ, ഒപ്റ്റിമൈസേഷന് ശേഷം മൂല്യം ശൂന്യമായാലും അവ നീക്കം ചെയ്യുകയോ ചെയ്യില്ല."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "enable-background വൃത്തിയാക്കുക"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "filter എലമെന്റിൽ ഉപയോഗിച്ചിട്ടില്ലെങ്കിൽ enable-background ആട്രിബ്യൂട്ട് നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_cleanupIDs": {
+    "message": "ID-കൾ വൃത്തിയാക്കുക"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "ഉപയോഗിക്കാത്ത ID-കൾ നീക്കം ചെയ്യുകയും മറ്റ് എലമെന്റുകൾ റഫർ ചെയ്യുന്ന ID-കൾ ചുരുക്കുകയും ചെയ്യുന്നു."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "സംഖ്യാ മൂല്യങ്ങൾ വൃത്തിയാക്കുക"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "സംഖ്യാ മൂല്യങ്ങൾ റൗണ്ട് ചെയ്യുകയും, യൂണിറ്റ് 'px' ആണെങ്കിൽ അത് ഡിഫോൾട്ടായതിനാൽ നീക്കം ചെയ്യുകയും ചെയ്യുന്നു."
+  },
+  "svgo_collapsGroups": {
+    "message": "ഗ്രൂപ്പുകൾ ചുരുക്കുക"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "ഫലത്തിൽ ഒന്നും ചെയ്യാത്ത ഗ്രൂപ്പുകൾ കണ്ടെത്തി, അവയുടെ ഉള്ളടക്കം നിലനിർത്തിക്കൊണ്ട് പരത്തുന്നു."
+  },
+  "svgo_convertColors": {
+    "message": "നിറങ്ങൾ പരിവർത്തനം ചെയ്യുക"
+  },
+  "svgo_convertColors_desc": {
+    "message": "വർണ്ണ റഫറൻസുകളെ ഏറ്റവും ചെറിയ തുല്യരൂപത്തിലേക്ക് പരിവർത്തനം ചെയ്യുന്നു."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "ദീർഘവൃത്തത്തെ വൃത്തമാക്കുക"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "തുല്യ ആരങ്ങളുള്ള ദീർഘവൃത്തങ്ങളെ വൃത്തങ്ങളാക്കി മാറ്റുന്നു."
+  },
+  "svgo_convertPathData": {
+    "message": "പാത്ത് ഡാറ്റ പരിവർത്തനം ചെയ്യുക"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "<path>, <glyph>, <missing-glyph> എലമെന്റുകളിലെ പാത്ത് കമാൻഡുകൾ ഒപ്റ്റിമൈസ് ചെയ്യുന്നു. d ആട്രിബ്യൂട്ടിൽ ഉപയോഗിക്കുന്ന വാക്യഘടനയാണ് പാത്ത് കമാൻഡുകൾ; ഓരോ അക്ഷരവും പാത്തുകൾ വരയ്ക്കാനുള്ള ഒരു നിർദ്ദേശത്തെ പ്രതിനിധീകരിക്കുന്നു."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "ആകൃതിയെ പാത്താക്കുക"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "അടിസ്ഥാന ആകൃതികളെ <path> എലമെന്റുകളാക്കി മാറ്റുന്നു."
+  },
+  "svgo_convertTransform": {
+    "message": "ട്രാൻസ്ഫോം പരിവർത്തനം ചെയ്യുക"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "ഒന്നിലധികം ട്രാൻസ്ഫോമുകളെ ഒന്നാക്കി ചുരുക്കുകയും മാട്രിക്സുകളെ ചെറിയ അപരനാമങ്ങളാക്കി മാറ്റുകയും ചെയ്യുന്നു"
+  },
+  "svgo_inlineStyles": {
+    "message": "സ്റ്റൈലുകൾ ഇൻലൈൻ ചെയ്യുക"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "<style> എലമെന്റുകളിൽ നിന്നുള്ള സ്റ്റൈലുകൾ പൊരുത്തപ്പെടുന്ന എലമെന്റുകളുടെ style ആട്രിബ്യൂട്ടിലേക്ക് ലയിപ്പിക്കുന്നു"
+  },
+  "svgo_mergePaths": {
+    "message": "പാത്തുകൾ ലയിപ്പിക്കുക"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "ഒരേ ആട്രിബ്യൂട്ടുകളുള്ള ഒന്നിലധികം പാത്തുകളെ ഒന്നായോ ഒരു <g> എലമെന്റായോ ലയിപ്പിക്കുന്നു"
+  },
+  "svgo_mergeStyles": {
+    "message": "സ്റ്റൈലുകൾ ലയിപ്പിക്കുക"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "ഒന്നിലധികം style എലമെന്റുകളെ ഒന്നായി ലയിപ്പിക്കുന്നു"
+  },
+  "svgo_minifyStyles": {
+    "message": "സ്റ്റൈലുകൾ ചെറുതാക്കുക"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "CSSO ഉപയോഗിച്ച് <style> എലമെന്റുകൾ ചെറുതാക്കുന്നു"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "എലമെന്റ് ആട്രിബ്യൂട്ടുകൾ ഗ്രൂപ്പിലേക്ക് നീക്കുക"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "എലമെന്റുകളുടെ ആട്രിബ്യൂട്ടുകൾ അവയെ ഉൾക്കൊള്ളുന്ന ഗ്രൂപ്പിലേക്ക് നീക്കുന്നു"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "ഗ്രൂപ്പ് ആട്രിബ്യൂട്ടുകൾ എലമെന്റുകളിലേക്ക് നീക്കുക"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "ചില ഗ്രൂപ്പ് ആട്രിബ്യൂട്ടുകൾ ഉള്ളിലുള്ള എലമെന്റുകളിലേക്ക് നീക്കുന്നു"
+  },
+  "svgo_removeComments": {
+    "message": "കമന്റുകൾ നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeComments_desc": {
+    "message": "ഡോക്യുമെന്റിൽ നിന്ന് XML കമന്റുകൾ നീക്കം ചെയ്യുന്നു. '<!--', '-->' എന്നിവയ്ക്കിടയിലുള്ള ഉള്ളടക്കമാണ് XML കമന്റുകൾ; അവ റെൻഡറിംഗിനെ ബാധിക്കില്ല"
+  },
+  "svgo_removeDesc": {
+    "message": "വിവരണം നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "<desc> എലമെന്റ് ശൂന്യമാണെങ്കിലോ എഡിറ്റർ ആട്രിബ്യൂഷൻ മാത്രം ഉള്ളതായി തോന്നുന്നെങ്കിലോ അത് ഡോക്യുമെന്റിൽ നിന്ന് നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_removeDoctype": {
+    "message": "doctype നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "DOCTYPE എന്നും അറിയപ്പെടുന്ന ഡോക്യുമെന്റ് ടൈപ്പ് ഡെഫനിഷൻ svg-യിൽ നിന്ന് നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "എഡിറ്ററിന്റെ നെയിംസ്‌പേസ് ഡാറ്റ നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "ജനപ്രിയ വെക്റ്റർ എഡിറ്റിംഗ് സോഫ്റ്റ്‌വെയറുകളുമായി ബന്ധപ്പെട്ട എല്ലാ XML നെയിംസ്‌പേസുകളും എലമെന്റുകളും ആട്രിബ്യൂട്ടുകളും നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "ശൂന്യമായ ആട്രിബ്യൂട്ടുകൾ നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "ശൂന്യ മൂല്യങ്ങളുള്ള ആട്രിബ്യൂട്ടുകൾ നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "ശൂന്യമായ കണ്ടെയ്‌നറുകൾ നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "ചൈൽഡ് എലമെന്റുകളോ അർത്ഥവത്തായ ആട്രിബ്യൂട്ടുകളോ ഇല്ലാത്ത കണ്ടെയ്‌നർ എലമെന്റുകൾ ഡോക്യുമെന്റിൽ നിന്ന് നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_removeEmptyText": {
+    "message": "ശൂന്യമായ ടെക്സ്റ്റ് നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "അർത്ഥവത്തായ ആട്രിബ്യൂട്ടുകളില്ലാത്ത ടെക്സ്റ്റ് എലമെന്റുകൾ നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "മറഞ്ഞിരിക്കുന്ന എലമെന്റുകൾ നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "ഡോക്യുമെന്റിൽ നിന്ന് മറഞ്ഞിരിക്കുന്നതോ അദൃശ്യമോ ആയ എലമെന്റുകൾ നീക്കം ചെയ്യുന്നു. 0 വീതിയും ഉയരവും നിർവചിച്ചിട്ടുള്ള എലമെന്റുകളോ CSS ഉപയോഗിച്ച് മറച്ച എലമെന്റുകളോ ആകാം ഇവ"
+  },
+  "svgo_removeMetadata": {
+    "message": "മെറ്റാഡാറ്റ നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "ഡോക്യുമെന്റിൽ നിന്ന് <metadata> എലമെന്റ് നീക്കം ചെയ്യുന്നു. മെറ്റാഡാറ്റ റെൻഡറിംഗിനെ ബാധിക്കില്ല. ഒപ്റ്റിമൈസേഷൻ കാഴ്ചപ്പാടിൽ, ഇവ എപ്പോഴും സുരക്ഷിതമായി നീക്കം ചെയ്യാം"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "പാരമ്പര്യമായി ലഭിക്കാത്ത ഗ്രൂപ്പ് ആട്രിബ്യൂട്ടുകൾ നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "ചൈൽഡ് എലമെന്റുകൾക്ക് പാരമ്പര്യമായി ലഭിക്കാത്ത ഗ്രൂപ്പ് പ്രസന്റേഷൻ ആട്രിബ്യൂട്ടുകൾ നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_removeTitle": {
+    "message": "ശീർഷകം നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "ഡോക്യുമെന്റിൽ നിന്ന് <title> എലമെന്റ് നീക്കം ചെയ്യുന്നു."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "അജ്ഞാതവും ഡിഫോൾട്ടും ആയവ നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "അജ്ഞാത എലമെന്റുകളും ആട്രിബ്യൂട്ടുകളും, ഡിഫോൾട്ട് മൂല്യത്തിൽ സജ്ജമാക്കിയ ആട്രിബ്യൂട്ടുകളും നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "ഉപയോഗിക്കാത്ത നെയിംസ്‌പേസുകൾ നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "ഡോക്യുമെന്റിൽ നിന്ന് ഉപയോഗിക്കാത്ത നെയിംസ്‌പേസ് പ്രഖ്യാപനങ്ങൾ നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "ഉപയോഗശൂന്യമായ defs നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "റഫർ ചെയ്യാൻ ID ഇല്ലാത്ത <defs> എലമെന്റിന്റെ ചൈൽഡ് എലമെന്റുകൾ നീക്കം ചെയ്യുന്നു."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "ഉപയോഗശൂന്യമായ stroke, fill നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "ഉപയോഗശൂന്യമായ stroke, fill ആട്രിബ്യൂട്ടുകൾ നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "XML നിർദ്ദേശങ്ങൾ നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "XML പ്രോസസ്സിംഗ് നിർദ്ദേശങ്ങൾ നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_sortAttrs": {
+    "message": "ആട്രിബ്യൂട്ടുകൾ അടുക്കുക"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "ഡോക്യുമെന്റിലെ എല്ലാ എലമെന്റുകളിലെയും ആട്രിബ്യൂട്ടുകൾ അടുക്കുന്നു. ഇത് SVG-യുടെ വലുപ്പം കുറയ്ക്കില്ല, പക്ഷേ വായനാക്ഷമത മെച്ചപ്പെടുത്തുകയും കംപ്രഷൻ അൽഗോരിതങ്ങളുടെ പ്രകടനം മെച്ചപ്പെടുത്തുകയും ചെയ്തേക്കാം"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "defs ചൈൽഡ് എലമെന്റുകൾ അടുക്കുക"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "'<defs>' എലമെന്റിലെ എല്ലാ ചൈൽഡ് എലമെന്റുകളും അടുക്കുന്നു. ഇത് SVG-യുടെ വലുപ്പം കുറയ്ക്കില്ല, പക്ഷേ കംപ്രഷൻ അൽഗോരിതങ്ങളുടെ പ്രകടനം മെച്ചപ്പെടുത്തിയേക്കാം"
+  },
+  "svgo_removeViewBox": {
+    "message": "viewBox നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "ഉയരവും വീതിയും ഒന്നുതന്നെയാകുമ്പോൾ viewBox ആട്രിബ്യൂട്ട് നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "മൂല്യങ്ങളുടെ ലിസ്റ്റ് വൃത്തിയാക്കുക"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "viewBox, enable-background, points പോലുള്ള ആട്രിബ്യൂട്ടുകളിലെ സംഖ്യാ മൂല്യങ്ങൾ റൗണ്ട് ചെയ്യുന്നു"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "ഒറ്റ സ്റ്റോപ്പ് ഗ്രേഡിയന്റുകൾ പരിവർത്തനം ചെയ്യുക"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "ഫലത്തിൽ ഒറ്റ നിറമായ <linearGradient>, <radialGradient> നോഡുകളെ ആ നിറമാക്കി മാറ്റുന്നു"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "സ്റ്റൈലിനെ ആട്രിബ്യൂട്ടുകളാക്കുക"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "എലമെന്റ് സ്റ്റൈലുകളിലെ പ്രസന്റേഷൻ ആട്രിബ്യൂട്ടുകളെ തുല്യമായ XML ആട്രിബ്യൂട്ടാക്കി മാറ്റുന്നു"
+  },
+  "svgo_prefixIds": {
+    "message": "ID-കൾക്ക് പ്രിഫിക്‌സ് ചേർക്കുക"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "എലമെന്റ് ID-കൾക്കും class നാമങ്ങൾക്കും നൽകിയ ഫയൽ നാമം പ്രിഫിക്‌സായി ചേർക്കുന്നു. ഡിഫോൾട്ട് 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "അളവുകൾ നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "ഏറ്റവും മുകളിലെ <svg> എലമെന്റിൽ width, height ആട്രിബ്യൂട്ടുകൾ ഉണ്ടെങ്കിൽ അവ നീക്കം ചെയ്യുകയും viewBox ആട്രിബ്യൂട്ട് ഇല്ലെങ്കിൽ അത് ചേർക്കുകയും ചെയ്യുന്നു"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "ക്യാൻവാസിന് പുറത്തുള്ള പാത്തുകൾ നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "viewBox-ന് പുറത്ത് വരച്ച <path> എലമെന്റുകൾ നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_removeRasterImages": {
+    "message": "റാസ്റ്റർ ചിത്രങ്ങൾ നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "ഡോക്യുമെന്റിൽ നിന്ന് ഇൻലൈൻ JPEG, PNG, GIF ചിത്രങ്ങൾ നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_removeScriptElement": {
+    "message": "script എലമെന്റുകൾ നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "ഡോക്യുമെന്റിൽ നിന്ന് <script> എലമെന്റുകൾ നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_removeStyleElement": {
+    "message": "style എലമെന്റുകൾ നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "ഡോക്യുമെന്റിൽ നിന്ന് <style> എലമെന്റുകൾ നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_removeXMLNS": {
+    "message": "XMLNS നീക്കം ചെയ്യുക"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "ഡോക്യുമെന്റിലെ ഏറ്റവും മുകളിലെ <svg> എലമെന്റിൽ നിന്ന് xmlns ആട്രിബ്യൂട്ട് നീക്കം ചെയ്യുന്നു"
+  },
+  "svgo_reusePaths": {
+    "message": "പാത്തുകൾ പുനരുപയോഗിക്കുക"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "സമാനമായ പാത്തുകൾക്കായി ഒരു നിർവചനം സൃഷ്ടിക്കുകയും, <path> എലമെന്റുകളെ ഒരൊറ്റ <path> നിർവചനത്തെ റഫർ ചെയ്യുന്ന <use> എലമെന്റുകളാക്കി മാറ്റുകയും ചെയ്യുന്നു"
+  },
+  "zoom_in": {
+    "message": "സൂം ഇൻ"
+  },
+  "zoom_out": {
+    "message": "സൂം ഔട്ട്"
+  },
+  "name": {
+    "message": "പേര്"
+  },
+  "export_prefix_names": {
+    "message": "ഫയൽ നാമങ്ങൾക്ക് പ്രിഫിക്‌സ് ചേർക്കുക"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "ബന്ധപ്പെട്ട ഐക്കൺ നാമങ്ങളെ ക്രമനമ്പറുള്ള പ്രിഫിക്‌സ് ഉപയോഗിച്ച് മാറ്റിസ്ഥാപിക്കുക"
+  },
+  "settings_merge_label": {
+    "message": "ഒരേ ഉറവിട URL ഉള്ള ശേഖരങ്ങൾ ലയിപ്പിക്കുക"
+  },
+  "settings_merge_tooltip": {
+    "message": "ഒരേ ഉറവിട URL പങ്കിടുന്ന സമാന SVG-കളുള്ള ശേഖരങ്ങൾ സ്വയമേവ ലയിപ്പിക്കുക"
+  },
+  "settings_importing": {
+    "message": "ഇമ്പോർട്ട്"
+  },
+  "settings_importing_desc": {
+    "message": "ശേഖരങ്ങൾ ഇമ്പോർട്ട് ചെയ്യുന്നതിനുള്ള ഡിഫോൾട്ട് കോൺഫിഗറേഷൻ ക്രമീകരണങ്ങൾ."
+  },
+  "settings_collections_title": {
+    "message": "ശേഖരങ്ങൾ"
+  },
+  "settings_collections_desc": {
+    "message": "ഡാറ്റയ്ക്കും ശേഖര ചരിത്രത്തിനുമുള്ള ക്രമീകരണങ്ങളും കോൺഫിഗറേഷൻ ഓപ്ഷനുകളും"
+  },
+  "settings_reset_title": {
+    "message": "SVG Gobbler റീസെറ്റ് ചെയ്യുക"
+  },
+  "settings_reset_desc": {
+    "message": "SVG Gobbler-മായി ബന്ധപ്പെട്ട എല്ലാ ശേഖരങ്ങളും ഡാറ്റയും ലോക്കൽ സ്റ്റോറേജിൽ നിന്ന് മായ്ക്കുക. ഇത് SVG Gobbler-നെ പ്രാരംഭ നിലയിലേക്ക് റീസെറ്റ് ചെയ്യും"
+  },
+  "settings_reset_action": {
+    "message": "SVG Gobbler റീസെറ്റ് ചെയ്യുക"
+  },
+  "settings_export_data": {
+    "message": "ഡാറ്റ JSON ആയി എക്‌സ്‌പോർട്ട് ചെയ്യുക"
+  },
+  "settings_export_data_desc": {
+    "message": "SVG Gobbler-മായി ബന്ധപ്പെട്ട എല്ലാ ശേഖരങ്ങളും ഡാറ്റയും ഒരു JSON ഫയലായി എക്‌സ്‌പോർട്ട് ചെയ്യുക."
+  },
+  "settings_export_all_svg_title": {
+    "message": "SVG-കൾ zip ആയി എക്‌സ്‌പോർട്ട് ചെയ്യുക"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "എല്ലാ ശേഖരങ്ങളിൽ നിന്നുമുള്ള മുഴുവൻ ഡാറ്റയും SVG ആയി ഒരു zip ഫയലിൽ ഡൗൺലോഡ് ചെയ്യുക."
+  },
+  "settings_export_all_svg_button": {
+    "message": "SVG-കൾ എക്‌സ്‌പോർട്ട് ചെയ്യുക"
+  },
+  "onboarding_card_color": {
+    "message": "വെളുത്ത SVG-കൾ കാണാൻ ബുദ്ധിമുട്ടുണ്ടോ? ക്യാൻവാസ് നിറം മാറ്റൂ 🎨"
+  },
+  "paste_cue_title": {
+    "message": "നിങ്ങൾക്ക് ഇവിടെ SVG-കൾ പേസ്റ്റ് ചെയ്യാമെന്ന് അറിയാമോ?"
+  },
+  "paste_cue_desc": {
+    "message": "ശേഖര കാഴ്ചയിലേക്ക് നേരിട്ട് പേസ്റ്റ് ചെയ്ത് ഏത് ശേഖരത്തിലേക്കും SVG-കൾ വേഗത്തിൽ ചേർക്കുക."
+  },
+  "paste_cue_action": {
+    "message": "പൂർത്തിയായി"
+  },
+  "view_always_show_size": {
+    "message": "SVG ഫയൽ വലുപ്പങ്ങൾ കാണിക്കുക"
+  },
+  "download_all": {
+    "message": "എല്ലാം ഡൗൺലോഡ് ചെയ്യുക"
+  },
+  "selected": {
+    "message": "തിരഞ്ഞെടുത്തു"
+  },
+  "export_download_sprite": {
+    "message": "ഡൗൺലോഡ് ചെയ്യുക"
+  },
+  "export_sprite_prefix": {
+    "message": "ID പ്രിഫിക്‌സ്"
+  },
+  "export_sprite_suffix": {
+    "message": "ID സഫിക്‌സ്"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "ഓരോ ഐക്കണിന്റെയും ID-ക്ക് ഒരു പ്രിഫിക്‌സ് ചേർക്കുക"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "ഓരോ ഐക്കണിന്റെയും ID-ക്ക് ഒരു സഫിക്‌സ് ചേർക്കുക"
+  },
+  "view_show_name": {
+    "message": "SVG നാമങ്ങൾ കാണിക്കുക"
+  },
+  "view_show_feature_notice": {
+    "message": "പുതിയ കാഴ്ചകൾ!"
+  },
+  "sidebar_feedback": {
+    "message": "ഫീഡ്‌ബാക്ക് അയയ്ക്കുക"
+  },
+  "feedback_email": {
+    "message": "ഇമെയിൽ"
+  },
+  "feedback_email_optional": {
+    "message": "(ഓപ്ഷണൽ)"
+  },
+  "feedback_feedback": {
+    "message": "ഫീഡ്‌ബാക്ക്"
+  },
+  "feedback_email_optional_description": {
+    "message": "ഡെവലപ്പറിൽ നിന്ന് മറുപടിയും ഫീഡ്‌ബാക്കിന് ക്രെഡിറ്റും വേണമെങ്കിൽ"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "അക്ഷരമാലാക്രമം: A മുതൽ Z വരെ"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "അക്ഷരമാലാക്രമം: Z മുതൽ A വരെ"
+  },
+  "settings_sort_collections_label": {
+    "message": "ശേഖരങ്ങൾ അക്ഷരമാലാക്രമത്തിൽ അടുക്കുക"
+  },
+  "settings_sort_collections_desc": {
+    "message": "SVG Gobbler ലോഞ്ച് ചെയ്യുമ്പോഴെല്ലാം സൈഡ്ബാറിലെ ശേഖരങ്ങൾ സ്വയമേവ അക്ഷരമാലാക്രമത്തിൽ അടുക്കുക"
+  },
+  "settings_export_title": {
+    "message": "എക്‌സ്‌പോർട്ട്"
+  },
+  "settings_export__desc": {
+    "message": "SVG Gobbler-നുള്ളിൽ നിന്ന് തന്നെ ഡാറ്റ വിവിധ ഫോർമാറ്റുകളിൽ നിയന്ത്രിക്കുകയും എക്‌സ്‌പോർട്ട് ചെയ്യുകയും ചെയ്യുക."
+  },
+  "edit_apply": {
+    "message": "പ്രയോഗിക്കുക"
+  },
+  "edit_applied": {
+    "message": "പ്രയോഗിച്ചു"
+  },
+  "edit_properties": {
+    "message": "പ്രോപ്പർട്ടികൾ"
+  },
+  "edit_custom_name": {
+    "message": "ഇഷ്ടാനുസൃത പ്രോപ്പർട്ടി നാമം"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "SVG എലമെന്റിൽ പ്രയോഗിക്കേണ്ട പ്രോപ്പർട്ടിയുടെ പേര്"
+  },
+  "edit_custom_value": {
+    "message": "ഇഷ്ടാനുസൃത പ്രോപ്പർട്ടി മൂല്യം"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "SVG എലമെന്റിൽ പ്രയോഗിക്കേണ്ട പ്രോപ്പർട്ടിയുടെ മൂല്യം"
+  },
+  "edit_reset": {
+    "message": "റീസെറ്റ് ചെയ്യുക"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Class"
+  },
+  "edit_style": {
+    "message": "Style"
+  },
+  "edit_height": {
+    "message": "ഉയരം"
+  },
+  "edit_width": {
+    "message": "വീതി"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Fill"
+  },
+  "edit_id_tooltip": {
+    "message": "തിരഞ്ഞെടുത്ത SVG-കളുടെ id പ്രോപ്പർട്ടിയിൽ പ്രയോഗിക്കേണ്ട സ്ട്രിംഗ്. നിലവിലുള്ള id മാറ്റിസ്ഥാപിക്കും"
+  },
+  "edit_class_tooltip": {
+    "message": "തിരഞ്ഞെടുത്ത SVG-കളുടെ class പ്രോപ്പർട്ടിയിൽ പ്രയോഗിക്കേണ്ട സ്ട്രിംഗ്. നിലവിലുള്ള class മാറ്റിസ്ഥാപിക്കും"
+  },
+  "edit_style_tooltip": {
+    "message": "തിരഞ്ഞെടുത്ത SVG-കളുടെ style പ്രോപ്പർട്ടിയിൽ പ്രയോഗിക്കേണ്ട സ്ട്രിംഗ്. നിലവിലുള്ള style മാറ്റിസ്ഥാപിക്കും"
+  },
+  "edit_height_tooltip": {
+    "message": "തിരഞ്ഞെടുത്ത SVG-കളുടെ height പ്രോപ്പർട്ടിയിൽ പ്രയോഗിക്കേണ്ട സ്ട്രിംഗ്. നിലവിലുള്ള height മാറ്റിസ്ഥാപിക്കും"
+  },
+  "edit_width_tooltip": {
+    "message": "തിരഞ്ഞെടുത്ത SVG-കളുടെ width പ്രോപ്പർട്ടിയിൽ പ്രയോഗിക്കേണ്ട സ്ട്രിംഗ്. നിലവിലുള്ള width മാറ്റിസ്ഥാപിക്കും"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "തിരഞ്ഞെടുത്ത SVG-കളുടെ viewBox പ്രോപ്പർട്ടിയിൽ പ്രയോഗിക്കേണ്ട സ്ട്രിംഗ്. നിലവിലുള്ള viewBox മാറ്റിസ്ഥാപിക്കും"
+  },
+  "edit_fill_tooltip": {
+    "message": "തിരഞ്ഞെടുത്ത SVG-കളുടെ fill പ്രോപ്പർട്ടിയിൽ പ്രയോഗിക്കേണ്ട സ്ട്രിംഗ്. നിലവിലുള്ള fill മാറ്റിസ്ഥാപിക്കും"
+  },
+  "drop_files": {
+    "message": "ഫയലുകൾ ഇടുക"
+  },
+  "to_upload": {
+    "message": "അപ്‌ലോഡ് ചെയ്യാൻ"
+  },
+  "launch_gobbler": {
+    "message": "SVG Gobbler ലോഞ്ച് ചെയ്യുന്നു"
+  },
+  "launch_gobbler_desc": {
+    "message": "എക്സ്റ്റൻഷൻ എങ്ങനെ ലോഞ്ച് ചെയ്യണം എന്നതിനുള്ള ക്രമീകരണങ്ങൾ"
+  },
+  "context_title": {
+    "message": "സന്ദർഭ മെനുവിൽ SVG Gobbler കാണിക്കുക"
+  },
+  "context_desc": {
+    "message": "പേജിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യുമ്പോൾ സന്ദർഭ മെനുവിൽ എക്സ്റ്റൻഷൻ ലോഞ്ച് ചെയ്യാനുള്ള ഓപ്ഷൻ കാണിക്കുക"
+  },
+  "storage_warning_title": {
+    "message": "സ്റ്റോറേജ് ഏകദേശം നിറഞ്ഞു"
+  },
+  "storage_warning_desc": {
+    "message": "പിശകുകൾ ഒഴിവാക്കാൻ ശേഖരങ്ങൾ ഇല്ലാതാക്കുക."
+  },
+  "storage_error_title": {
+    "message": "മാറ്റങ്ങൾ സംരക്ഷിക്കാനായില്ല"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler-ന് ബ്രൗസർ സ്റ്റോറേജിലേക്ക് എഴുതാനായില്ല. പേജ് വീണ്ടും ലോഡ് ചെയ്യുമ്പോൾ നിങ്ങളുടെ ഏറ്റവും പുതിയ മാറ്റം നഷ്ടപ്പെട്ടേക്കാം."
+  }
+}

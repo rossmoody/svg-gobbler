@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "தொகுப்பை நீக்கும் முன் உறுதிப்படுத்தல் உரையாடலைக் காட்டு"
+  },
+  "confirm_delete": {
+    "message": "தொகுப்பை நீக்குவதை உறுதிப்படுத்து"
+  },
+  "copy_base64_uri": {
+    "message": "base64 URI-ஐ நகலெடு"
+  },
+  "copy_uri": {
+    "message": "தரவு URI-ஐ நகலெடு"
+  },
+  "you_sure": {
+    "message": "நிச்சயமாக அகற்ற விரும்புகிறீர்களா"
+  },
+  "undone": {
+    "message": "இந்தச் செயலைச் செயல்தவிர்க்க முடியாது."
+  },
+  "remove": {
+    "message": "அகற்று"
+  },
+  "cancel": {
+    "message": "ரத்துசெய்"
+  },
+  "optimize": {
+    "message": "மேம்படுத்து"
+  },
+  "optimized": {
+    "message": "மேம்படுத்தப்பட்டது"
+  },
+  "empty_title": {
+    "message": "SVG-கள் எதுவும் இல்லை"
+  },
+  "empty_desc": {
+    "message": "இந்தத் தொகுப்பில் பதிவேற்ற, SVG-களைத் தேர்ந்தெடுக்கவும் அல்லது இந்தப் பகுதிக்கு இழுத்து வரவும்"
+  },
+  "empty_action": {
+    "message": "SVG-களைப் பதிவேற்று"
+  },
+  "error_title": {
+    "message": "அச்சச்சோ! ஒரு பிழை ஏற்பட்டது"
+  },
+  "error_desc": {
+    "message": "இந்தப் பிழை ஏற்பட்டபோது பகிர விரும்பும் பயனுள்ள விவரங்கள் அல்லது மூலப் பக்க URL-களை வழங்கவும், அதைச் சரிசெய்ய உதவும்"
+  },
+  "error_action": {
+    "message": "புதுப்பி"
+  },
+  "error_primary_action": {
+    "message": "அனுப்பு"
+  },
+  "error_input_label": {
+    "message": "பிழை விவரங்கள்"
+  },
+  "feedback_title": {
+    "message": "சுருக்கமாக, SVG Gobbler-இல் இல்லாத ஒரு அம்சம் எது என நினைக்கிறீர்கள்?"
+  },
+  "feedback_placeholder": {
+    "message": "SVG Gobbler இதைச் செய்ய முடிந்தால் நன்றாக இருக்கும்..."
+  },
+  "feedback_primary_action": {
+    "message": "சமர்ப்பி"
+  },
+  "feedback_secondary_action": {
+    "message": "ரத்துசெய்"
+  },
+  "no_results_title": {
+    "message": "காட்ட SVG-கள் இல்லை"
+  },
+  "no_results_desc": {
+    "message": "SVG-களைக் காட்ட உங்கள் வடிகட்டி, தேடல் அல்லது காட்சி அமைப்புகளை மாற்றிப் பாருங்கள்"
+  },
+  "review_title": {
+    "message": "ஒரு சிறிய மதிப்பாய்வுக்கு நேரம் உள்ளதா?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler இலவசமானது மற்றும் திறந்த மூலமானது. 5 நட்சத்திரங்களுடன் மற்றவர்கள் இதைக் கண்டறிய உதவுங்கள்."
+  },
+  "review_primary_action": {
+    "message": "மதிப்பாய்வு செய்"
+  },
+  "review_secondary_action": {
+    "message": "நிராகரி"
+  },
+  "card_open": {
+    "message": "திற"
+  },
+  "card_tooltip_cors": {
+    "message": "இந்த SVG குறுக்கு-மூல வளப் பகிர்விலிருந்து (CORS) கட்டுப்படுத்தப்பட்டுள்ளது, எனவே SVG Gobbler-இலிருந்து நேரடியாகத் திருத்தவோ ஏற்றுமதி செய்யவோ முடியாது"
+  },
+  "card_onboarding_context": {
+    "message": "சூழல் மெனுவுக்கு வலது கிளிக் செய்யவும்"
+  },
+  "card_action_copy": {
+    "message": "அசலை நகலெடு"
+  },
+  "card_action_copy_optimized": {
+    "message": "மேம்படுத்தியதை நகலெடு"
+  },
+  "card_action_download": {
+    "message": "அசலைப் பதிவிறக்கு"
+  },
+  "card_action_duplicate": {
+    "message": "நகல் உருவாக்கு"
+  },
+  "card_action_delete": {
+    "message": "நீக்கு"
+  },
+  "card_action_original": {
+    "message": "அசல்"
+  },
+  "card_action_optimized": {
+    "message": "மேம்படுத்தப்பட்டது"
+  },
+  "export_size": {
+    "message": "அளவு"
+  },
+  "export_quality": {
+    "message": "தரம்"
+  },
+  "export_optimize_exports": {
+    "message": "ஏற்றுமதிகளை மேம்படுத்து"
+  },
+  "export_pretty": {
+    "message": "அழகான வெளியீடு"
+  },
+  "export_floating": {
+    "message": "தசம துல்லியம்"
+  },
+  "export_filename": {
+    "message": "கோப்புப் பெயர்"
+  },
+  "export_filetype": {
+    "message": "கோப்பு வகை"
+  },
+  "export_export_filename": {
+    "message": "Zip கோப்புப் பெயர்"
+  },
+  "export_filename_prefix": {
+    "message": "கோப்பு முன்னொட்டு"
+  },
+  "export_prefix_tooltip": {
+    "message": "ஒவ்வொரு கோப்புப் பெயரின் தொடக்கத்திலும் சேர்க்கப்படும் முன்னொட்டு."
+  },
+  "export_copy_clipboard": {
+    "message": "கிளிப்போர்டுக்கு நகலெடு"
+  },
+  "export_copied": {
+    "message": "நகலெடுக்கப்பட்டது"
+  },
+  "export_download": {
+    "message": "பதிவிறக்கு"
+  },
+  "export_files": {
+    "message": "கோப்புகள்"
+  },
+  "export_export": {
+    "message": "ஏற்றுமதி"
+  },
+  "export_settings": {
+    "message": "அமைப்புகள்"
+  },
+  "main_copy": {
+    "message": "நகலெடு"
+  },
+  "main_copy_collection": {
+    "message": "உருப்படிகளைத் தொகுப்புக்கு நகலெடு"
+  },
+  "main_name": {
+    "message": "பெயர்"
+  },
+  "main_submit": {
+    "message": "சமர்ப்பி"
+  },
+  "main_cancel": {
+    "message": "ரத்துசெய்"
+  },
+  "main_delete": {
+    "message": "நீக்கு"
+  },
+  "main_move": {
+    "message": "நகர்த்து"
+  },
+  "main_move_collection": {
+    "message": "உருப்படிகளைத் தொகுப்புக்கு நகர்த்து"
+  },
+  "main_showing": {
+    "message": "காட்டப்படுகிறது"
+  },
+  "main_of": {
+    "message": "/"
+  },
+  "main_results": {
+    "message": "முடிவுகள்"
+  },
+  "main_select": {
+    "message": "தேர்ந்தெடு"
+  },
+  "main_all": {
+    "message": "அனைத்தும்"
+  },
+  "main_none": {
+    "message": "எதுவுமில்லை"
+  },
+  "main_load_more": {
+    "message": "மேலும் ஏற்று"
+  },
+  "upload_upload": {
+    "message": "பதிவேற்று"
+  },
+  "upload_file": {
+    "message": "கோப்பு"
+  },
+  "upload_clipboard": {
+    "message": "கிளிப்போர்டு"
+  },
+  "upload_upload_files": {
+    "message": "கோப்புகளைப் பதிவேற்று"
+  },
+  "upload_drag_files": {
+    "message": "அல்லது இழுத்து விடவும்"
+  },
+  "upload_file_limit": {
+    "message": "10mb வரையிலான SVG கோப்புகள்"
+  },
+  "upload_item": {
+    "message": "உருப்படி"
+  },
+  "upload_uploaded": {
+    "message": "பதிவேற்றப்பட்டது"
+  },
+  "upload_error": {
+    "message": "தவறான SVG, சரத்தைச் சரிபார்த்து மீண்டும் முயலவும்"
+  },
+  "details_optimize": {
+    "message": "மேம்படுத்து"
+  },
+  "details_format": {
+    "message": "வடிவமை"
+  },
+  "details_live": {
+    "message": "இது நேரலை எடிட்டர், குறியீட்டை மாற்றிப் பாருங்கள்"
+  },
+  "details_download": {
+    "message": "பதிவிறக்கு"
+  },
+  "details_settings": {
+    "message": "அமைப்புகள்"
+  },
+  "details_floating_tooltip": {
+    "message": "தசம எண்களின் துல்லியம். இந்த அளவுருவை ஆதரிக்கும் ஒவ்வொரு செருகுநிரலுக்கும் அனுப்பப்படும்."
+  },
+  "details_plugin": {
+    "message": "செருகுநிரல்கள்"
+  },
+  "details_set_default": {
+    "message": "இயல்புநிலையாக அமை"
+  },
+  "details_default": {
+    "message": "இயல்புநிலை அமைப்புகள்"
+  },
+  "details_svgo_default": {
+    "message": "SVGO இயல்புநிலை"
+  },
+  "details_deselect_all": {
+    "message": "அனைத்தையும் தேர்வுநீக்கு"
+  },
+  "details_preview": {
+    "message": "முன்னோட்டம்"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "தரவு URI"
+  },
+  "details_svgr": {
+    "message": "SVGR விருப்பங்கள்"
+  },
+  "details_component_name": {
+    "message": "கூறின் பெயர்"
+  },
+  "details_component_desc": {
+    "message": "ஏற்றுமதி செய்யப்படும் கூறின் பெயர்"
+  },
+  "details_dimensions": {
+    "message": "பரிமாணங்கள்"
+  },
+  "details_dimensions_desc": {
+    "message": "மூல SVG குறிச்சொல்லின் width மற்றும் height பண்புக்கூறுகளை வைத்திரு"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "மூல SVG குறிச்சொல்லுக்கு forward ref வழங்கு"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "அனைத்து SVG முனைகளையும் பெரிய எழுத்துகளாக மாற்றி, react-native-svg இறக்குமதிகளுடன் குறிப்பிட்ட வார்ப்புருவைப் பயன்படுத்து. ஆதரிக்கப்படாத அனைத்து முனைகளும் அகற்றப்படும்."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "TypeScript-க்கான வகை வரையறைகளை உருவாக்கு"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "ஏற்றுமதி செய்யப்படும் கூறை React.memo-இல் மூடு"
+  },
+  "details_background_color": {
+    "message": "பின்னணி நிறம்"
+  },
+  "details_svgr_error": {
+    "message": "SVGR கூறை உருவாக்குவதில் பிழை"
+  },
+  "details_are_you_sure": {
+    "message": "நிச்சயமாக வெளியேற விரும்புகிறீர்களா? உங்கள் மாற்றங்கள் இழக்கப்படும்."
+  },
+  "details_edit_svg": {
+    "message": "SVG-ஐத் திருத்து"
+  },
+  "details_reset_changes": {
+    "message": "மாற்றங்களை மீட்டமை"
+  },
+  "details_save_changes": {
+    "message": "மாற்றங்களைச் சேமி"
+  },
+  "onboarding_title": {
+    "message": "தொடங்குதல்"
+  },
+  "onboarding_new": {
+    "message": "புதியவை"
+  },
+  "onboarding_version": {
+    "message": "பதிப்பு 5"
+  },
+  "onboarding_desc": {
+    "message": "கருவிப்பட்டியில் உள்ள நீட்டிப்பு ஐகானைக் கிளிக் செய்வதன் மூலமோ, பக்கத்தில் வலது கிளிக் செய்து SVG Gobbler மெனு உருப்படியைத் தேர்ந்தெடுப்பதன் மூலமோ SVG Gobbler-ஐத் தொடங்கவும்."
+  },
+  "onboarding_launch": {
+    "message": "இந்தப் பக்கத்தை Gobble செய்"
+  },
+  "onboarding_visit": {
+    "message": "GitHub-ஐப் பார்வையிடு"
+  },
+  "settings_about": {
+    "message": "அறிமுகம்"
+  },
+  "settings_about_desc": {
+    "message": "SVG Gobbler நீட்டிப்பின் சிறு வரலாறும் அதை எப்படி ஆதரிப்பது என்பதும்."
+  },
+  "settings_contribute": {
+    "message": "பங்களி"
+  },
+  "settings_contribute_desc": {
+    "message": "SVG Gobbler நீட்டிப்பு திறந்த மூலமானது, மேலும்"
+  },
+  "settings_contribute_desc_2": {
+    "message": "GitHub-இல் பங்களிப்புக்குக் கிடைக்கிறது"
+  },
+  "settings_bug": {
+    "message": "பிழையைப் புகாரளி"
+  },
+  "settings_bug_desc": {
+    "message": "பிழையைச் சந்தித்தீர்களா அல்லது புதிய அம்சத்தைக் கோர விரும்புகிறீர்களா?"
+  },
+  "settings_open_issue": {
+    "message": "GitHub-இல் சிக்கலைப் பதிவுசெய்"
+  },
+  "settings_disclaimer": {
+    "message": "பொறுப்புத் துறப்பு"
+  },
+  "settings_disclaimer_desc": {
+    "message": "இந்தத் திறந்த மூல உலாவி நீட்டிப்பு, தனிப்பட்ட, கல்வி அல்லது முறையான தொழில்முறைப் பயன்பாட்டுக்காக இணையதளங்களிலிருந்து SVG ஐகான்களைப் பதிவிறக்குவதை எளிதாக்கும் நோக்கத்துடன் உருவாக்கப்பட்டது. பயனர்கள் அறிவுசார் சொத்துரிமைகளை மதிக்க வேண்டும்; பதிப்புரிமையை மீறுவதற்கோ முறையான அங்கீகாரம் இல்லாமல் வணிக நோக்கங்களுக்கோ இந்தக் கருவியைப் பயன்படுத்தக் கூடாது."
+  },
+  "settings_default_svgo": {
+    "message": "இயல்புநிலை SVGO உள்ளமைவு"
+  },
+  "settings_default_svgo_desc": {
+    "message": "SVG Gobbler-ஐத் தொடங்கும்போது பயன்படுத்தப்படும் இயல்புநிலை SVGO செருகுநிரல் உள்ளமைவு."
+  },
+  "settings_export": {
+    "message": "ஏற்றுமதி"
+  },
+  "settings_export_desc": {
+    "message": "ஏற்றுமதிப் பலகத்துக்கான உள்ளமைவு அமைப்புகள்."
+  },
+  "settings_general": {
+    "message": "பொது"
+  },
+  "settings_general_desc": {
+    "message": "உங்கள் உலாவியில் SVG Gobbler எப்படிச் செயல்படுகிறது என்பதைத் தனிப்பயனாக்குங்கள். இந்த அமைப்புகள் இந்த உலாவி சுயவிவரத்துக்கு மட்டுமே."
+  },
+  "settings_kbd": {
+    "message": "விசைப்பலகைக் குறுக்குவழி"
+  },
+  "settings_kbd_desc": {
+    "message": "SVG Gobbler-ஐத் தொடங்குவதற்கான தற்போதைய குறுக்குவழி"
+  },
+  "settings_kbd_desc_2": {
+    "message": "இந்தக் குறுக்குவழியைத் திருத்த அல்லது அகற்ற"
+  },
+  "settings_kbd_desc_3": {
+    "message": "நீட்டிப்புக் குறுக்குவழிகள் பக்கத்தைப் பார்வையிடவும்"
+  },
+  "settings_settings": {
+    "message": "அமைப்புகள்"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "கேன்வாஸ் நிறம்"
+  },
+  "topbar_canvas": {
+    "message": "கேன்வாஸ் நிறத்தை மாற்று"
+  },
+  "topbar_upload": {
+    "message": "பதிவேற்று"
+  },
+  "topbar_size": {
+    "message": "அளவு"
+  },
+  "topbar_sort_none": {
+    "message": "எதுவுமில்லை"
+  },
+  "topbar_sort_size_asc": {
+    "message": "கோப்பு அளவு: குறைவிலிருந்து அதிகம்"
+  },
+  "topbar_sort_size_desc": {
+    "message": "கோப்பு அளவு: அதிகத்திலிருந்து குறைவு"
+  },
+  "topbar_sort": {
+    "message": "வரிசைப்படுத்து"
+  },
+  "topbar_sort_last_asc": {
+    "message": "கடைசியாகத் திருத்தியது: சமீபத்தியவை"
+  },
+  "topbar_sort_last_desc": {
+    "message": "கடைசியாகத் திருத்தியது: பழையவை"
+  },
+  "topbar_color_tooltip": {
+    "message": "வண்ணப் பயன்முறை"
+  },
+  "topbar_color": {
+    "message": "வண்ணப் பயன்முறையை மாற்று"
+  },
+  "topbar_view": {
+    "message": "காட்சி"
+  },
+  "topbar_hide_cors": {
+    "message": "CORS கட்டுப்பாடுள்ளவற்றை மறை"
+  },
+  "topbar_collection": {
+    "message": "தொகுப்பு"
+  },
+  "sidebar_create_new": {
+    "message": "புதிய தொகுப்பை உருவாக்கு"
+  },
+  "sidebar_name": {
+    "message": "பெயர்"
+  },
+  "sidebar_upload_files": {
+    "message": "கோப்புகளைப் பதிவேற்று"
+  },
+  "sidebar_drag_files": {
+    "message": "அல்லது இழுத்து விடவும்"
+  },
+  "sidebar_file_limit": {
+    "message": "10mb வரையிலான SVG கோப்புகள்"
+  },
+  "sidebar_item": {
+    "message": "உருப்படி"
+  },
+  "sidebar_uploaded": {
+    "message": "பதிவேற்றப்பட்டது"
+  },
+  "sidebar_create_collection": {
+    "message": "தொகுப்பை உருவாக்கு"
+  },
+  "sidebar_cancel": {
+    "message": "ரத்துசெய்"
+  },
+  "sidebar_close": {
+    "message": "பக்கப்பட்டியை மூடு"
+  },
+  "sidebar_reset": {
+    "message": "சூழலை மீட்டமை"
+  },
+  "sidebar_review": {
+    "message": "மதிப்பாய்வு எழுது"
+  },
+  "sidebar_support": {
+    "message": "SVG Gobbler-ஐ ஆதரி"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler இலவசமானது,"
+  },
+  "sidebar_open": {
+    "message": "திறந்த மூலமானது"
+  },
+  "sidebar_support_2": {
+    "message": "மேலும் முழுக்க முழுக்க நல்லெண்ணத்தால் இயங்குகிறது. உங்களுக்குச் சிக்கல் இருந்தால் அல்லது ஏதேனும் அம்சம் தேவைப்பட்டால், மோசமான மதிப்பாய்வை எழுதும் முன், சரிசெய்யப்பட ஒரு சிக்கலைப் பதிவுசெய்யவும் அல்லது ross@rossmoody.com-க்கு மின்னஞ்சல் அனுப்பவும்."
+  },
+  "sidebar_support_3": {
+    "message": "SVG Gobbler உங்களுக்குப் பிடித்திருந்தால், மற்றவர்கள் இதைக் கண்டறிய உதவ ஒரு மதிப்பாய்வை எழுதுவதைக் கருத்தில் கொள்ளுங்கள்."
+  },
+  "sidebar_support_submit": {
+    "message": "மதிப்பாய்வைச் சமர்ப்பி"
+  },
+  "sidebar_new_collection": {
+    "message": "புதிய தொகுப்பு"
+  },
+  "sidebar_settings": {
+    "message": "அமைப்புகள்"
+  },
+  "export_apply": {
+    "message": "பயன்படுத்து"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "பண்புக்கூறுகளைச் சுத்தம் செய்"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "பண்புக்கூறு மதிப்புகளிலிருந்து தேவையற்ற இடைவெளிகளை அகற்றுகிறது. இது பண்புக்கூறு விசைகளை மாற்றாது, மேம்படுத்தலுக்குப் பின் மதிப்பு காலியானாலும் அவற்றை அகற்றாது."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "enable-background-ஐச் சுத்தம் செய்"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "filter உறுப்பில் பயன்படுத்தப்படாவிட்டால் enable-background பண்புக்கூறை அகற்றுகிறது"
+  },
+  "svgo_cleanupIDs": {
+    "message": "ID-களைச் சுத்தம் செய்"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "பயன்படுத்தப்படாத ID-களை அகற்றி, பிற உறுப்புகளால் குறிப்பிடப்படும் ID-களைச் சுருக்குகிறது."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "எண் மதிப்புகளைச் சுத்தம் செய்"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "எண் மதிப்புகளை முழுமையாக்கி, அலகு 'px' ஆக இருந்தால் அது இயல்புநிலை என்பதால் அதை அகற்றுகிறது."
+  },
+  "svgo_collapsGroups": {
+    "message": "குழுக்களைச் சுருக்கு"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "உண்மையில் எதையும் செய்யாத குழுக்களைக் கண்டறிந்து, அவற்றின் உள்ளடக்கத்தைப் பாதுகாத்தபடி தட்டையாக்குகிறது."
+  },
+  "svgo_convertColors": {
+    "message": "வண்ணங்களை மாற்று"
+  },
+  "svgo_convertColors_desc": {
+    "message": "வண்ணக் குறிப்புகளை அவற்றின் மிகச் சுருக்கமான சமமான வடிவத்துக்கு மாற்றுகிறது."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "நீள்வட்டத்தை வட்டமாக மாற்று"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "சம ஆரங்கள் கொண்ட நீள்வட்டங்களை வட்டங்களாக மாற்றுகிறது."
+  },
+  "svgo_convertPathData": {
+    "message": "பாதைத் தரவை மாற்று"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "<path>, <glyph>, <missing-glyph> உறுப்புகளில் உள்ள பாதைக் கட்டளைகளை மேம்படுத்துகிறது. பாதைக் கட்டளைகள் d பண்புக்கூறில் பயன்படுத்தப்படும் தொடரியல்; ஒவ்வொரு எழுத்தும் பாதைகளை வரைவதற்கான ஒரு அறிவுறுத்தலைக் குறிக்கிறது."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "வடிவத்தைப் பாதையாக மாற்று"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "அடிப்படை வடிவங்களை <path> உறுப்புகளாக மாற்றுகிறது."
+  },
+  "svgo_convertTransform": {
+    "message": "உருமாற்றத்தை மாற்று"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "பல உருமாற்றங்களை ஒன்றாக இணைத்து, அணிகளைச் சுருக்கமான மாற்றுப்பெயர்களாக மாற்றுகிறது"
+  },
+  "svgo_inlineStyles": {
+    "message": "பாணிகளை உள்ளிணை"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "<style> உறுப்புகளிலிருந்து பாணிகளைப் பொருந்தும் உறுப்புகளின் style பண்புக்கூறில் இணைக்கிறது"
+  },
+  "svgo_mergePaths": {
+    "message": "பாதைகளை இணை"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "ஒரே பண்புக்கூறுகளைக் கொண்ட பல பாதைகளை ஒன்றாக அல்லது ஒரு <g> உறுப்பாக இணைக்கிறது"
+  },
+  "svgo_mergeStyles": {
+    "message": "பாணிகளை இணை"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "பல style உறுப்புகளை ஒன்றாக இணைக்கிறது"
+  },
+  "svgo_minifyStyles": {
+    "message": "பாணிகளைச் சுருக்கு"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "CSSO மூலம் <style> உறுப்புகளைச் சுருக்குகிறது"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "உறுப்புப் பண்புக்கூறுகளைக் குழுவுக்கு நகர்த்து"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "உறுப்புகளின் பண்புக்கூறுகளை அவற்றை உள்ளடக்கிய குழுவுக்கு நகர்த்துகிறது"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "குழுப் பண்புக்கூறுகளை உறுப்புகளுக்கு நகர்த்து"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "சில குழுப் பண்புக்கூறுகளை உள்ளடங்கிய உறுப்புகளுக்கு நகர்த்துகிறது"
+  },
+  "svgo_removeComments": {
+    "message": "கருத்துரைகளை அகற்று"
+  },
+  "svgo_removeComments_desc": {
+    "message": "ஆவணத்திலிருந்து XML கருத்துரைகளை அகற்றுகிறது. XML கருத்துரைகள் '<!--' மற்றும் '-->' தொடரியலுக்கு இடையிலான உள்ளடக்கம்; அவை காட்சியாக்கத்தைப் பாதிக்காது"
+  },
+  "svgo_removeDesc": {
+    "message": "விளக்கத்தை அகற்று"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "<desc> உறுப்பு காலியாக இருந்தால் அல்லது எடிட்டர் குறிப்பை மட்டுமே கொண்டிருப்பதாகத் தோன்றினால் அதை ஆவணத்திலிருந்து அகற்றுகிறது"
+  },
+  "svgo_removeDoctype": {
+    "message": "doctype-ஐ அகற்று"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "DOCTYPE எனவும் அழைக்கப்படும் ஆவண வகை வரையறையை svg-இலிருந்து அகற்றுகிறது"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "எடிட்டர் பெயர்வெளித் தரவை அகற்று"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "பிரபல வெக்டர் திருத்த மென்பொருட்களுடன் தொடர்புடைய அனைத்து XML பெயர்வெளிகள், உறுப்புகள், பண்புக்கூறுகளை அகற்றுகிறது"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "காலியான பண்புக்கூறுகளை அகற்று"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "காலியான மதிப்புகளைக் கொண்ட பண்புக்கூறுகளை அகற்றுகிறது"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "காலியான கொள்கலன்களை அகற்று"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "குழந்தை உறுப்புகளோ அர்த்தமுள்ள பண்புக்கூறுகளோ இல்லாத கொள்கலன் உறுப்புகளை ஆவணத்திலிருந்து அகற்றுகிறது"
+  },
+  "svgo_removeEmptyText": {
+    "message": "காலியான உரையை அகற்று"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "அர்த்தமுள்ள பண்புக்கூறுகள் இல்லாத உரை உறுப்புகளை அகற்றுகிறது"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "மறைந்த உறுப்புகளை அகற்று"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "ஆவணத்திலிருந்து மறைந்த அல்லது கண்ணுக்குத் தெரியாத உறுப்புகளை அகற்றுகிறது. இவை 0 அகலமும் உயரமும் வரையறுக்கப்பட்ட உறுப்புகளாகவோ CSS மூலம் மறைக்கப்பட்ட உறுப்புகளாகவோ இருக்கலாம்"
+  },
+  "svgo_removeMetadata": {
+    "message": "மீத்தரவை அகற்று"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "ஆவணத்திலிருந்து <metadata> உறுப்பை அகற்றுகிறது. மீத்தரவு காட்சியாக்கத்தைப் பாதிக்காது. மேம்படுத்தல் கண்ணோட்டத்தில், இவற்றை எப்போதும் பாதுகாப்பாக அகற்றலாம்"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "மரபுரிமையாகாத குழுப் பண்புக்கூறுகளை அகற்று"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "குழந்தை உறுப்புகளுக்கு மரபுரிமையாகாத குழு விளக்கக்காட்சிப் பண்புக்கூறுகளை அகற்றுகிறது"
+  },
+  "svgo_removeTitle": {
+    "message": "தலைப்பை அகற்று"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "ஆவணத்திலிருந்து <title> உறுப்பை அகற்றுகிறது."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "தெரியாதவை மற்றும் இயல்புநிலைகளை அகற்று"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "தெரியாத உறுப்புகள், பண்புக்கூறுகள் மற்றும் இயல்புநிலை மதிப்பில் அமைக்கப்பட்ட பண்புக்கூறுகளை அகற்றுகிறது"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "பயன்படுத்தப்படாத பெயர்வெளிகளை அகற்று"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "ஆவணத்திலிருந்து பயன்படுத்தப்படாத பெயர்வெளி அறிவிப்புகளை அகற்றுகிறது"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "பயனற்ற defs-ஐ அகற்று"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "குறிப்பிடுவதற்கு ID இல்லாத <defs> உறுப்பின் குழந்தை உறுப்புகளை அகற்றுகிறது."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "பயனற்ற stroke மற்றும் fill-ஐ அகற்று"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "பயனற்ற stroke மற்றும் fill பண்புக்கூறுகளை அகற்றுகிறது"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "XML அறிவுறுத்தல்களை அகற்று"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "XML செயலாக்க அறிவுறுத்தல்களை அகற்றுகிறது"
+  },
+  "svgo_sortAttrs": {
+    "message": "பண்புக்கூறுகளை வரிசைப்படுத்து"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "ஆவணத்தின் அனைத்து உறுப்புகளிலும் பண்புக்கூறுகளை வரிசைப்படுத்துகிறது. இது SVG-இன் அளவைக் குறைக்காது, ஆனால் வாசிப்புத்திறனை மேம்படுத்துகிறது, சுருக்க வழிமுறைகளின் செயல்திறனையும் மேம்படுத்தலாம்"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "defs குழந்தை உறுப்புகளை வரிசைப்படுத்து"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "'<defs>' உறுப்பின் அனைத்துக் குழந்தை உறுப்புகளையும் வரிசைப்படுத்துகிறது. இது SVG-இன் அளவைக் குறைக்காது, ஆனால் சுருக்க வழிமுறைகளின் செயல்திறனை மேம்படுத்தலாம்"
+  },
+  "svgo_removeViewBox": {
+    "message": "viewBox-ஐ அகற்று"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "உயரமும் அகலமும் ஒரே மாதிரியாக இருக்கும்போது viewBox பண்புக்கூறை அகற்றுகிறது"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "மதிப்புப் பட்டியலைச் சுத்தம் செய்"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "viewBox, enable-background, points போன்ற பண்புக்கூறுகளில் உள்ள எண் மதிப்புகளை முழுமையாக்குகிறது"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "ஒற்றை நிறுத்தச் சாய்வுகளை மாற்று"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "உண்மையில் ஒரே திட நிறமாக இருக்கும் <linearGradient> மற்றும் <radialGradient> முனைகளை அந்த நிறமாக மாற்றுகிறது"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "பாணியைப் பண்புக்கூறுகளாக மாற்று"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "உறுப்புப் பாணிகளில் உள்ள விளக்கக்காட்சிப் பண்புக்கூறுகளைச் சமமான XML பண்புக்கூறாக மாற்றுகிறது"
+  },
+  "svgo_prefixIds": {
+    "message": "ID-களுக்கு முன்னொட்டு சேர்"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "உறுப்பு ID-கள் மற்றும் class பெயர்களுக்கு வழங்கப்பட்ட கோப்புப் பெயரை முன்னொட்டாகச் சேர்க்கிறது. இயல்புநிலை: 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "பரிமாணங்களை அகற்று"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "மேல்நிலை <svg> உறுப்பில் width மற்றும் height பண்புக்கூறுகள் இருந்தால் அவற்றை அகற்றி, viewBox பண்புக்கூறு இல்லையெனில் அதைச் சேர்க்கிறது"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "கேன்வாஸுக்கு வெளியேயான பாதைகளை அகற்று"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "viewBox-க்கு வெளியே வரையப்பட்ட <path> உறுப்புகளை அகற்றுகிறது"
+  },
+  "svgo_removeRasterImages": {
+    "message": "ராஸ்டர் படங்களை அகற்று"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "ஆவணத்திலிருந்து உள்ளிணைந்த JPEG, PNG, GIF படங்களை அகற்றுகிறது"
+  },
+  "svgo_removeScriptElement": {
+    "message": "script உறுப்புகளை அகற்று"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "ஆவணத்திலிருந்து <script> உறுப்புகளை அகற்றுகிறது"
+  },
+  "svgo_removeStyleElement": {
+    "message": "style உறுப்புகளை அகற்று"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "ஆவணத்திலிருந்து <style> உறுப்புகளை அகற்றுகிறது"
+  },
+  "svgo_removeXMLNS": {
+    "message": "XMLNS-ஐ அகற்று"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "ஆவணத்தின் மேல்நிலை <svg> உறுப்பிலிருந்து xmlns பண்புக்கூறை அகற்றுகிறது"
+  },
+  "svgo_reusePaths": {
+    "message": "பாதைகளை மறுபயன்படுத்து"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "ஒத்த பாதைகளுக்கு ஒரு வரையறையை உருவாக்கி, <path> உறுப்புகளை ஒற்றை <path> வரையறையைக் குறிப்பிடும் <use> உறுப்புகளாக மாற்றுகிறது"
+  },
+  "zoom_in": {
+    "message": "பெரிதாக்கு"
+  },
+  "zoom_out": {
+    "message": "சிறிதாக்கு"
+  },
+  "name": {
+    "message": "பெயர்"
+  },
+  "export_prefix_names": {
+    "message": "கோப்புப் பெயர்களுக்கு முன்னொட்டு சேர்"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "தொடர்புடைய ஐகான் பெயர்களை எண்ணிடப்பட்ட முன்னொட்டுடன் மாற்றியமை"
+  },
+  "settings_merge_label": {
+    "message": "ஒரே மூல URL கொண்ட தொகுப்புகளை இணை"
+  },
+  "settings_merge_tooltip": {
+    "message": "ஒரே மூல URL-ஐப் பகிரும் ஒரே மாதிரியான SVG-கள் கொண்ட தொகுப்புகளைத் தானாக இணை"
+  },
+  "settings_importing": {
+    "message": "இறக்குமதி"
+  },
+  "settings_importing_desc": {
+    "message": "தொகுப்புகளை இறக்குமதி செய்வதற்கான இயல்புநிலை உள்ளமைவு அமைப்புகள்."
+  },
+  "settings_collections_title": {
+    "message": "தொகுப்புகள்"
+  },
+  "settings_collections_desc": {
+    "message": "தரவு மற்றும் தொகுப்பு வரலாற்றுக்கான அமைப்புகளும் உள்ளமைவு விருப்பங்களும்"
+  },
+  "settings_reset_title": {
+    "message": "SVG Gobbler-ஐ மீட்டமை"
+  },
+  "settings_reset_desc": {
+    "message": "SVG Gobbler தொடர்பான அனைத்துத் தொகுப்புகளையும் தரவையும் உள்ளகச் சேமிப்பகத்திலிருந்து அழிக்கவும். இது SVG Gobbler-ஐ தொடக்க நிலைக்கு மீட்டமைக்கும்"
+  },
+  "settings_reset_action": {
+    "message": "SVG Gobbler-ஐ மீட்டமை"
+  },
+  "settings_export_data": {
+    "message": "தரவை JSON ஆக ஏற்றுமதி செய்"
+  },
+  "settings_export_data_desc": {
+    "message": "SVG Gobbler தொடர்பான அனைத்துத் தொகுப்புகளையும் தரவையும் JSON கோப்பாக ஏற்றுமதி செய்யவும்."
+  },
+  "settings_export_all_svg_title": {
+    "message": "SVG-களை zip ஆக ஏற்றுமதி செய்"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "அனைத்துத் தொகுப்புகளிலிருந்தும் எல்லாத் தரவையும் SVG ஆக ஒரு zip கோப்பில் பதிவிறக்கவும்."
+  },
+  "settings_export_all_svg_button": {
+    "message": "SVG-களை ஏற்றுமதி செய்"
+  },
+  "onboarding_card_color": {
+    "message": "வெள்ளை SVG-களைப் பார்ப்பதில் சிரமமா? கேன்வாஸ் நிறத்தை மாற்றுங்கள் 🎨"
+  },
+  "paste_cue_title": {
+    "message": "இங்கே SVG-களை ஒட்டலாம் என்பது தெரியுமா?"
+  },
+  "paste_cue_desc": {
+    "message": "தொகுப்புக் காட்சியில் நேரடியாக ஒட்டுவதன் மூலம் எந்தத் தொகுப்பிலும் SVG-களை விரைவாகச் சேர்க்கலாம்."
+  },
+  "paste_cue_action": {
+    "message": "முடிந்தது"
+  },
+  "view_always_show_size": {
+    "message": "SVG கோப்பு அளவுகளைக் காட்டு"
+  },
+  "download_all": {
+    "message": "அனைத்தையும் பதிவிறக்கு"
+  },
+  "selected": {
+    "message": "தேர்ந்தெடுக்கப்பட்டது"
+  },
+  "export_download_sprite": {
+    "message": "பதிவிறக்கு"
+  },
+  "export_sprite_prefix": {
+    "message": "ID முன்னொட்டு"
+  },
+  "export_sprite_suffix": {
+    "message": "ID பின்னொட்டு"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "ஒவ்வொரு ஐகானின் ID-க்கும் முன்னொட்டு சேர்"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "ஒவ்வொரு ஐகானின் ID-க்கும் பின்னொட்டு சேர்"
+  },
+  "view_show_name": {
+    "message": "SVG பெயர்களைக் காட்டு"
+  },
+  "view_show_feature_notice": {
+    "message": "புதிய காட்சிகள்!"
+  },
+  "sidebar_feedback": {
+    "message": "கருத்து அனுப்பு"
+  },
+  "feedback_email": {
+    "message": "மின்னஞ்சல்"
+  },
+  "feedback_email_optional": {
+    "message": "(விருப்பத்தேர்வு)"
+  },
+  "feedback_feedback": {
+    "message": "கருத்து"
+  },
+  "feedback_email_optional_description": {
+    "message": "டெவலப்பரிடமிருந்து பதிலும் கருத்துக்கான அங்கீகாரமும் வேண்டுமெனில்"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "அகரவரிசை: A முதல் Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "அகரவரிசை: Z முதல் A"
+  },
+  "settings_sort_collections_label": {
+    "message": "தொகுப்புகளை அகரவரிசைப்படி வரிசைப்படுத்து"
+  },
+  "settings_sort_collections_desc": {
+    "message": "SVG Gobbler ஒவ்வொரு முறை தொடங்கும்போதும் பக்கப்பட்டியில் உள்ள தொகுப்புகளைத் தானாக அகரவரிசைப்படி வரிசைப்படுத்து"
+  },
+  "settings_export_title": {
+    "message": "ஏற்றுமதி"
+  },
+  "settings_export__desc": {
+    "message": "SVG Gobbler-இலிருந்தே தரவைப் பல்வேறு வடிவங்களில் நிர்வகித்து ஏற்றுமதி செய்யுங்கள்."
+  },
+  "edit_apply": {
+    "message": "பயன்படுத்து"
+  },
+  "edit_applied": {
+    "message": "பயன்படுத்தப்பட்டது"
+  },
+  "edit_properties": {
+    "message": "பண்புகள்"
+  },
+  "edit_custom_name": {
+    "message": "தனிப்பயன் பண்புப் பெயர்"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "SVG உறுப்புக்குப் பயன்படுத்த வேண்டிய பண்பின் பெயர்"
+  },
+  "edit_custom_value": {
+    "message": "தனிப்பயன் பண்பு மதிப்பு"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "SVG உறுப்புக்குப் பயன்படுத்த வேண்டிய பண்பின் மதிப்பு"
+  },
+  "edit_reset": {
+    "message": "மீட்டமை"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Class"
+  },
+  "edit_style": {
+    "message": "Style"
+  },
+  "edit_height": {
+    "message": "உயரம்"
+  },
+  "edit_width": {
+    "message": "அகலம்"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Fill"
+  },
+  "edit_id_tooltip": {
+    "message": "தேர்ந்தெடுக்கப்பட்ட SVG-களின் id பண்புக்குப் பயன்படுத்த வேண்டிய சரம். ஏற்கனவே உள்ள id மாற்றப்படும்"
+  },
+  "edit_class_tooltip": {
+    "message": "தேர்ந்தெடுக்கப்பட்ட SVG-களின் class பண்புக்குப் பயன்படுத்த வேண்டிய சரம். ஏற்கனவே உள்ள class மாற்றப்படும்"
+  },
+  "edit_style_tooltip": {
+    "message": "தேர்ந்தெடுக்கப்பட்ட SVG-களின் style பண்புக்குப் பயன்படுத்த வேண்டிய சரம். ஏற்கனவே உள்ள style மாற்றப்படும்"
+  },
+  "edit_height_tooltip": {
+    "message": "தேர்ந்தெடுக்கப்பட்ட SVG-களின் height பண்புக்குப் பயன்படுத்த வேண்டிய சரம். ஏற்கனவே உள்ள height மாற்றப்படும்"
+  },
+  "edit_width_tooltip": {
+    "message": "தேர்ந்தெடுக்கப்பட்ட SVG-களின் width பண்புக்குப் பயன்படுத்த வேண்டிய சரம். ஏற்கனவே உள்ள width மாற்றப்படும்"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "தேர்ந்தெடுக்கப்பட்ட SVG-களின் viewBox பண்புக்குப் பயன்படுத்த வேண்டிய சரம். ஏற்கனவே உள்ள viewBox மாற்றப்படும்"
+  },
+  "edit_fill_tooltip": {
+    "message": "தேர்ந்தெடுக்கப்பட்ட SVG-களின் fill பண்புக்குப் பயன்படுத்த வேண்டிய சரம். ஏற்கனவே உள்ள fill மாற்றப்படும்"
+  },
+  "drop_files": {
+    "message": "கோப்புகளை விடவும்"
+  },
+  "to_upload": {
+    "message": "பதிவேற்ற"
+  },
+  "launch_gobbler": {
+    "message": "SVG Gobbler-ஐத் தொடங்குதல்"
+  },
+  "launch_gobbler_desc": {
+    "message": "நீட்டிப்பு எவ்வாறு தொடங்கப்படுகிறது என்பதற்கான அமைப்புகள்"
+  },
+  "context_title": {
+    "message": "சூழல் மெனுவில் SVG Gobbler-ஐக் காட்டு"
+  },
+  "context_desc": {
+    "message": "பக்கத்தில் வலது கிளிக் செய்யும்போது சூழல் மெனுவில் நீட்டிப்பைத் தொடங்குவதற்கான விருப்பத்தைக் காட்டு"
+  },
+  "storage_warning_title": {
+    "message": "சேமிப்பகம் கிட்டத்தட்ட நிரம்பியது"
+  },
+  "storage_warning_desc": {
+    "message": "பிழைகளைத் தவிர்க்கத் தொகுப்புகளை நீக்கவும்."
+  },
+  "storage_error_title": {
+    "message": "மாற்றங்களைச் சேமிக்க முடியவில்லை"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler உலாவிச் சேமிப்பகத்தில் எழுத முடியவில்லை. பக்கம் மீண்டும் ஏற்றப்படும்போது உங்கள் சமீபத்திய மாற்றம் இழக்கப்படலாம்."
+  }
+}

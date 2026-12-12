@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Magpakita ng dialog ng kumpirmasyon bago magbura ng koleksyon"
+  },
+  "confirm_delete": {
+    "message": "Kumpirmahin ang pagbura ng koleksyon"
+  },
+  "copy_base64_uri": {
+    "message": "Kopyahin ang base64 URI"
+  },
+  "copy_uri": {
+    "message": "Kopyahin ang data URI"
+  },
+  "you_sure": {
+    "message": "Sigurado ka bang gusto mong alisin ang"
+  },
+  "undone": {
+    "message": "Hindi na maaaring bawiin ang aksyong ito."
+  },
+  "remove": {
+    "message": "Alisin"
+  },
+  "cancel": {
+    "message": "Kanselahin"
+  },
+  "optimize": {
+    "message": "I-optimize"
+  },
+  "optimized": {
+    "message": "Na-optimize"
+  },
+  "empty_title": {
+    "message": "Walang nahanap na SVG"
+  },
+  "empty_desc": {
+    "message": "Pumili o mag-drag ng mga SVG sa lugar na ito para i-upload sa koleksyong ito"
+  },
+  "empty_action": {
+    "message": "Mag-upload ng mga SVG"
+  },
+  "error_title": {
+    "message": "Naku! Nagkaroon ng error"
+  },
+  "error_desc": {
+    "message": "Magbigay ng anumang kapaki-pakinabang na detalye o mga URL ng pinagmulang pahina na komportable kang ibahagi noong nangyari ang error na ito para maayos namin ito"
+  },
+  "error_action": {
+    "message": "I-refresh"
+  },
+  "error_primary_action": {
+    "message": "Ipadala"
+  },
+  "error_input_label": {
+    "message": "Mga detalye ng error"
+  },
+  "feedback_title": {
+    "message": "Mabilis lang, ano ang isang feature na sa tingin mo ay kulang sa SVG Gobbler?"
+  },
+  "feedback_placeholder": {
+    "message": "Sana kaya ng SVG Gobbler na..."
+  },
+  "feedback_primary_action": {
+    "message": "Isumite"
+  },
+  "feedback_secondary_action": {
+    "message": "Kanselahin"
+  },
+  "no_results_title": {
+    "message": "Walang SVG na maipapakita"
+  },
+  "no_results_desc": {
+    "message": "Subukang baguhin ang iyong filter, paghahanap, o mga setting ng view para magpakita ng mga SVG"
+  },
+  "review_title": {
+    "message": "May oras ka ba para sa mabilis na review?"
+  },
+  "review_desc": {
+    "message": "Libre at open-source ang SVG Gobbler. Tulungan ang iba na matuklasan ito gamit ang 5 bituin."
+  },
+  "review_primary_action": {
+    "message": "Mag-review"
+  },
+  "review_secondary_action": {
+    "message": "I-dismiss"
+  },
+  "card_open": {
+    "message": "Buksan"
+  },
+  "card_tooltip_cors": {
+    "message": "Ang SVG na ito ay pinaghihigpitan ng cross-origin resource sharing (CORS) at hindi maaaring i-edit o i-export nang direkta mula sa SVG Gobbler"
+  },
+  "card_onboarding_context": {
+    "message": "I-right click para sa context menu"
+  },
+  "card_action_copy": {
+    "message": "Kopyahin ang orihinal"
+  },
+  "card_action_copy_optimized": {
+    "message": "Kopyahin ang na-optimize"
+  },
+  "card_action_download": {
+    "message": "I-download ang orihinal"
+  },
+  "card_action_duplicate": {
+    "message": "I-duplicate"
+  },
+  "card_action_delete": {
+    "message": "Burahin"
+  },
+  "card_action_original": {
+    "message": "Orihinal"
+  },
+  "card_action_optimized": {
+    "message": "Na-optimize"
+  },
+  "export_size": {
+    "message": "Laki"
+  },
+  "export_quality": {
+    "message": "Kalidad"
+  },
+  "export_optimize_exports": {
+    "message": "I-optimize ang mga export"
+  },
+  "export_pretty": {
+    "message": "Maayos na output"
+  },
+  "export_floating": {
+    "message": "Katumpakan ng floating point"
+  },
+  "export_filename": {
+    "message": "Pangalan ng file"
+  },
+  "export_filetype": {
+    "message": "Uri ng file"
+  },
+  "export_export_filename": {
+    "message": "Pangalan ng zip file"
+  },
+  "export_filename_prefix": {
+    "message": "Prefix ng file"
+  },
+  "export_prefix_tooltip": {
+    "message": "Ang prefix na idadagdag sa simula ng bawat pangalan ng file."
+  },
+  "export_copy_clipboard": {
+    "message": "Kopyahin sa clipboard"
+  },
+  "export_copied": {
+    "message": "Nakopya"
+  },
+  "export_download": {
+    "message": "I-download"
+  },
+  "export_files": {
+    "message": "mga file"
+  },
+  "export_export": {
+    "message": "I-export"
+  },
+  "export_settings": {
+    "message": "Mga Setting"
+  },
+  "main_copy": {
+    "message": "Kopyahin"
+  },
+  "main_copy_collection": {
+    "message": "Kopyahin ang mga item sa koleksyon"
+  },
+  "main_name": {
+    "message": "Pangalan"
+  },
+  "main_submit": {
+    "message": "Isumite"
+  },
+  "main_cancel": {
+    "message": "Kanselahin"
+  },
+  "main_delete": {
+    "message": "Burahin"
+  },
+  "main_move": {
+    "message": "Ilipat"
+  },
+  "main_move_collection": {
+    "message": "Ilipat ang mga item sa koleksyon"
+  },
+  "main_showing": {
+    "message": "Ipinapakita ang"
+  },
+  "main_of": {
+    "message": "sa"
+  },
+  "main_results": {
+    "message": "mga resulta"
+  },
+  "main_select": {
+    "message": "Piliin"
+  },
+  "main_all": {
+    "message": "lahat"
+  },
+  "main_none": {
+    "message": "wala"
+  },
+  "main_load_more": {
+    "message": "Mag-load pa"
+  },
+  "upload_upload": {
+    "message": "Mag-upload"
+  },
+  "upload_file": {
+    "message": "File"
+  },
+  "upload_clipboard": {
+    "message": "Clipboard"
+  },
+  "upload_upload_files": {
+    "message": "Mag-upload ng mga file"
+  },
+  "upload_drag_files": {
+    "message": "o i-drag at i-drop"
+  },
+  "upload_file_limit": {
+    "message": "Mga SVG file hanggang 10 MB"
+  },
+  "upload_item": {
+    "message": "item"
+  },
+  "upload_uploaded": {
+    "message": "na-upload"
+  },
+  "upload_error": {
+    "message": "Hindi wastong SVG, suriin muli ang string at subukang muli"
+  },
+  "details_optimize": {
+    "message": "I-optimize"
+  },
+  "details_format": {
+    "message": "I-format"
+  },
+  "details_live": {
+    "message": "Isa itong live editor, subukang baguhin ang code"
+  },
+  "details_download": {
+    "message": "I-download"
+  },
+  "details_settings": {
+    "message": "Mga Setting"
+  },
+  "details_floating_tooltip": {
+    "message": "Katumpakan ng mga floating point number. Ipapasa ito sa bawat plugin na sumusuporta sa param na ito."
+  },
+  "details_plugin": {
+    "message": "Mga Plugin"
+  },
+  "details_set_default": {
+    "message": "Itakda bilang default"
+  },
+  "details_default": {
+    "message": "Mga default na setting"
+  },
+  "details_svgo_default": {
+    "message": "Default ng SVGO"
+  },
+  "details_deselect_all": {
+    "message": "Alisin ang pagpili sa lahat"
+  },
+  "details_preview": {
+    "message": "I-preview"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Data URI"
+  },
+  "details_svgr": {
+    "message": "Mga Opsyon ng SVGR"
+  },
+  "details_component_name": {
+    "message": "Pangalan ng component"
+  },
+  "details_component_desc": {
+    "message": "Ang pangalan ng ine-export na component"
+  },
+  "details_dimensions": {
+    "message": "Mga Dimensyon"
+  },
+  "details_dimensions_desc": {
+    "message": "Panatilihin ang mga attribute na width at height mula sa root na SVG tag"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Magbigay ng forward ref sa root na SVG tag"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Baguhin ang lahat ng SVG node gamit ang uppercase at gumamit ng partikular na template na may mga import ng react-native-svg. Aalisin ang lahat ng hindi suportadong node."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Bumuo ng mga type definition para sa TypeScript"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Ibalot ang ine-export na component sa React.memo"
+  },
+  "details_background_color": {
+    "message": "Kulay ng background"
+  },
+  "details_svgr_error": {
+    "message": "Nagkaroon ng error sa paggawa ng SVGR component"
+  },
+  "details_are_you_sure": {
+    "message": "Sigurado ka bang gusto mong umalis? Mawawala ang iyong mga pagbabago."
+  },
+  "details_edit_svg": {
+    "message": "I-edit ang SVG"
+  },
+  "details_reset_changes": {
+    "message": "I-reset ang mga pagbabago"
+  },
+  "details_save_changes": {
+    "message": "I-save ang mga pagbabago"
+  },
+  "onboarding_title": {
+    "message": "Pagsisimula"
+  },
+  "onboarding_new": {
+    "message": "Ano ang bago"
+  },
+  "onboarding_version": {
+    "message": "Bersyon 5"
+  },
+  "onboarding_desc": {
+    "message": "Ilunsad ang SVG Gobbler sa pamamagitan ng pag-click sa icon ng extension sa toolbar o sa pag-right click sa isang pahina at pagpili sa menu item na SVG Gobbler."
+  },
+  "onboarding_launch": {
+    "message": "I-gobble ang pahinang ito"
+  },
+  "onboarding_visit": {
+    "message": "Bisitahin ang GitHub"
+  },
+  "settings_about": {
+    "message": "Tungkol dito"
+  },
+  "settings_about_desc": {
+    "message": "Kaunting kasaysayan ng extension na SVG Gobbler at kung paano ito suportahan."
+  },
+  "settings_contribute": {
+    "message": "Mag-ambag"
+  },
+  "settings_contribute_desc": {
+    "message": "Open source ang extension na SVG Gobbler at bukas para sa"
+  },
+  "settings_contribute_desc_2": {
+    "message": "kontribusyon sa GitHub"
+  },
+  "settings_bug": {
+    "message": "Mag-ulat ng bug"
+  },
+  "settings_bug_desc": {
+    "message": "Nakaranas ng bug o may request para sa feature?"
+  },
+  "settings_open_issue": {
+    "message": "Magbukas ng issue sa GitHub"
+  },
+  "settings_disclaimer": {
+    "message": "Paalala"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Ang open-source na browser extension na ito ay ginawa, at nilalayong mapadali ang pag-download ng mga SVG icon mula sa mga website para sa personal, pang-edukasyon, o lehitimong propesyonal na paggamit. Inaasahang igagalang ng mga user ang mga karapatan sa intelektwal na ari-arian at hindi dapat gamitin ang tool na ito para lumabag sa copyright o para sa komersyal na layunin nang walang wastong pahintulot."
+  },
+  "settings_default_svgo": {
+    "message": "Default na SVGO Config"
+  },
+  "settings_default_svgo_desc": {
+    "message": "Ang default na configuration ng SVGO plugin na gagamitin kapag inilulunsad ang SVG Gobbler."
+  },
+  "settings_export": {
+    "message": "I-export"
+  },
+  "settings_export_desc": {
+    "message": "Mga setting ng configuration para sa export panel."
+  },
+  "settings_general": {
+    "message": "Pangkalahatan"
+  },
+  "settings_general_desc": {
+    "message": "I-customize kung paano gumagana ang SVG Gobbler sa iyong browser. Partikular ang mga setting na ito sa profile ng browser na ito."
+  },
+  "settings_kbd": {
+    "message": "Shortcut sa keyboard"
+  },
+  "settings_kbd_desc": {
+    "message": "Ang kasalukuyang shortcut para ilunsad ang SVG Gobbler ay"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Para i-edit o alisin ang shortcut na ito"
+  },
+  "settings_kbd_desc_3": {
+    "message": "bisitahin ang pahina ng mga shortcut ng extension"
+  },
+  "settings_settings": {
+    "message": "Mga Setting"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Kulay ng canvas"
+  },
+  "topbar_canvas": {
+    "message": "Palitan ang kulay ng canvas"
+  },
+  "topbar_upload": {
+    "message": "Mag-upload"
+  },
+  "topbar_size": {
+    "message": "Laki"
+  },
+  "topbar_sort_none": {
+    "message": "Wala"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Laki ng file: maliit hanggang malaki"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Laki ng file: malaki hanggang maliit"
+  },
+  "topbar_sort": {
+    "message": "Pagbukud-bukurin"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Huling na-edit: pinakabago"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Huling na-edit: pinakaluma"
+  },
+  "topbar_color_tooltip": {
+    "message": "Mode ng kulay"
+  },
+  "topbar_color": {
+    "message": "I-toggle ang mode ng kulay"
+  },
+  "topbar_view": {
+    "message": "Tingnan"
+  },
+  "topbar_hide_cors": {
+    "message": "Itago ang mga pinaghihigpitan ng CORS"
+  },
+  "topbar_collection": {
+    "message": "Koleksyon"
+  },
+  "sidebar_create_new": {
+    "message": "Gumawa ng bagong koleksyon"
+  },
+  "sidebar_name": {
+    "message": "Pangalan"
+  },
+  "sidebar_upload_files": {
+    "message": "Mag-upload ng mga file"
+  },
+  "sidebar_drag_files": {
+    "message": "o i-drag at i-drop"
+  },
+  "sidebar_file_limit": {
+    "message": "Mga SVG file hanggang 10 MB"
+  },
+  "sidebar_item": {
+    "message": "item"
+  },
+  "sidebar_uploaded": {
+    "message": "na-upload"
+  },
+  "sidebar_create_collection": {
+    "message": "Gumawa ng koleksyon"
+  },
+  "sidebar_cancel": {
+    "message": "Kanselahin"
+  },
+  "sidebar_close": {
+    "message": "Isara ang sidebar"
+  },
+  "sidebar_reset": {
+    "message": "I-reset ang environment"
+  },
+  "sidebar_review": {
+    "message": "Mag-iwan ng review"
+  },
+  "sidebar_support": {
+    "message": "Suportahan ang SVG Gobbler"
+  },
+  "sidebar_free": {
+    "message": "Libre ang SVG Gobbler"
+  },
+  "sidebar_open": {
+    "message": "open-source"
+  },
+  "sidebar_support_2": {
+    "message": "at tumatakbo nang buo sa positibong vibes. Kung nakakaranas ka ng problema o may gusto kang functionality na kulang, mangyaring magbukas ng issue o mag-email sa ross@rossmoody.com para maayos ito bago magsumite ng hindi magandang review."
+  },
+  "sidebar_support_3": {
+    "message": "Kung nag-e-enjoy ka sa SVG Gobbler, mangyaring isaalang-alang ang pag-iwan ng review para matulungan ang iba na matuklasan ito."
+  },
+  "sidebar_support_submit": {
+    "message": "Magsumite ng review"
+  },
+  "sidebar_new_collection": {
+    "message": "Bagong koleksyon"
+  },
+  "sidebar_settings": {
+    "message": "Mga Setting"
+  },
+  "export_apply": {
+    "message": "Ilapat"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Linisin ang mga attribute"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Inaalis ang mga sobrang whitespace sa mga value ng attribute. Hindi nito babaguhin ang mga key ng attribute, at hindi rin aalisin ang mga ito kung maging walang laman ang value pagkatapos ng optimization."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "Linisin ang enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Inaalis ang attribute na enable-background, maliban kung ginagamit ito sa isang filter element"
+  },
+  "svgo_cleanupIDs": {
+    "message": "Linisin ang mga ID"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Inaalis ang mga hindi ginagamit na ID, at pinapaikli ang mga ID na tinutukoy ng ibang element."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Linisin ang mga numeric value"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Ini-round ang mga numeric value, at inaalis ang unit kapag ito ay 'px' dahil ito ang default."
+  },
+  "svgo_collapsGroups": {
+    "message": "I-collapse ang mga grupo"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Hinahanap ang mga grupong walang talagang ginagawa at pinapapatag ang mga ito, habang pinapanatili ang nilalaman ng mga grupo."
+  },
+  "svgo_convertColors": {
+    "message": "I-convert ang mga kulay"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Kino-convert ang mga reference ng kulay sa pinakamaikling katumbas nito."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "I-convert ang ellipse sa bilog"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Kino-convert ang mga ellipse na may magkakaparehong radius sa mga bilog."
+  },
+  "svgo_convertPathData": {
+    "message": "I-convert ang path data"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "I-optimize ang mga path command na nasa mga element na <path>, <glyph>, at <missing-glyph>. Ang mga path command ay ang syntax na ginagamit sa attribute na d, bawat character ay kumakatawan sa isang instruksyon para gumuhit ng mga path."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "I-convert ang shape sa path"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "I-convert ang mga pangunahing shape sa mga element na <path>."
+  },
+  "svgo_convertTransform": {
+    "message": "I-convert ang transform"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Pagsamahin ang maraming transform sa isa at i-convert ang mga matrix sa maiikling alias"
+  },
+  "svgo_inlineStyles": {
+    "message": "Mga inline na style"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Pinagsasama ang mga style mula sa mga element na <style> papunta sa attribute na style ng mga tumutugmang element"
+  },
+  "svgo_mergePaths": {
+    "message": "Pagsamahin ang mga path"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Pinagsasama ang maraming path sa isa, o sa isang element na <g> kung pareho ang kanilang mga attribute"
+  },
+  "svgo_mergeStyles": {
+    "message": "Pagsamahin ang mga style"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Pinagsasama ang maraming style element sa isa"
+  },
+  "svgo_minifyStyles": {
+    "message": "I-minify ang mga style"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "I-minify ang mga element na <style> gamit ang CSSO"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Ilipat ang mga attribute ng element sa grupo"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Ilipat ang mga attribute ng mga element sa grupong naglalaman sa kanila"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Ilipat ang mga attribute ng grupo sa mga element"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Ilipat ang ilang attribute ng grupo sa mga element na nilalaman nito"
+  },
+  "svgo_removeComments": {
+    "message": "Alisin ang mga komento"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Inaalis ang mga XML comment mula sa dokumento. Ang mga XML comment ay ang nilalaman sa pagitan ng syntax na '<!--' at '-->', at hindi nakakaapekto sa pag-render"
+  },
+  "svgo_removeDesc": {
+    "message": "Alisin ang paglalarawan"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Inaalis ang element na <desc> mula sa dokumento kung walang laman ang element na <desc> o mukhang naglalaman lamang ng attribution ng editor"
+  },
+  "svgo_removeDoctype": {
+    "message": "Alisin ang doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Inaalis ang Document Type Definition, na kilala rin bilang DOCTYPE, mula sa svg"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Alisin ang namespace data ng editor"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Inaalis ang lahat ng XML namespace, element, at attribute na nauugnay sa mga sikat na vector editing software"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Alisin ang mga walang lamang attribute"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Inaalis ang mga attribute na walang lamang value"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Alisin ang mga walang lamang container"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Alisin ang mga container element sa dokumento na walang child o makabuluhang attribute"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Alisin ang walang lamang text"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Inaalis ang mga text element na walang makabuluhang attribute"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Alisin ang mga nakatagong element"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Alisin ang mga nakatago o hindi nakikitang element mula sa dokumento. Maaaring ito ay mga element na may tinukoy na 0 width at height, o mga element na itinago lang gamit ang CSS"
+  },
+  "svgo_removeMetadata": {
+    "message": "Alisin ang metadata"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Inaalis ang element na <metadata> mula sa dokumento. Hindi nakakaapekto ang metadata sa pag-render. Mula sa pananaw ng optimization, palaging ligtas na maaalis ang mga ito"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Alisin ang mga hindi namamanang attribute ng grupo"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Inaalis ang mga hindi namamanang presentation attribute ng grupo mula sa mga child"
+  },
+  "svgo_removeTitle": {
+    "message": "Alisin ang pamagat"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Inaalis ang element na <title> mula sa dokumento."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Alisin ang mga hindi kilala at default"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Inaalis ang mga hindi kilalang element at attribute, pati na rin ang mga attribute na nakatakda sa kanilang default na value"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Alisin ang mga hindi ginagamit na namespace"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Inaalis ang mga hindi ginagamit na deklarasyon ng namespace mula sa dokumento"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Alisin ang mga walang silbing defs"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Inaalis ang mga child ng element na <defs> na walang ID na matutukoy."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Alisin ang walang silbing stroke at fill"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Inaalis ang mga walang silbing attribute na stroke at fill"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "Alisin ang mga XML instruction"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Alisin ang mga XML processing instruction"
+  },
+  "svgo_sortAttrs": {
+    "message": "Pagbukud-bukurin ang mga attribute"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Pinagbubukud-bukod ang mga attribute sa lahat ng element sa dokumento. Hindi nito binabawasan ang laki ng SVG, pero pinapahusay nito ang pagiging nababasa at maaaring mapahusay ang pagganap ng mga compression algorithm dito"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Pagbukud-bukurin ang mga child ng defs"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Pinagbubukud-bukod ang lahat ng child sa element na '<defs>'. Hindi nito binabawasan ang laki ng SVG, pero maaaring mapahusay ang pagganap ng mga compression algorithm dito"
+  },
+  "svgo_removeViewBox": {
+    "message": "Alisin ang viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Inaalis ang attribute na viewBox kapag magkapareho ang height at width"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Linisin ang listahan ng mga value"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Ini-round ang mga numeric value sa mga attribute, gaya ng mga nasa viewBox, enable-background, at points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "I-convert ang mga one-stop gradient"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Kino-convert ang mga node na <linearGradient> at <radialGradient> na sa epekto ay isang solidong kulay patungo sa kulay na iyon"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "I-convert ang style sa mga attribute"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Kino-convert ang mga presentation attribute sa mga style ng element patungo sa katumbas na XML attribute"
+  },
+  "svgo_prefixIds": {
+    "message": "Lagyan ng prefix ang mga ID"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Lagyan ng prefix ang mga ID ng element at pangalan ng class gamit ang ibinigay na pangalan ng file. Default ay 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Alisin ang mga dimensyon"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Inaalis ang attribute na width at height mula sa pinakamataas na element na <svg> kung tinukoy, at pinapalitan ito ng attribute na viewBox kung wala ito"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Alisin ang mga path na nasa labas ng canvas"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Inaalis ang mga element na <path> na iginuhit sa labas ng viewBox"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Alisin ang mga raster na larawan"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Inaalis ang mga inline na JPEG, PNG, at GIF mula sa dokumento"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Alisin ang mga script element"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Inaalis ang mga element na <script> mula sa dokumento"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Alisin ang mga style element"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Inaalis ang mga element na <style> mula sa dokumento"
+  },
+  "svgo_removeXMLNS": {
+    "message": "Alisin ang XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Inaalis ang attribute na xmlns mula sa pinakamataas na element na <svg> sa dokumento"
+  },
+  "svgo_reusePaths": {
+    "message": "Gamitin muli ang mga path"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Gumagawa ng definition para sa magkakatulad na path, at pinapalitan ang mga element na <path> ng mga element na <use> na tutukoy sa iisang <path> definition"
+  },
+  "zoom_in": {
+    "message": "Mag-zoom in"
+  },
+  "zoom_out": {
+    "message": "Mag-zoom out"
+  },
+  "name": {
+    "message": "Pangalan"
+  },
+  "export_prefix_names": {
+    "message": "Lagyan ng prefix ang mga pangalan ng file"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Palitan ang mga nauugnay na pangalan ng icon ng isang may-numerong prefix"
+  },
+  "settings_merge_label": {
+    "message": "Pagsamahin ang mga koleksyong may parehong source URL"
+  },
+  "settings_merge_tooltip": {
+    "message": "Awtomatikong pagsamahin ang mga koleksyong may magkakaparehong SVG na may parehong source URL"
+  },
+  "settings_importing": {
+    "message": "Pag-import"
+  },
+  "settings_importing_desc": {
+    "message": "Mga default na setting ng configuration para sa pag-import ng mga koleksyon."
+  },
+  "settings_collections_title": {
+    "message": "Mga Koleksyon"
+  },
+  "settings_collections_desc": {
+    "message": "Mga setting at opsyon sa configuration para sa data at kasaysayan ng koleksyon"
+  },
+  "settings_reset_title": {
+    "message": "I-reset ang SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "I-clear ang lahat ng koleksyon at data na may kaugnayan sa SVG Gobbler mula sa lokal na storage. Ibabalik nito ang SVG Gobbler sa paunang estado"
+  },
+  "settings_reset_action": {
+    "message": "I-reset ang SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "I-export ang data bilang JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "I-export ang lahat ng koleksyon at data na may kaugnayan sa SVG Gobbler bilang JSON file."
+  },
+  "settings_export_all_svg_title": {
+    "message": "I-export ang mga SVG bilang zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "I-download ang lahat ng data bilang SVG mula sa lahat ng koleksyon bilang zip file."
+  },
+  "settings_export_all_svg_button": {
+    "message": "I-export ang mga SVG"
+  },
+  "onboarding_card_color": {
+    "message": "Nahihirapang makita ang mga puting SVG? Palitan ang kulay ng canvas 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Alam mo bang puwede kang mag-paste ng mga SVG dito?"
+  },
+  "paste_cue_desc": {
+    "message": "Mabilis na magdagdag ng mga SVG sa anumang koleksyon sa pamamagitan ng direktang pag-paste nito sa view ng koleksyon."
+  },
+  "paste_cue_action": {
+    "message": "Tapos na"
+  },
+  "view_always_show_size": {
+    "message": "Tingnan ang laki ng mga SVG file"
+  },
+  "download_all": {
+    "message": "I-download lahat"
+  },
+  "selected": {
+    "message": "napili"
+  },
+  "export_download_sprite": {
+    "message": "I-download"
+  },
+  "export_sprite_prefix": {
+    "message": "Mga prefix ng ID"
+  },
+  "export_sprite_suffix": {
+    "message": "Mga suffix ng ID"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Magdagdag ng prefix sa ID ng bawat icon"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Magdagdag ng suffix sa ID ng bawat icon"
+  },
+  "view_show_name": {
+    "message": "Tingnan ang mga pangalan ng SVG"
+  },
+  "view_show_feature_notice": {
+    "message": "Mga Bagong View!"
+  },
+  "sidebar_feedback": {
+    "message": "Magpadala ng feedback"
+  },
+  "feedback_email": {
+    "message": "Email"
+  },
+  "feedback_email_optional": {
+    "message": "(opsyonal)"
+  },
+  "feedback_feedback": {
+    "message": "Puna"
+  },
+  "feedback_email_optional_description": {
+    "message": "Kung gusto mo ng sagot mula sa developer at pagkilala para sa feedback"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Alpabetikal: A hanggang Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Alpabetikal: Z hanggang A"
+  },
+  "settings_sort_collections_label": {
+    "message": "Pagbukud-bukurin ang mga koleksyon ayon sa alpabeto"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Awtomatikong pagbukud-bukurin ayon sa alpabeto ang mga koleksyon sa sidebar sa bawat paglulunsad ng SVG Gobbler"
+  },
+  "settings_export_title": {
+    "message": "I-export"
+  },
+  "settings_export__desc": {
+    "message": "Pamahalaan at i-export ang data sa iba't ibang format mula sa loob ng SVG Gobbler."
+  },
+  "edit_apply": {
+    "message": "Ilapat"
+  },
+  "edit_applied": {
+    "message": "Nailapat"
+  },
+  "edit_properties": {
+    "message": "Mga Property"
+  },
+  "edit_custom_name": {
+    "message": "Custom na pangalan ng property"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "Ang pangalan ng property na ilalapat sa SVG element"
+  },
+  "edit_custom_value": {
+    "message": "Custom na value ng property"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "Ang value ng property na ilalapat sa SVG element"
+  },
+  "edit_reset": {
+    "message": "I-reset"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Class"
+  },
+  "edit_style": {
+    "message": "Estilo"
+  },
+  "edit_height": {
+    "message": "Taas"
+  },
+  "edit_width": {
+    "message": "Lapad"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Fill"
+  },
+  "edit_id_tooltip": {
+    "message": "Ang string na ilalapat sa property na id ng mga napiling SVG. Papalitan nito ang kasalukuyang id"
+  },
+  "edit_class_tooltip": {
+    "message": "Ang string na ilalapat sa property na class ng mga napiling SVG. Papalitan nito ang kasalukuyang class"
+  },
+  "edit_style_tooltip": {
+    "message": "Ang string na ilalapat sa property na style ng mga napiling SVG. Papalitan nito ang kasalukuyang style"
+  },
+  "edit_height_tooltip": {
+    "message": "Ang string na ilalapat sa property na height ng mga napiling SVG. Papalitan nito ang kasalukuyang height"
+  },
+  "edit_width_tooltip": {
+    "message": "Ang string na ilalapat sa property na width ng mga napiling SVG. Papalitan nito ang kasalukuyang width"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "Ang string na ilalapat sa property na viewBox ng mga napiling SVG. Papalitan nito ang kasalukuyang viewBox"
+  },
+  "edit_fill_tooltip": {
+    "message": "Ang string na ilalapat sa property na fill ng mga napiling SVG. Papalitan nito ang kasalukuyang fill"
+  },
+  "drop_files": {
+    "message": "I-drop ang mga file"
+  },
+  "to_upload": {
+    "message": "para i-upload"
+  },
+  "launch_gobbler": {
+    "message": "Paglulunsad ng SVG Gobbler"
+  },
+  "launch_gobbler_desc": {
+    "message": "Mga setting kung paano inilulunsad ang extension"
+  },
+  "context_title": {
+    "message": "Ipakita ang SVG Gobbler sa context menu"
+  },
+  "context_desc": {
+    "message": "Magpakita ng opsyon para ilunsad ang extension sa context menu kapag nag-right click sa pahina"
+  },
+  "storage_warning_title": {
+    "message": "Halos puno na ang storage"
+  },
+  "storage_warning_desc": {
+    "message": "Magbura ng mga koleksyon para maiwasan ang mga error."
+  },
+  "storage_error_title": {
+    "message": "Hindi na-save ang mga pagbabago"
+  },
+  "storage_error_desc": {
+    "message": "Hindi makasulat ang SVG Gobbler sa storage ng browser. Maaaring mawala ang iyong pinakabagong pagbabago kapag nag-reload ang pahina."
+  }
+}

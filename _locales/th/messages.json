@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "แสดงกล่องยืนยันก่อนลบคอลเลกชัน"
+  },
+  "confirm_delete": {
+    "message": "ยืนยันการลบคอลเลกชัน"
+  },
+  "copy_base64_uri": {
+    "message": "คัดลอก base64 URI"
+  },
+  "copy_uri": {
+    "message": "คัดลอก Data URI"
+  },
+  "you_sure": {
+    "message": "คุณแน่ใจหรือไม่ว่าต้องการนำออก"
+  },
+  "undone": {
+    "message": "การดำเนินการนี้ไม่สามารถยกเลิกได้"
+  },
+  "remove": {
+    "message": "นำออก"
+  },
+  "cancel": {
+    "message": "ยกเลิก"
+  },
+  "optimize": {
+    "message": "ปรับให้เหมาะสม"
+  },
+  "optimized": {
+    "message": "ปรับให้เหมาะสมแล้ว"
+  },
+  "empty_title": {
+    "message": "ไม่พบ SVG"
+  },
+  "empty_desc": {
+    "message": "เลือกหรือลาก SVG มาที่บริเวณนี้เพื่ออัปโหลดลงในคอลเลกชันนี้"
+  },
+  "empty_action": {
+    "message": "อัปโหลด SVG"
+  },
+  "error_title": {
+    "message": "อุ๊ย! เกิดข้อผิดพลาด"
+  },
+  "error_desc": {
+    "message": "โปรดระบุรายละเอียดที่เป็นประโยชน์หรือ URL ของหน้าต้นทางที่คุณยินดีแชร์ขณะเกิดข้อผิดพลาดนี้ เพื่อให้เราแก้ไขได้"
+  },
+  "error_action": {
+    "message": "รีเฟรช"
+  },
+  "error_primary_action": {
+    "message": "ส่ง"
+  },
+  "error_input_label": {
+    "message": "รายละเอียดข้อผิดพลาด"
+  },
+  "feedback_title": {
+    "message": "ถามสั้น ๆ คุณคิดว่า SVG Gobbler ยังขาดฟีเจอร์อะไร?"
+  },
+  "feedback_placeholder": {
+    "message": "อยากให้ SVG Gobbler สามารถ..."
+  },
+  "feedback_primary_action": {
+    "message": "ส่ง"
+  },
+  "feedback_secondary_action": {
+    "message": "ยกเลิก"
+  },
+  "no_results_title": {
+    "message": "ไม่มี SVG ที่จะแสดง"
+  },
+  "no_results_desc": {
+    "message": "ลองเปลี่ยนตัวกรอง การค้นหา หรือการตั้งค่ามุมมองเพื่อแสดง SVG"
+  },
+  "review_title": {
+    "message": "ขอเวลารีวิวสักครู่ได้ไหม?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler ใช้งานฟรีและเป็นโอเพนซอร์ส ช่วยให้คนอื่นค้นพบได้ด้วยการให้ 5 ดาว"
+  },
+  "review_primary_action": {
+    "message": "รีวิว"
+  },
+  "review_secondary_action": {
+    "message": "ปิด"
+  },
+  "card_open": {
+    "message": "เปิด"
+  },
+  "card_tooltip_cors": {
+    "message": "SVG นี้ถูกจำกัดโดยนโยบายการแชร์ทรัพยากรข้ามต้นทาง (CORS) จึงไม่สามารถแก้ไขหรือส่งออกจาก SVG Gobbler ได้โดยตรง"
+  },
+  "card_onboarding_context": {
+    "message": "คลิกขวาเพื่อเปิดเมนูบริบท"
+  },
+  "card_action_copy": {
+    "message": "คัดลอกต้นฉบับ"
+  },
+  "card_action_copy_optimized": {
+    "message": "คัดลอกแบบปรับแล้ว"
+  },
+  "card_action_download": {
+    "message": "ดาวน์โหลดต้นฉบับ"
+  },
+  "card_action_duplicate": {
+    "message": "ทำสำเนา"
+  },
+  "card_action_delete": {
+    "message": "ลบ"
+  },
+  "card_action_original": {
+    "message": "ต้นฉบับ"
+  },
+  "card_action_optimized": {
+    "message": "ปรับแล้ว"
+  },
+  "export_size": {
+    "message": "ขนาด"
+  },
+  "export_quality": {
+    "message": "คุณภาพ"
+  },
+  "export_optimize_exports": {
+    "message": "ปรับไฟล์ที่ส่งออกให้เหมาะสม"
+  },
+  "export_pretty": {
+    "message": "จัดรูปแบบให้อ่านง่าย"
+  },
+  "export_floating": {
+    "message": "ความละเอียดทศนิยม"
+  },
+  "export_filename": {
+    "message": "ชื่อไฟล์"
+  },
+  "export_filetype": {
+    "message": "ประเภทไฟล์"
+  },
+  "export_export_filename": {
+    "message": "ชื่อไฟล์ Zip"
+  },
+  "export_filename_prefix": {
+    "message": "คำนำหน้าไฟล์"
+  },
+  "export_prefix_tooltip": {
+    "message": "คำนำหน้าที่จะเพิ่มไว้ที่ต้นชื่อไฟล์แต่ละไฟล์"
+  },
+  "export_copy_clipboard": {
+    "message": "คัดลอกไปยังคลิปบอร์ด"
+  },
+  "export_copied": {
+    "message": "คัดลอกแล้ว"
+  },
+  "export_download": {
+    "message": "ดาวน์โหลด"
+  },
+  "export_files": {
+    "message": "ไฟล์"
+  },
+  "export_export": {
+    "message": "ส่งออก"
+  },
+  "export_settings": {
+    "message": "การตั้งค่า"
+  },
+  "main_copy": {
+    "message": "คัดลอก"
+  },
+  "main_copy_collection": {
+    "message": "คัดลอกรายการไปยังคอลเลกชัน"
+  },
+  "main_name": {
+    "message": "ชื่อ"
+  },
+  "main_submit": {
+    "message": "ส่ง"
+  },
+  "main_cancel": {
+    "message": "ยกเลิก"
+  },
+  "main_delete": {
+    "message": "ลบ"
+  },
+  "main_move": {
+    "message": "ย้าย"
+  },
+  "main_move_collection": {
+    "message": "ย้ายรายการไปยังคอลเลกชัน"
+  },
+  "main_showing": {
+    "message": "แสดง"
+  },
+  "main_of": {
+    "message": "จาก"
+  },
+  "main_results": {
+    "message": "รายการ"
+  },
+  "main_select": {
+    "message": "เลือก"
+  },
+  "main_all": {
+    "message": "ทั้งหมด"
+  },
+  "main_none": {
+    "message": "ไม่เลือก"
+  },
+  "main_load_more": {
+    "message": "โหลดเพิ่มเติม"
+  },
+  "upload_upload": {
+    "message": "อัปโหลด"
+  },
+  "upload_file": {
+    "message": "ไฟล์"
+  },
+  "upload_clipboard": {
+    "message": "คลิปบอร์ด"
+  },
+  "upload_upload_files": {
+    "message": "อัปโหลดไฟล์"
+  },
+  "upload_drag_files": {
+    "message": "หรือลากและวาง"
+  },
+  "upload_file_limit": {
+    "message": "ไฟล์ SVG ขนาดไม่เกิน 10mb"
+  },
+  "upload_item": {
+    "message": "รายการ"
+  },
+  "upload_uploaded": {
+    "message": "อัปโหลดแล้ว"
+  },
+  "upload_error": {
+    "message": "SVG ไม่ถูกต้อง โปรดตรวจสอบสตริงแล้วลองอีกครั้ง"
+  },
+  "details_optimize": {
+    "message": "ปรับให้เหมาะสม"
+  },
+  "details_format": {
+    "message": "จัดรูปแบบ"
+  },
+  "details_live": {
+    "message": "นี่คือตัวแก้ไขแบบเรียลไทม์ ลองเปลี่ยนโค้ดดู"
+  },
+  "details_download": {
+    "message": "ดาวน์โหลด"
+  },
+  "details_settings": {
+    "message": "การตั้งค่า"
+  },
+  "details_floating_tooltip": {
+    "message": "ความละเอียดของเลขทศนิยม จะถูกส่งไปยังปลั๊กอินแต่ละตัวที่รองรับพารามิเตอร์นี้"
+  },
+  "details_plugin": {
+    "message": "ปลั๊กอิน"
+  },
+  "details_set_default": {
+    "message": "ตั้งเป็นค่าเริ่มต้น"
+  },
+  "details_default": {
+    "message": "การตั้งค่าเริ่มต้น"
+  },
+  "details_svgo_default": {
+    "message": "ค่าเริ่มต้นของ SVGO"
+  },
+  "details_deselect_all": {
+    "message": "ยกเลิกการเลือกทั้งหมด"
+  },
+  "details_preview": {
+    "message": "ตัวอย่าง"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Data URI"
+  },
+  "details_svgr": {
+    "message": "ตัวเลือก SVGR"
+  },
+  "details_component_name": {
+    "message": "ชื่อคอมโพเนนต์"
+  },
+  "details_component_desc": {
+    "message": "ชื่อของคอมโพเนนต์ที่ส่งออก"
+  },
+  "details_dimensions": {
+    "message": "ขนาด"
+  },
+  "details_dimensions_desc": {
+    "message": "คงแอตทริบิวต์ width และ height จากแท็ก SVG ราก"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "ส่ง forward ref ให้กับแท็ก SVG ราก"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "แก้ไขโหนด SVG ทั้งหมดให้ขึ้นต้นด้วยตัวพิมพ์ใหญ่และใช้เทมเพลตเฉพาะที่นำเข้าจาก react-native-svg โหนดที่ไม่รองรับทั้งหมดจะถูกลบออก"
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "สร้างนิยามประเภทสำหรับ TypeScript"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "ครอบคอมโพเนนต์ที่ส่งออกด้วย React.memo"
+  },
+  "details_background_color": {
+    "message": "สีพื้นหลัง"
+  },
+  "details_svgr_error": {
+    "message": "เกิดข้อผิดพลาดในการสร้างคอมโพเนนต์ SVGR"
+  },
+  "details_are_you_sure": {
+    "message": "คุณแน่ใจหรือไม่ว่าต้องการออก? การเปลี่ยนแปลงของคุณจะสูญหาย"
+  },
+  "details_edit_svg": {
+    "message": "แก้ไข SVG"
+  },
+  "details_reset_changes": {
+    "message": "รีเซ็ตการเปลี่ยนแปลง"
+  },
+  "details_save_changes": {
+    "message": "บันทึกการเปลี่ยนแปลง"
+  },
+  "onboarding_title": {
+    "message": "เริ่มต้นใช้งาน"
+  },
+  "onboarding_new": {
+    "message": "มีอะไรใหม่"
+  },
+  "onboarding_version": {
+    "message": "เวอร์ชัน 5"
+  },
+  "onboarding_desc": {
+    "message": "เปิด SVG Gobbler โดยคลิกไอคอนส่วนขยายในแถบเครื่องมือ หรือคลิกขวาบนหน้าเว็บแล้วเลือกรายการเมนู SVG Gobbler"
+  },
+  "onboarding_launch": {
+    "message": "Gobble หน้านี้"
+  },
+  "onboarding_visit": {
+    "message": "ไปที่ GitHub"
+  },
+  "settings_about": {
+    "message": "เกี่ยวกับ"
+  },
+  "settings_about_desc": {
+    "message": "ประวัติโดยย่อของส่วนขยาย SVG Gobbler และวิธีสนับสนุน"
+  },
+  "settings_contribute": {
+    "message": "ร่วมพัฒนา"
+  },
+  "settings_contribute_desc": {
+    "message": "ส่วนขยาย SVG Gobbler เป็นโอเพนซอร์สและเปิดให้"
+  },
+  "settings_contribute_desc_2": {
+    "message": "ร่วมพัฒนาบน GitHub"
+  },
+  "settings_bug": {
+    "message": "รายงานบั๊ก"
+  },
+  "settings_bug_desc": {
+    "message": "พบบั๊กหรือต้องการขอฟีเจอร์ใหม่?"
+  },
+  "settings_open_issue": {
+    "message": "เปิด issue บน GitHub"
+  },
+  "settings_disclaimer": {
+    "message": "ข้อจำกัดความรับผิดชอบ"
+  },
+  "settings_disclaimer_desc": {
+    "message": "ส่วนขยายเบราว์เซอร์โอเพนซอร์สนี้สร้างขึ้นเพื่ออำนวยความสะดวกในการดาวน์โหลดไอคอน SVG จากเว็บไซต์เพื่อการใช้งานส่วนตัว การศึกษา หรือการใช้งานในวิชาชีพที่ถูกต้องตามกฎหมาย ผู้ใช้ควรเคารพสิทธิในทรัพย์สินทางปัญญา และไม่ควรใช้เครื่องมือนี้เพื่อละเมิดลิขสิทธิ์หรือเพื่อวัตถุประสงค์ทางการค้าโดยไม่ได้รับอนุญาตอย่างถูกต้อง"
+  },
+  "settings_default_svgo": {
+    "message": "การกำหนดค่า SVGO เริ่มต้น"
+  },
+  "settings_default_svgo_desc": {
+    "message": "การกำหนดค่าปลั๊กอิน SVGO เริ่มต้นที่จะใช้เมื่อเปิด SVG Gobbler"
+  },
+  "settings_export": {
+    "message": "ส่งออก"
+  },
+  "settings_export_desc": {
+    "message": "การตั้งค่าการกำหนดค่าสำหรับแผงส่งออก"
+  },
+  "settings_general": {
+    "message": "ทั่วไป"
+  },
+  "settings_general_desc": {
+    "message": "ปรับแต่งการทำงานของ SVG Gobbler ในเบราว์เซอร์ของคุณ การตั้งค่าเหล่านี้ใช้เฉพาะกับโปรไฟล์เบราว์เซอร์นี้"
+  },
+  "settings_kbd": {
+    "message": "แป้นพิมพ์ลัด"
+  },
+  "settings_kbd_desc": {
+    "message": "แป้นพิมพ์ลัดปัจจุบันสำหรับเปิด SVG Gobbler คือ"
+  },
+  "settings_kbd_desc_2": {
+    "message": "หากต้องการแก้ไขหรือลบแป้นพิมพ์ลัดนี้"
+  },
+  "settings_kbd_desc_3": {
+    "message": "ไปที่หน้าแป้นพิมพ์ลัดของส่วนขยาย"
+  },
+  "settings_settings": {
+    "message": "การตั้งค่า"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "สีพื้นที่วาด"
+  },
+  "topbar_canvas": {
+    "message": "เปลี่ยนสีพื้นที่วาด"
+  },
+  "topbar_upload": {
+    "message": "อัปโหลด"
+  },
+  "topbar_size": {
+    "message": "ขนาด"
+  },
+  "topbar_sort_none": {
+    "message": "ไม่มี"
+  },
+  "topbar_sort_size_asc": {
+    "message": "ขนาดไฟล์: น้อยไปมาก"
+  },
+  "topbar_sort_size_desc": {
+    "message": "ขนาดไฟล์: มากไปน้อย"
+  },
+  "topbar_sort": {
+    "message": "เรียงลำดับ"
+  },
+  "topbar_sort_last_asc": {
+    "message": "แก้ไขล่าสุด: ใหม่สุด"
+  },
+  "topbar_sort_last_desc": {
+    "message": "แก้ไขล่าสุด: เก่าสุด"
+  },
+  "topbar_color_tooltip": {
+    "message": "โหมดสี"
+  },
+  "topbar_color": {
+    "message": "สลับโหมดสี"
+  },
+  "topbar_view": {
+    "message": "มุมมอง"
+  },
+  "topbar_hide_cors": {
+    "message": "ซ่อนรายการที่ถูกจำกัดโดย CORS"
+  },
+  "topbar_collection": {
+    "message": "คอลเลกชัน"
+  },
+  "sidebar_create_new": {
+    "message": "สร้างคอลเลกชันใหม่"
+  },
+  "sidebar_name": {
+    "message": "ชื่อ"
+  },
+  "sidebar_upload_files": {
+    "message": "อัปโหลดไฟล์"
+  },
+  "sidebar_drag_files": {
+    "message": "หรือลากและวาง"
+  },
+  "sidebar_file_limit": {
+    "message": "ไฟล์ SVG ขนาดไม่เกิน 10mb"
+  },
+  "sidebar_item": {
+    "message": "รายการ"
+  },
+  "sidebar_uploaded": {
+    "message": "อัปโหลดแล้ว"
+  },
+  "sidebar_create_collection": {
+    "message": "สร้างคอลเลกชัน"
+  },
+  "sidebar_cancel": {
+    "message": "ยกเลิก"
+  },
+  "sidebar_close": {
+    "message": "ปิดแถบด้านข้าง"
+  },
+  "sidebar_reset": {
+    "message": "รีเซ็ตสภาพแวดล้อม"
+  },
+  "sidebar_review": {
+    "message": "เขียนรีวิว"
+  },
+  "sidebar_support": {
+    "message": "สนับสนุน SVG Gobbler"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler ใช้งานฟรี"
+  },
+  "sidebar_open": {
+    "message": "เป็นโอเพนซอร์ส"
+  },
+  "sidebar_support_2": {
+    "message": "และขับเคลื่อนด้วยพลังบวกล้วน ๆ หากคุณพบปัญหาหรือต้องการฟีเจอร์ที่ยังไม่มี โปรดเปิด issue หรือส่งอีเมลไปที่ ross@rossmoody.com เพื่อให้แก้ไขก่อนที่จะให้รีวิวที่ไม่ดี"
+  },
+  "sidebar_support_3": {
+    "message": "หากคุณชอบ SVG Gobbler โปรดพิจารณาเขียนรีวิวเพื่อช่วยให้คนอื่นค้นพบ"
+  },
+  "sidebar_support_submit": {
+    "message": "ส่งรีวิว"
+  },
+  "sidebar_new_collection": {
+    "message": "คอลเลกชันใหม่"
+  },
+  "sidebar_settings": {
+    "message": "การตั้งค่า"
+  },
+  "export_apply": {
+    "message": "นำไปใช้"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "ล้างแอตทริบิวต์"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "ลบช่องว่างที่ซ้ำซ้อนออกจากค่าแอตทริบิวต์ โดยจะไม่แก้ไขคีย์ของแอตทริบิวต์ และไม่ลบแอตทริบิวต์แม้ค่าจะว่างเปล่าหลังการปรับให้เหมาะสม"
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "ล้าง enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "ลบแอตทริบิวต์ enable-background ยกเว้นเมื่อมีการใช้ในอิลิเมนต์ filter"
+  },
+  "svgo_cleanupIDs": {
+    "message": "ล้าง ID"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "ลบ ID ที่ไม่ได้ใช้ และย่อ ID ที่อิลิเมนต์อื่นอ้างอิงถึง"
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "ล้างค่าตัวเลข"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "ปัดเศษค่าตัวเลข และลบหน่วยออกเมื่อเป็น 'px' เนื่องจากเป็นค่าเริ่มต้น"
+  },
+  "svgo_collapsGroups": {
+    "message": "ยุบกลุ่ม"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "ค้นหากลุ่มที่ไม่มีผลใด ๆ แล้วทำให้แบนราบ โดยคงเนื้อหาของกลุ่มไว้"
+  },
+  "svgo_convertColors": {
+    "message": "แปลงสี"
+  },
+  "svgo_convertColors_desc": {
+    "message": "แปลงการอ้างอิงสีให้อยู่ในรูปแบบที่สั้นที่สุดที่เทียบเท่ากัน"
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "แปลงวงรีเป็นวงกลม"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "แปลงวงรีที่มีรัศมีเท่ากันให้เป็นวงกลม"
+  },
+  "svgo_convertPathData": {
+    "message": "แปลงข้อมูลพาธ"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "ปรับคำสั่งพาธที่อยู่ในอิลิเมนต์ <path>, <glyph> และ <missing-glyph> ให้เหมาะสม คำสั่งพาธคือไวยากรณ์ที่ใช้ในแอตทริบิวต์ d โดยแต่ละอักขระแทนคำสั่งสำหรับวาดพาธ"
+  },
+  "svgo_convertShapeToPath": {
+    "message": "แปลงรูปทรงเป็นพาธ"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "แปลงรูปทรงพื้นฐานให้เป็นอิลิเมนต์ <path>"
+  },
+  "svgo_convertTransform": {
+    "message": "แปลง transform"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "รวม transform หลายรายการเป็นหนึ่งเดียว และแปลงเมทริกซ์ให้เป็นรูปแบบย่อ"
+  },
+  "svgo_inlineStyles": {
+    "message": "ฝังสไตล์แบบอินไลน์"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "รวมสไตล์จากอิลิเมนต์ <style> เข้าไปในแอตทริบิวต์ style ของอิลิเมนต์ที่ตรงกัน"
+  },
+  "svgo_mergePaths": {
+    "message": "รวมพาธ"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "รวมพาธหลายรายการเป็นหนึ่งเดียว หรือรวมเป็นอิลิเมนต์ <g> หากมีแอตทริบิวต์เหมือนกัน"
+  },
+  "svgo_mergeStyles": {
+    "message": "รวมสไตล์"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "รวมอิลิเมนต์ style หลายรายการเป็นหนึ่งเดียว"
+  },
+  "svgo_minifyStyles": {
+    "message": "ย่อขนาดสไตล์"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "ย่อขนาดอิลิเมนต์ <style> ด้วย CSSO"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "ย้ายแอตทริบิวต์ของอิลิเมนต์ไปยังกลุ่ม"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "ย้ายแอตทริบิวต์ของอิลิเมนต์ไปยังกลุ่มที่ครอบอยู่"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "ย้ายแอตทริบิวต์ของกลุ่มไปยังอิลิเมนต์"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "ย้ายแอตทริบิวต์บางส่วนของกลุ่มไปยังอิลิเมนต์ที่อยู่ภายใน"
+  },
+  "svgo_removeComments": {
+    "message": "ลบความคิดเห็น"
+  },
+  "svgo_removeComments_desc": {
+    "message": "ลบความคิดเห็น XML ออกจากเอกสาร ความคิดเห็น XML คือเนื้อหาระหว่างไวยากรณ์ '<!--' และ '-->' และไม่มีผลต่อการแสดงผล"
+  },
+  "svgo_removeDesc": {
+    "message": "ลบคำอธิบาย"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "ลบอิลิเมนต์ <desc> ออกจากเอกสาร หากอิลิเมนต์ <desc> ว่างเปล่าหรือดูเหมือนมีเพียงข้อมูลระบุโปรแกรมแก้ไข"
+  },
+  "svgo_removeDoctype": {
+    "message": "ลบ doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "ลบ Document Type Definition หรือที่เรียกว่า DOCTYPE ออกจาก svg"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "ลบข้อมูลเนมสเปซของโปรแกรมแก้ไข"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "ลบเนมสเปซ XML อิลิเมนต์ และแอตทริบิวต์ทั้งหมดที่เกี่ยวข้องกับซอฟต์แวร์แก้ไขเวกเตอร์ยอดนิยม"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "ลบแอตทริบิวต์ว่าง"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "ลบแอตทริบิวต์ที่มีค่าว่างเปล่า"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "ลบคอนเทนเนอร์ว่าง"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "ลบอิลิเมนต์คอนเทนเนอร์ในเอกสารที่ไม่มีอิลิเมนต์ลูกหรือแอตทริบิวต์ที่มีความหมาย"
+  },
+  "svgo_removeEmptyText": {
+    "message": "ลบข้อความว่าง"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "ลบอิลิเมนต์ข้อความที่ไม่มีแอตทริบิวต์ที่มีความหมาย"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "ลบอิลิเมนต์ที่ซ่อนอยู่"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "ลบอิลิเมนต์ที่ซ่อนอยู่หรือมองไม่เห็นออกจากเอกสาร ซึ่งอาจเป็นอิลิเมนต์ที่กำหนดความกว้างและความสูงเป็น 0 หรืออิลิเมนต์ที่ถูกซ่อนด้วย CSS"
+  },
+  "svgo_removeMetadata": {
+    "message": "ลบเมทาดาทา"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "ลบอิลิเมนต์ <metadata> ออกจากเอกสาร เมทาดาทาไม่มีผลต่อการแสดงผล ในแง่ของการปรับให้เหมาะสม สามารถลบออกได้อย่างปลอดภัยเสมอ"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "ลบแอตทริบิวต์กลุ่มที่สืบทอดไม่ได้"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "ลบแอตทริบิวต์การนำเสนอของกลุ่มที่ไม่สืบทอดไปยังอิลิเมนต์ลูก"
+  },
+  "svgo_removeTitle": {
+    "message": "ลบชื่อเรื่อง"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "ลบอิลิเมนต์ <title> ออกจากเอกสาร"
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "ลบสิ่งที่ไม่รู้จักและค่าเริ่มต้น"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "ลบอิลิเมนต์และแอตทริบิวต์ที่ไม่รู้จัก รวมถึงแอตทริบิวต์ที่ตั้งเป็นค่าเริ่มต้น"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "ลบเนมสเปซที่ไม่ได้ใช้"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "ลบการประกาศเนมสเปซที่ไม่ได้ใช้ออกจากเอกสาร"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "ลบ defs ที่ไม่มีประโยชน์"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "ลบอิลิเมนต์ลูกของอิลิเมนต์ <defs> ที่ไม่มี ID ให้อ้างอิง"
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "ลบ stroke และ fill ที่ไม่มีประโยชน์"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "ลบแอตทริบิวต์ stroke และ fill ที่ไม่มีประโยชน์"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "ลบคำสั่ง XML"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "ลบคำสั่งประมวลผล XML"
+  },
+  "svgo_sortAttrs": {
+    "message": "เรียงลำดับแอตทริบิวต์"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "เรียงลำดับแอตทริบิวต์ในทุกอิลิเมนต์ของเอกสาร วิธีนี้ไม่ได้ลดขนาดของ SVG แต่ช่วยให้อ่านง่ายขึ้น และอาจช่วยให้อัลกอริทึมการบีบอัดทำงานได้ดีขึ้น"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "เรียงลำดับอิลิเมนต์ลูกของ defs"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "เรียงลำดับอิลิเมนต์ลูกทั้งหมดในอิลิเมนต์ '<defs>' วิธีนี้ไม่ได้ลดขนาดของ SVG แต่อาจช่วยให้อัลกอริทึมการบีบอัดทำงานได้ดีขึ้น"
+  },
+  "svgo_removeViewBox": {
+    "message": "ลบ viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "ลบแอตทริบิวต์ viewBox เมื่อความสูงและความกว้างตรงกัน"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "ล้างรายการค่า"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "ปัดเศษค่าตัวเลขในแอตทริบิวต์ เช่น ค่าใน viewBox, enable-background และ points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "แปลงไล่ระดับสีแบบจุดเดียว"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "แปลงโหนด <linearGradient> และ <radialGradient> ที่มีผลเป็นสีทึบเพียงสีเดียวให้เป็นสีนั้น"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "แปลงสไตล์เป็นแอตทริบิวต์"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "แปลงแอตทริบิวต์การนำเสนอในสไตล์ของอิลิเมนต์ให้เป็นแอตทริบิวต์ XML ที่เทียบเท่า"
+  },
+  "svgo_prefixIds": {
+    "message": "เพิ่มคำนำหน้า ID"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "เพิ่มชื่อไฟล์ที่ระบุเป็นคำนำหน้าให้กับ ID และชื่อ class ของอิลิเมนต์ ค่าเริ่มต้นคือ 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "ลบขนาด"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "ลบแอตทริบิวต์ width และ height ออกจากอิลิเมนต์ <svg> บนสุดหากมีการระบุไว้ และแทนที่ด้วยแอตทริบิวต์ viewBox หากยังไม่มี"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "ลบพาธที่อยู่นอกพื้นที่วาด"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "ลบอิลิเมนต์ <path> ที่วาดอยู่นอก viewBox"
+  },
+  "svgo_removeRasterImages": {
+    "message": "ลบภาพแรสเตอร์"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "ลบภาพ JPEG, PNG และ GIF แบบอินไลน์ออกจากเอกสาร"
+  },
+  "svgo_removeScriptElement": {
+    "message": "ลบอิลิเมนต์ script"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "ลบอิลิเมนต์ <script> ออกจากเอกสาร"
+  },
+  "svgo_removeStyleElement": {
+    "message": "ลบอิลิเมนต์ style"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "ลบอิลิเมนต์ <style> ออกจากเอกสาร"
+  },
+  "svgo_removeXMLNS": {
+    "message": "ลบ XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "ลบแอตทริบิวต์ xmlns ออกจากอิลิเมนต์ <svg> บนสุดในเอกสาร"
+  },
+  "svgo_reusePaths": {
+    "message": "ใช้พาธซ้ำ"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "สร้างนิยามสำหรับพาธที่คล้ายกัน และสลับอิลิเมนต์ <path> เป็นอิลิเมนต์ <use> ที่อ้างอิงถึงนิยาม <path> เดียว"
+  },
+  "zoom_in": {
+    "message": "ซูมเข้า"
+  },
+  "zoom_out": {
+    "message": "ซูมออก"
+  },
+  "name": {
+    "message": "ชื่อ"
+  },
+  "export_prefix_names": {
+    "message": "เพิ่มคำนำหน้าชื่อไฟล์"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "แทนที่ชื่อไอคอนที่เกี่ยวข้องด้วยคำนำหน้าแบบลำดับเลข"
+  },
+  "settings_merge_label": {
+    "message": "รวมคอลเลกชันที่มี URL ต้นทางเดียวกัน"
+  },
+  "settings_merge_tooltip": {
+    "message": "รวมคอลเลกชันที่มี SVG เหมือนกันและใช้ URL ต้นทางเดียวกันโดยอัตโนมัติ"
+  },
+  "settings_importing": {
+    "message": "การนำเข้า"
+  },
+  "settings_importing_desc": {
+    "message": "การตั้งค่าการกำหนดค่าเริ่มต้นสำหรับการนำเข้าคอลเลกชัน"
+  },
+  "settings_collections_title": {
+    "message": "คอลเลกชัน"
+  },
+  "settings_collections_desc": {
+    "message": "การตั้งค่าและตัวเลือกการกำหนดค่าสำหรับข้อมูลและประวัติคอลเลกชัน"
+  },
+  "settings_reset_title": {
+    "message": "รีเซ็ต SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "ล้างคอลเลกชันและข้อมูลทั้งหมดที่เกี่ยวข้องกับ SVG Gobbler ออกจากพื้นที่จัดเก็บในเครื่อง การดำเนินการนี้จะรีเซ็ต SVG Gobbler กลับสู่สถานะเริ่มต้น"
+  },
+  "settings_reset_action": {
+    "message": "รีเซ็ต SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "ส่งออกข้อมูลเป็น JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "ส่งออกคอลเลกชันและข้อมูลทั้งหมดที่เกี่ยวข้องกับ SVG Gobbler เป็นไฟล์ JSON"
+  },
+  "settings_export_all_svg_title": {
+    "message": "ส่งออก SVG เป็น zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "ดาวน์โหลดข้อมูลทั้งหมดจากทุกคอลเลกชันเป็น SVG ในไฟล์ zip"
+  },
+  "settings_export_all_svg_button": {
+    "message": "ส่งออก SVG"
+  },
+  "onboarding_card_color": {
+    "message": "มองเห็น SVG สีขาวได้ยากใช่ไหม? ลองเปลี่ยนสีพื้นที่วาด 🎨"
+  },
+  "paste_cue_title": {
+    "message": "รู้หรือไม่ว่าคุณสามารถวาง SVG ที่นี่ได้?"
+  },
+  "paste_cue_desc": {
+    "message": "เพิ่ม SVG ลงในคอลเลกชันใดก็ได้อย่างรวดเร็วด้วยการวางลงในมุมมองคอลเลกชันโดยตรง"
+  },
+  "paste_cue_action": {
+    "message": "เสร็จสิ้น"
+  },
+  "view_always_show_size": {
+    "message": "แสดงขนาดไฟล์ SVG"
+  },
+  "download_all": {
+    "message": "ดาวน์โหลดทั้งหมด"
+  },
+  "selected": {
+    "message": "ที่เลือก"
+  },
+  "export_download_sprite": {
+    "message": "ดาวน์โหลด"
+  },
+  "export_sprite_prefix": {
+    "message": "คำนำหน้า ID"
+  },
+  "export_sprite_suffix": {
+    "message": "คำต่อท้าย ID"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "เพิ่มคำนำหน้าให้กับ ID ของแต่ละไอคอน"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "เพิ่มคำต่อท้ายให้กับ ID ของแต่ละไอคอน"
+  },
+  "view_show_name": {
+    "message": "แสดงชื่อ SVG"
+  },
+  "view_show_feature_notice": {
+    "message": "มุมมองใหม่!"
+  },
+  "sidebar_feedback": {
+    "message": "ส่งความคิดเห็น"
+  },
+  "feedback_email": {
+    "message": "อีเมล"
+  },
+  "feedback_email_optional": {
+    "message": "(ไม่บังคับ)"
+  },
+  "feedback_feedback": {
+    "message": "ความคิดเห็น"
+  },
+  "feedback_email_optional_description": {
+    "message": "หากคุณต้องการคำตอบจากนักพัฒนาและได้รับเครดิตสำหรับความคิดเห็น"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "ตามตัวอักษร: A ถึง Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "ตามตัวอักษร: Z ถึง A"
+  },
+  "settings_sort_collections_label": {
+    "message": "เรียงคอลเลกชันตามตัวอักษร"
+  },
+  "settings_sort_collections_desc": {
+    "message": "เรียงคอลเลกชันในแถบด้านข้างตามตัวอักษรโดยอัตโนมัติทุกครั้งที่เปิด SVG Gobbler"
+  },
+  "settings_export_title": {
+    "message": "ส่งออก"
+  },
+  "settings_export__desc": {
+    "message": "จัดการและส่งออกข้อมูลในรูปแบบต่าง ๆ ได้จากภายใน SVG Gobbler"
+  },
+  "edit_apply": {
+    "message": "นำไปใช้"
+  },
+  "edit_applied": {
+    "message": "นำไปใช้แล้ว"
+  },
+  "edit_properties": {
+    "message": "คุณสมบัติ"
+  },
+  "edit_custom_name": {
+    "message": "ชื่อคุณสมบัติที่กำหนดเอง"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "ชื่อของคุณสมบัติที่จะนำไปใช้กับอิลิเมนต์ SVG"
+  },
+  "edit_custom_value": {
+    "message": "ค่าคุณสมบัติที่กำหนดเอง"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "ค่าของคุณสมบัติที่จะนำไปใช้กับอิลิเมนต์ SVG"
+  },
+  "edit_reset": {
+    "message": "รีเซ็ต"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Class"
+  },
+  "edit_style": {
+    "message": "Style"
+  },
+  "edit_height": {
+    "message": "ความสูง"
+  },
+  "edit_width": {
+    "message": "ความกว้าง"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Fill"
+  },
+  "edit_id_tooltip": {
+    "message": "สตริงที่จะนำไปใช้กับคุณสมบัติ id ของ SVG ที่เลือก ซึ่งจะแทนที่ id เดิม"
+  },
+  "edit_class_tooltip": {
+    "message": "สตริงที่จะนำไปใช้กับคุณสมบัติ class ของ SVG ที่เลือก ซึ่งจะแทนที่ class เดิม"
+  },
+  "edit_style_tooltip": {
+    "message": "สตริงที่จะนำไปใช้กับคุณสมบัติ style ของ SVG ที่เลือก ซึ่งจะแทนที่ style เดิม"
+  },
+  "edit_height_tooltip": {
+    "message": "สตริงที่จะนำไปใช้กับคุณสมบัติ height ของ SVG ที่เลือก ซึ่งจะแทนที่ height เดิม"
+  },
+  "edit_width_tooltip": {
+    "message": "สตริงที่จะนำไปใช้กับคุณสมบัติ width ของ SVG ที่เลือก ซึ่งจะแทนที่ width เดิม"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "สตริงที่จะนำไปใช้กับคุณสมบัติ viewBox ของ SVG ที่เลือก ซึ่งจะแทนที่ viewBox เดิม"
+  },
+  "edit_fill_tooltip": {
+    "message": "สตริงที่จะนำไปใช้กับคุณสมบัติ fill ของ SVG ที่เลือก ซึ่งจะแทนที่ fill เดิม"
+  },
+  "drop_files": {
+    "message": "วางไฟล์"
+  },
+  "to_upload": {
+    "message": "เพื่ออัปโหลด"
+  },
+  "launch_gobbler": {
+    "message": "การเปิด SVG Gobbler"
+  },
+  "launch_gobbler_desc": {
+    "message": "การตั้งค่าวิธีเปิดส่วนขยาย"
+  },
+  "context_title": {
+    "message": "แสดง SVG Gobbler ในเมนูบริบท"
+  },
+  "context_desc": {
+    "message": "แสดงตัวเลือกสำหรับเปิดส่วนขยายในเมนูบริบทเมื่อคลิกขวาบนหน้าเว็บ"
+  },
+  "storage_warning_title": {
+    "message": "พื้นที่จัดเก็บใกล้เต็ม"
+  },
+  "storage_warning_desc": {
+    "message": "ลบคอลเลกชันเพื่อป้องกันข้อผิดพลาด"
+  },
+  "storage_error_title": {
+    "message": "ไม่สามารถบันทึกการเปลี่ยนแปลงได้"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler ไม่สามารถเขียนลงในพื้นที่จัดเก็บของเบราว์เซอร์ได้ การเปลี่ยนแปลงล่าสุดของคุณอาจสูญหายเมื่อโหลดหน้าใหม่"
+  }
+}

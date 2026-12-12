@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Vis en bekreftelsesdialog før en samling slettes"
+  },
+  "confirm_delete": {
+    "message": "Bekreft sletting av en samling"
+  },
+  "copy_base64_uri": {
+    "message": "Kopier base64-URI"
+  },
+  "copy_uri": {
+    "message": "Kopier data-URI"
+  },
+  "you_sure": {
+    "message": "Er du sikker på at du vil fjerne"
+  },
+  "undone": {
+    "message": "Denne handlingen kan ikke angres."
+  },
+  "remove": {
+    "message": "Fjern"
+  },
+  "cancel": {
+    "message": "Avbryt"
+  },
+  "optimize": {
+    "message": "Optimaliser"
+  },
+  "optimized": {
+    "message": "Optimalisert"
+  },
+  "empty_title": {
+    "message": "Fant ingen SVG-er"
+  },
+  "empty_desc": {
+    "message": "Velg eller dra SVG-er hit for å laste dem opp til denne samlingen"
+  },
+  "empty_action": {
+    "message": "Last opp SVG-er"
+  },
+  "error_title": {
+    "message": "Oi! Det oppstod en feil"
+  },
+  "error_desc": {
+    "message": "Oppgi gjerne nyttige detaljer eller URL-er til kildesider som du er komfortabel med å dele, fra da feilen oppstod, slik at vi kan rette den"
+  },
+  "error_action": {
+    "message": "Oppdater"
+  },
+  "error_primary_action": {
+    "message": "Send"
+  },
+  "error_input_label": {
+    "message": "Feildetaljer"
+  },
+  "feedback_title": {
+    "message": "Kjapt spørsmål: Hvilken funksjon synes du SVG Gobbler mangler?"
+  },
+  "feedback_placeholder": {
+    "message": "Jeg skulle ønske at SVG Gobbler kunne..."
+  },
+  "feedback_primary_action": {
+    "message": "Send inn"
+  },
+  "feedback_secondary_action": {
+    "message": "Avbryt"
+  },
+  "no_results_title": {
+    "message": "Ingen SVG-er å vise"
+  },
+  "no_results_desc": {
+    "message": "Prøv å endre filteret, søket eller visningsinnstillingene for å vise SVG-er"
+  },
+  "review_title": {
+    "message": "Tid for en rask anmeldelse?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler er gratis og åpen kildekode. Hjelp andre med å oppdage den med 5 stjerner."
+  },
+  "review_primary_action": {
+    "message": "Anmeld"
+  },
+  "review_secondary_action": {
+    "message": "Avvis"
+  },
+  "card_open": {
+    "message": "Åpne"
+  },
+  "card_tooltip_cors": {
+    "message": "Denne SVG-en er begrenset av cross-origin resource sharing (CORS) og kan ikke redigeres eller eksporteres direkte fra SVG Gobbler"
+  },
+  "card_onboarding_context": {
+    "message": "Høyreklikk for å åpne hurtigmenyen"
+  },
+  "card_action_copy": {
+    "message": "Kopier original"
+  },
+  "card_action_copy_optimized": {
+    "message": "Kopier optimalisert"
+  },
+  "card_action_download": {
+    "message": "Last ned original"
+  },
+  "card_action_duplicate": {
+    "message": "Dupliser"
+  },
+  "card_action_delete": {
+    "message": "Slett"
+  },
+  "card_action_original": {
+    "message": "Original"
+  },
+  "card_action_optimized": {
+    "message": "Optimalisert"
+  },
+  "export_size": {
+    "message": "Størrelse"
+  },
+  "export_quality": {
+    "message": "Kvalitet"
+  },
+  "export_optimize_exports": {
+    "message": "Optimaliser eksporter"
+  },
+  "export_pretty": {
+    "message": "Formatert utdata"
+  },
+  "export_floating": {
+    "message": "Desimalpresisjon"
+  },
+  "export_filename": {
+    "message": "Filnavn"
+  },
+  "export_filetype": {
+    "message": "Filtype"
+  },
+  "export_export_filename": {
+    "message": "Navn på zip-fil"
+  },
+  "export_filename_prefix": {
+    "message": "Filprefiks"
+  },
+  "export_prefix_tooltip": {
+    "message": "Prefikset som legges til i begynnelsen av hvert filnavn."
+  },
+  "export_copy_clipboard": {
+    "message": "Kopier til utklippstavlen"
+  },
+  "export_copied": {
+    "message": "Kopiert"
+  },
+  "export_download": {
+    "message": "Last ned"
+  },
+  "export_files": {
+    "message": "filer"
+  },
+  "export_export": {
+    "message": "Eksporter"
+  },
+  "export_settings": {
+    "message": "Innstillinger"
+  },
+  "main_copy": {
+    "message": "Kopier"
+  },
+  "main_copy_collection": {
+    "message": "Kopier elementer til samling"
+  },
+  "main_name": {
+    "message": "Navn"
+  },
+  "main_submit": {
+    "message": "Send inn"
+  },
+  "main_cancel": {
+    "message": "Avbryt"
+  },
+  "main_delete": {
+    "message": "Slett"
+  },
+  "main_move": {
+    "message": "Flytt"
+  },
+  "main_move_collection": {
+    "message": "Flytt elementer til samling"
+  },
+  "main_showing": {
+    "message": "Viser"
+  },
+  "main_of": {
+    "message": "av"
+  },
+  "main_results": {
+    "message": "resultater"
+  },
+  "main_select": {
+    "message": "Velg"
+  },
+  "main_all": {
+    "message": "alle"
+  },
+  "main_none": {
+    "message": "ingen"
+  },
+  "main_load_more": {
+    "message": "Last inn flere"
+  },
+  "upload_upload": {
+    "message": "Last opp"
+  },
+  "upload_file": {
+    "message": "Fil"
+  },
+  "upload_clipboard": {
+    "message": "Utklippstavle"
+  },
+  "upload_upload_files": {
+    "message": "Last opp filer"
+  },
+  "upload_drag_files": {
+    "message": "eller dra og slipp"
+  },
+  "upload_file_limit": {
+    "message": "SVG-filer på opptil 10 MB"
+  },
+  "upload_item": {
+    "message": "element(er)"
+  },
+  "upload_uploaded": {
+    "message": "lastet opp"
+  },
+  "upload_error": {
+    "message": "Ugyldig SVG. Kontroller strengen og prøv igjen"
+  },
+  "details_optimize": {
+    "message": "Optimaliser"
+  },
+  "details_format": {
+    "message": "Formater"
+  },
+  "details_live": {
+    "message": "Dette er en live-redigerer – prøv å endre koden"
+  },
+  "details_download": {
+    "message": "Last ned"
+  },
+  "details_settings": {
+    "message": "Innstillinger"
+  },
+  "details_floating_tooltip": {
+    "message": "Presisjon for flyttall. Sendes til hvert programtillegg som støtter denne parameteren."
+  },
+  "details_plugin": {
+    "message": "Programtillegg"
+  },
+  "details_set_default": {
+    "message": "Angi som standard"
+  },
+  "details_default": {
+    "message": "Standardinnstillinger"
+  },
+  "details_svgo_default": {
+    "message": "SVGO-standard"
+  },
+  "details_deselect_all": {
+    "message": "Fjern alle valg"
+  },
+  "details_preview": {
+    "message": "Forhåndsvisning"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Data-URI"
+  },
+  "details_svgr": {
+    "message": "SVGR-alternativer"
+  },
+  "details_component_name": {
+    "message": "Komponentnavn"
+  },
+  "details_component_desc": {
+    "message": "Navnet på den eksporterte komponenten"
+  },
+  "details_dimensions": {
+    "message": "Dimensjoner"
+  },
+  "details_dimensions_desc": {
+    "message": "Behold width- og height-attributtene fra rot-SVG-taggen"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Angi en forward ref til rot-SVG-taggen"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Skriv alle SVG-noder med stor forbokstav og bruk en egen mal med react-native-svg-importer. Alle noder som ikke støttes, fjernes."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Generer typedefinisjoner for TypeScript"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Pakk inn den eksporterte komponenten i React.memo"
+  },
+  "details_background_color": {
+    "message": "Bakgrunnsfarge"
+  },
+  "details_svgr_error": {
+    "message": "Feil ved oppretting av SVGR-komponenten"
+  },
+  "details_are_you_sure": {
+    "message": "Er du sikker på at du vil forlate siden? Endringene dine går tapt."
+  },
+  "details_edit_svg": {
+    "message": "Rediger SVG"
+  },
+  "details_reset_changes": {
+    "message": "Tilbakestill endringer"
+  },
+  "details_save_changes": {
+    "message": "Lagre endringer"
+  },
+  "onboarding_title": {
+    "message": "Kom i gang"
+  },
+  "onboarding_new": {
+    "message": "Nyheter"
+  },
+  "onboarding_version": {
+    "message": "Versjon 5"
+  },
+  "onboarding_desc": {
+    "message": "Start SVG Gobbler ved å klikke på utvidelsesikonet i verktøylinjen eller ved å høyreklikke på en side og velge menyelementet SVG Gobbler."
+  },
+  "onboarding_launch": {
+    "message": "Gobble denne siden"
+  },
+  "onboarding_visit": {
+    "message": "Besøk GitHub"
+  },
+  "settings_about": {
+    "message": "Om"
+  },
+  "settings_about_desc": {
+    "message": "Litt historikk om SVG Gobbler-utvidelsen og hvordan du kan støtte den."
+  },
+  "settings_contribute": {
+    "message": "Bidra"
+  },
+  "settings_contribute_desc": {
+    "message": "SVG Gobbler-utvidelsen er åpen kildekode og tilgjengelig for"
+  },
+  "settings_contribute_desc_2": {
+    "message": "bidrag på GitHub"
+  },
+  "settings_bug": {
+    "message": "Rapporter en feil"
+  },
+  "settings_bug_desc": {
+    "message": "Har du støtt på en feil eller har du et ønske om en funksjon?"
+  },
+  "settings_open_issue": {
+    "message": "Opprett en sak på GitHub"
+  },
+  "settings_disclaimer": {
+    "message": "Ansvarsfraskrivelse"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Denne nettleserutvidelsen med åpen kildekode er laget for, og er ment å gjøre det enklere å laste ned SVG-ikoner fra nettsteder til personlig, pedagogisk eller legitim profesjonell bruk. Brukere forventes å respektere immaterielle rettigheter og bør ikke bruke dette verktøyet til å krenke opphavsrett eller til kommersielle formål uten nødvendig tillatelse."
+  },
+  "settings_default_svgo": {
+    "message": "Standard SVGO-konfigurasjon"
+  },
+  "settings_default_svgo_desc": {
+    "message": "SVGO-programtilleggskonfigurasjonen som brukes som standard når SVG Gobbler startes."
+  },
+  "settings_export": {
+    "message": "Eksport"
+  },
+  "settings_export_desc": {
+    "message": "Konfigurasjonsinnstillinger for eksportpanelet."
+  },
+  "settings_general": {
+    "message": "Generelt"
+  },
+  "settings_general_desc": {
+    "message": "Tilpass hvordan SVG Gobbler fungerer i nettleseren din. Disse innstillingene gjelder bare for denne nettleserprofilen."
+  },
+  "settings_kbd": {
+    "message": "Hurtigtast"
+  },
+  "settings_kbd_desc": {
+    "message": "Gjeldende hurtigtast for å starte SVG Gobbler er"
+  },
+  "settings_kbd_desc_2": {
+    "message": "For å endre eller fjerne denne hurtigtasten"
+  },
+  "settings_kbd_desc_3": {
+    "message": "gå til siden for hurtigtaster for utvidelser"
+  },
+  "settings_settings": {
+    "message": "Innstillinger"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Lerretsfarge"
+  },
+  "topbar_canvas": {
+    "message": "Endre lerretsfarge"
+  },
+  "topbar_upload": {
+    "message": "Last opp"
+  },
+  "topbar_size": {
+    "message": "Størrelse"
+  },
+  "topbar_sort_none": {
+    "message": "Ingen"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Filstørrelse: lav til høy"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Filstørrelse: høy til lav"
+  },
+  "topbar_sort": {
+    "message": "Sorter"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Sist redigert: nyeste"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Sist redigert: eldste"
+  },
+  "topbar_color_tooltip": {
+    "message": "Fargemodus"
+  },
+  "topbar_color": {
+    "message": "Bytt fargemodus"
+  },
+  "topbar_view": {
+    "message": "Visning"
+  },
+  "topbar_hide_cors": {
+    "message": "Skjul CORS-begrensede"
+  },
+  "topbar_collection": {
+    "message": "Samling"
+  },
+  "sidebar_create_new": {
+    "message": "Opprett en ny samling"
+  },
+  "sidebar_name": {
+    "message": "Navn"
+  },
+  "sidebar_upload_files": {
+    "message": "Last opp filer"
+  },
+  "sidebar_drag_files": {
+    "message": "eller dra og slipp"
+  },
+  "sidebar_file_limit": {
+    "message": "SVG-filer på opptil 10 MB"
+  },
+  "sidebar_item": {
+    "message": "element(er)"
+  },
+  "sidebar_uploaded": {
+    "message": "lastet opp"
+  },
+  "sidebar_create_collection": {
+    "message": "Opprett samling"
+  },
+  "sidebar_cancel": {
+    "message": "Avbryt"
+  },
+  "sidebar_close": {
+    "message": "Lukk sidepanelet"
+  },
+  "sidebar_reset": {
+    "message": "Tilbakestill miljøet"
+  },
+  "sidebar_review": {
+    "message": "Skriv en anmeldelse"
+  },
+  "sidebar_support": {
+    "message": "Støtt SVG Gobbler"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler er gratis"
+  },
+  "sidebar_open": {
+    "message": "åpen kildekode"
+  },
+  "sidebar_support_2": {
+    "message": "og drives utelukkende av positive vibber. Hvis du opplever et problem eller savner en funksjon, kan du opprette en sak eller sende e-post til ross@rossmoody.com, slik at det kan rettes før du gir en dårlig anmeldelse."
+  },
+  "sidebar_support_3": {
+    "message": "Hvis du liker SVG Gobbler, kan du vurdere å skrive en anmeldelse for å hjelpe andre med å oppdage den."
+  },
+  "sidebar_support_submit": {
+    "message": "Send inn en anmeldelse"
+  },
+  "sidebar_new_collection": {
+    "message": "Ny samling"
+  },
+  "sidebar_settings": {
+    "message": "Innstillinger"
+  },
+  "export_apply": {
+    "message": "Bruk"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Rydd opp i attributter"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Fjerner overflødige mellomrom fra attributtverdier. Dette endrer ikke attributtnøklene, og fjerner dem heller ikke hvis verdien blir tom etter optimaliseringen."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "Rydd opp i enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Fjerner attributtet enable-background, med mindre det brukes i et filter-element"
+  },
+  "svgo_cleanupIDs": {
+    "message": "Rydd opp i ID-er"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Fjerner ubrukte ID-er og forkorter ID-er som det refereres til fra andre elementer."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Rydd opp i numeriske verdier"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Avrunder numeriske verdier og fjerner enheten når den er 'px', siden dette er standard."
+  },
+  "svgo_collapsGroups": {
+    "message": "Slå sammen grupper"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Finner grupper som i praksis ikke gjør noe, og flater dem ut, samtidig som innholdet i gruppene bevares."
+  },
+  "svgo_convertColors": {
+    "message": "Konverter farger"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Konverterer fargereferanser til den korteste tilsvarende formen."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Konverter ellipse til sirkel"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Konverterer ellipser med like radier til sirkler."
+  },
+  "svgo_convertPathData": {
+    "message": "Konverter banedata"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Optimaliserer banekommandoer i <path>-, <glyph>- og <missing-glyph>-elementer. Banekommandoer er syntaksen som brukes i d-attributtet, der hvert tegn representerer en instruksjon for å tegne baner."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Konverter figur til bane"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Konverterer grunnleggende figurer til <path>-elementer."
+  },
+  "svgo_convertTransform": {
+    "message": "Konverter transformasjoner"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Slår sammen flere transformasjoner til én og konverterer matriser til korte aliaser"
+  },
+  "svgo_inlineStyles": {
+    "message": "Bygg inn stiler"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Fletter stiler fra <style>-elementer inn i style-attributtet til samsvarende elementer"
+  },
+  "svgo_mergePaths": {
+    "message": "Slå sammen baner"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Slår sammen flere baner til én, eller til et <g>-element hvis de har de samme attributtene"
+  },
+  "svgo_mergeStyles": {
+    "message": "Slå sammen stiler"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Slår sammen flere style-elementer til ett"
+  },
+  "svgo_minifyStyles": {
+    "message": "Minifiser stiler"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "Minifiserer <style>-elementer med CSSO"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Flytt elementattributter til gruppe"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Flytter et elements attributter til den omsluttende gruppen"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Flytt gruppeattributter til elementer"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Flytter enkelte gruppeattributter til elementene i gruppen"
+  },
+  "svgo_removeComments": {
+    "message": "Fjern kommentarer"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Fjerner XML-kommentarer fra dokumentet. XML-kommentarer er innholdet mellom '<!--' og '-->', og påvirker ikke gjengivelsen"
+  },
+  "svgo_removeDesc": {
+    "message": "Fjern beskrivelse"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Fjerner <desc>-elementet fra dokumentet hvis <desc>-elementet er tomt eller ser ut til å bare inneholde opplysninger om redigeringsprogrammet"
+  },
+  "svgo_removeDoctype": {
+    "message": "Fjern doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Fjerner dokumenttypedefinisjonen, også kjent som DOCTYPE, fra SVG-en"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Fjern navneromsdata fra redigeringsprogrammer"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Fjerner alle XML-navnerom, elementer og attributter knyttet til populære programmer for vektorredigering"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Fjern tomme attributter"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Fjerner attributter med tomme verdier"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Fjern tomme beholdere"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Fjerner beholderelementer i dokumentet som ikke har underelementer eller meningsfulle attributter"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Fjern tom tekst"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Fjerner tekstelementer som ikke har meningsfulle attributter"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Fjern skjulte elementer"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Fjerner skjulte eller usynlige elementer fra dokumentet. Dette kan være elementer med bredde og høyde definert som 0, eller elementer som bare er skjult med CSS"
+  },
+  "svgo_removeMetadata": {
+    "message": "Fjern metadata"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Fjerner <metadata>-elementet fra dokumentet. Metadata påvirker ikke gjengivelsen. Fra et optimaliseringsperspektiv kan de alltid fjernes trygt"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Fjern ikke-arvbare gruppeattributter"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Fjerner ikke-arvbare presentasjonsattributter for grupper fra underelementer"
+  },
+  "svgo_removeTitle": {
+    "message": "Fjern tittel"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Fjerner <title>-elementet fra dokumentet."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Fjern ukjente og standardverdier"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Fjerner ukjente elementer og attributter, samt attributter som er satt til standardverdien"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Fjern ubrukte navnerom"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Fjerner ubrukte navneromsdeklarasjoner fra dokumentet"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Fjern unyttige defs"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Fjerner underelementer av <defs>-elementet som ikke har en ID å referere til."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Fjern unyttig stroke og fill"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Fjerner unyttige stroke- og fill-attributter"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "Fjern XML-instruksjoner"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Fjerner XML-behandlingsinstruksjoner"
+  },
+  "svgo_sortAttrs": {
+    "message": "Sorter attributter"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Sorterer attributter i alle elementer i dokumentet. Dette reduserer ikke størrelsen på SVG-en, men gir bedre lesbarhet og kan forbedre hvordan komprimeringsalgoritmer fungerer på den"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Sorter defs-underelementer"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Sorterer alle underelementer i '<defs>'-elementet. Dette reduserer ikke størrelsen på SVG-en, men kan forbedre hvordan komprimeringsalgoritmer fungerer på den"
+  },
+  "svgo_removeViewBox": {
+    "message": "Fjern viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Fjerner viewBox-attributtet når høyde og bredde er identiske"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Rydd opp i verdilister"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Avrunder numeriske verdier i attributter, for eksempel i viewBox, enable-background og points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Konverter gradienter med ett stopp"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Konverterer <linearGradient>- og <radialGradient>-noder som i praksis er en ensfarget flate, til fargen"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Konverter stil til attributter"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Konverterer presentasjonsattributter i elementstiler til det tilsvarende XML-attributtet"
+  },
+  "svgo_prefixIds": {
+    "message": "Legg til prefiks for ID-er"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Legger til det angitte filnavnet som prefiks for elementenes ID-er og klassenavn. Standard er 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Fjern dimensjoner"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Fjerner width- og height-attributtene fra det øverste <svg>-elementet hvis de er angitt, og erstatter dem med viewBox-attributtet hvis det mangler"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Fjern baner utenfor lerretet"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Fjerner <path>-elementer som tegnes utenfor en viewBox"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Fjern rasterbilder"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Fjerner innebygde JPEG-, PNG- og GIF-bilder fra dokumentet"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Fjern script-elementer"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Fjerner <script>-elementer fra dokumentet"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Fjern style-elementer"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Fjerner <style>-elementer fra dokumentet"
+  },
+  "svgo_removeXMLNS": {
+    "message": "Fjern XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Fjerner xmlns-attributtet fra det øverste <svg>-elementet i dokumentet"
+  },
+  "svgo_reusePaths": {
+    "message": "Gjenbruk baner"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Oppretter en definisjon for like baner og bytter ut <path>-elementene med <use>-elementer som refererer til én enkelt <path>-definisjon"
+  },
+  "zoom_in": {
+    "message": "Zoom inn"
+  },
+  "zoom_out": {
+    "message": "Zoom ut"
+  },
+  "name": {
+    "message": "Navn"
+  },
+  "export_prefix_names": {
+    "message": "Legg til prefiks for filnavn"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Overstyr tilknyttede ikonnavn med et nummerert prefiks"
+  },
+  "settings_merge_label": {
+    "message": "Slå sammen samlinger med samme kilde-URL"
+  },
+  "settings_merge_tooltip": {
+    "message": "Slå automatisk sammen samlinger med identiske SVG-er som har samme kilde-URL"
+  },
+  "settings_importing": {
+    "message": "Import"
+  },
+  "settings_importing_desc": {
+    "message": "Standardinnstillinger for import av samlinger."
+  },
+  "settings_collections_title": {
+    "message": "Samlinger"
+  },
+  "settings_collections_desc": {
+    "message": "Innstillinger og konfigurasjonsalternativer for data og samlingshistorikk"
+  },
+  "settings_reset_title": {
+    "message": "Tilbakestill SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "Fjern alle samlinger og data knyttet til SVG Gobbler fra lokal lagring. Dette tilbakestiller SVG Gobbler til starttilstanden"
+  },
+  "settings_reset_action": {
+    "message": "Tilbakestill SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "Eksporter data som JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "Eksporter alle samlinger og data knyttet til SVG Gobbler som en JSON-fil."
+  },
+  "settings_export_all_svg_title": {
+    "message": "Eksporter SVG-er som zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Last ned alle data som SVG fra alle samlinger som en zip-fil."
+  },
+  "settings_export_all_svg_button": {
+    "message": "Eksporter SVG-er"
+  },
+  "onboarding_card_color": {
+    "message": "Vanskelig å se hvite SVG-er? Endre lerretsfargen 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Visste du at du kan lime inn SVG-er her?"
+  },
+  "paste_cue_desc": {
+    "message": "Legg raskt til SVG-er i en hvilken som helst samling ved å lime dem inn direkte i samlingsvisningen."
+  },
+  "paste_cue_action": {
+    "message": "Ferdig"
+  },
+  "view_always_show_size": {
+    "message": "Vis SVG-filstørrelser"
+  },
+  "download_all": {
+    "message": "Last ned alle"
+  },
+  "selected": {
+    "message": "valgt"
+  },
+  "export_download_sprite": {
+    "message": "Last ned"
+  },
+  "export_sprite_prefix": {
+    "message": "Prefiks for ID-er"
+  },
+  "export_sprite_suffix": {
+    "message": "Suffiks for ID-er"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Legg til et prefiks i ID-en til hvert ikon"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Legg til et suffiks i ID-en til hvert ikon"
+  },
+  "view_show_name": {
+    "message": "Vis SVG-navn"
+  },
+  "view_show_feature_notice": {
+    "message": "Nye visninger!"
+  },
+  "sidebar_feedback": {
+    "message": "Send tilbakemelding"
+  },
+  "feedback_email": {
+    "message": "E-post"
+  },
+  "feedback_email_optional": {
+    "message": "(valgfritt)"
+  },
+  "feedback_feedback": {
+    "message": "Tilbakemelding"
+  },
+  "feedback_email_optional_description": {
+    "message": "Hvis du ønsker svar fra utvikleren og kreditt for tilbakemeldingen"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Alfabetisk: A til Å"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Alfabetisk: Å til A"
+  },
+  "settings_sort_collections_label": {
+    "message": "Sorter samlinger alfabetisk"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Sorter samlingene i sidepanelet alfabetisk automatisk hver gang SVG Gobbler startes"
+  },
+  "settings_export_title": {
+    "message": "Eksport"
+  },
+  "settings_export__desc": {
+    "message": "Administrer og eksporter data i ulike formater direkte i SVG Gobbler."
+  },
+  "edit_apply": {
+    "message": "Bruk"
+  },
+  "edit_applied": {
+    "message": "Brukt"
+  },
+  "edit_properties": {
+    "message": "Egenskaper"
+  },
+  "edit_custom_name": {
+    "message": "Navn på egendefinert egenskap"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "Navnet på egenskapen som skal brukes på SVG-elementet"
+  },
+  "edit_custom_value": {
+    "message": "Verdi for egendefinert egenskap"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "Verdien til egenskapen som skal brukes på SVG-elementet"
+  },
+  "edit_reset": {
+    "message": "Tilbakestill"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Klasse"
+  },
+  "edit_style": {
+    "message": "Stil"
+  },
+  "edit_height": {
+    "message": "Høyde"
+  },
+  "edit_width": {
+    "message": "Bredde"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Fyll"
+  },
+  "edit_id_tooltip": {
+    "message": "Strengen som skal brukes på id-egenskapen for de valgte SVG-ene. Erstatter eksisterende id"
+  },
+  "edit_class_tooltip": {
+    "message": "Strengen som skal brukes på class-egenskapen for de valgte SVG-ene. Erstatter eksisterende class"
+  },
+  "edit_style_tooltip": {
+    "message": "Strengen som skal brukes på style-egenskapen for de valgte SVG-ene. Erstatter eksisterende style"
+  },
+  "edit_height_tooltip": {
+    "message": "Strengen som skal brukes på height-egenskapen for de valgte SVG-ene. Erstatter eksisterende height"
+  },
+  "edit_width_tooltip": {
+    "message": "Strengen som skal brukes på width-egenskapen for de valgte SVG-ene. Erstatter eksisterende width"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "Strengen som skal brukes på viewBox-egenskapen for de valgte SVG-ene. Erstatter eksisterende viewBox"
+  },
+  "edit_fill_tooltip": {
+    "message": "Strengen som skal brukes på fill-egenskapen for de valgte SVG-ene. Erstatter eksisterende fill"
+  },
+  "drop_files": {
+    "message": "Slipp filer"
+  },
+  "to_upload": {
+    "message": "for å laste opp"
+  },
+  "launch_gobbler": {
+    "message": "Oppstart av SVG Gobbler"
+  },
+  "launch_gobbler_desc": {
+    "message": "Innstillinger for hvordan utvidelsen startes"
+  },
+  "context_title": {
+    "message": "Vis SVG Gobbler i hurtigmenyen"
+  },
+  "context_desc": {
+    "message": "Vis et alternativ for å starte utvidelsen i hurtigmenyen når du høyreklikker på siden"
+  },
+  "storage_warning_title": {
+    "message": "Lagringsplassen er nesten full"
+  },
+  "storage_warning_desc": {
+    "message": "Slett samlinger for å unngå feil."
+  },
+  "storage_error_title": {
+    "message": "Endringene kunne ikke lagres"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler kunne ikke skrive til nettleserens lagring. Den siste endringen din kan gå tapt når siden lastes inn på nytt."
+  }
+}

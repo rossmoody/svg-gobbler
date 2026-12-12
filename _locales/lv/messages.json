@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Pirms kolekcijas dzēšanas rādīt apstiprinājuma dialoglodziņu"
+  },
+  "confirm_delete": {
+    "message": "Apstiprināt kolekcijas dzēšanu"
+  },
+  "copy_base64_uri": {
+    "message": "Kopēt base64 URI"
+  },
+  "copy_uri": {
+    "message": "Kopēt datu URI"
+  },
+  "you_sure": {
+    "message": "Vai tiešām vēlaties noņemt"
+  },
+  "undone": {
+    "message": "Šo darbību nevar atsaukt."
+  },
+  "remove": {
+    "message": "Noņemt"
+  },
+  "cancel": {
+    "message": "Atcelt"
+  },
+  "optimize": {
+    "message": "Optimizēt"
+  },
+  "optimized": {
+    "message": "Optimizēts"
+  },
+  "empty_title": {
+    "message": "Nav atrasts neviens SVG"
+  },
+  "empty_desc": {
+    "message": "Atlasiet vai ievelciet SVG šajā apgabalā, lai augšupielādētu tos šajā kolekcijā"
+  },
+  "empty_action": {
+    "message": "Augšupielādēt SVG"
+  },
+  "error_title": {
+    "message": "Ups! Radās kļūda"
+  },
+  "error_desc": {
+    "message": "Norādiet jebkādu noderīgu informāciju vai avota lapu URL, ko esat gatavs kopīgot par šīs kļūdas rašanos, lai mēs varētu to novērst"
+  },
+  "error_action": {
+    "message": "Atsvaidzināt"
+  },
+  "error_primary_action": {
+    "message": "Sūtīt"
+  },
+  "error_input_label": {
+    "message": "Kļūdas informācija"
+  },
+  "feedback_title": {
+    "message": "Ātrs jautājums: kādas funkcijas, jūsuprāt, trūkst SVG Gobbler?"
+  },
+  "feedback_placeholder": {
+    "message": "Es vēlētos, lai SVG Gobbler varētu..."
+  },
+  "feedback_primary_action": {
+    "message": "Iesniegt"
+  },
+  "feedback_secondary_action": {
+    "message": "Atcelt"
+  },
+  "no_results_title": {
+    "message": "Nav SVG, ko rādīt"
+  },
+  "no_results_desc": {
+    "message": "Mēģiniet mainīt filtru, meklēšanu vai skata iestatījumus, lai parādītu SVG"
+  },
+  "review_title": {
+    "message": "Vai atradīsiet brīdi atsauksmei?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler ir bezmaksas un atvērtā koda. Palīdziet citiem to atklāt ar 5 zvaigznēm."
+  },
+  "review_primary_action": {
+    "message": "Novērtēt"
+  },
+  "review_secondary_action": {
+    "message": "Nerādīt"
+  },
+  "card_open": {
+    "message": "Atvērt"
+  },
+  "card_tooltip_cors": {
+    "message": "Šim SVG ir piemēroti starpizcelsmju resursu koplietošanas (CORS) ierobežojumi, tāpēc to nevar tieši rediģēt vai eksportēt no SVG Gobbler"
+  },
+  "card_onboarding_context": {
+    "message": "Ar peles labo pogu atveriet konteksta izvēlni"
+  },
+  "card_action_copy": {
+    "message": "Kopēt oriģinālu"
+  },
+  "card_action_copy_optimized": {
+    "message": "Kopēt optimizēto"
+  },
+  "card_action_download": {
+    "message": "Lejupielādēt oriģinālu"
+  },
+  "card_action_duplicate": {
+    "message": "Dublēt"
+  },
+  "card_action_delete": {
+    "message": "Dzēst"
+  },
+  "card_action_original": {
+    "message": "Oriģināls"
+  },
+  "card_action_optimized": {
+    "message": "Optimizēts"
+  },
+  "export_size": {
+    "message": "Izmērs"
+  },
+  "export_quality": {
+    "message": "Kvalitāte"
+  },
+  "export_optimize_exports": {
+    "message": "Optimizēt eksportētos failus"
+  },
+  "export_pretty": {
+    "message": "Formatēta izvade"
+  },
+  "export_floating": {
+    "message": "Peldošā punkta precizitāte"
+  },
+  "export_filename": {
+    "message": "Faila nosaukums"
+  },
+  "export_filetype": {
+    "message": "Faila tips"
+  },
+  "export_export_filename": {
+    "message": "Zip faila nosaukums"
+  },
+  "export_filename_prefix": {
+    "message": "Faila prefikss"
+  },
+  "export_prefix_tooltip": {
+    "message": "Prefikss, kas tiks pievienots katra faila nosaukuma sākumā."
+  },
+  "export_copy_clipboard": {
+    "message": "Kopēt starpliktuvē"
+  },
+  "export_copied": {
+    "message": "Nokopēts"
+  },
+  "export_download": {
+    "message": "Lejupielādēt"
+  },
+  "export_files": {
+    "message": "faili"
+  },
+  "export_export": {
+    "message": "Eksportēt"
+  },
+  "export_settings": {
+    "message": "Iestatījumi"
+  },
+  "main_copy": {
+    "message": "Kopēt"
+  },
+  "main_copy_collection": {
+    "message": "Kopēt vienumus uz kolekciju"
+  },
+  "main_name": {
+    "message": "Nosaukums"
+  },
+  "main_submit": {
+    "message": "Iesniegt"
+  },
+  "main_cancel": {
+    "message": "Atcelt"
+  },
+  "main_delete": {
+    "message": "Dzēst"
+  },
+  "main_move": {
+    "message": "Pārvietot"
+  },
+  "main_move_collection": {
+    "message": "Pārvietot vienumus uz kolekciju"
+  },
+  "main_showing": {
+    "message": "Rāda"
+  },
+  "main_of": {
+    "message": "no"
+  },
+  "main_results": {
+    "message": "rezultātiem"
+  },
+  "main_select": {
+    "message": "Atlasīt"
+  },
+  "main_all": {
+    "message": "visus"
+  },
+  "main_none": {
+    "message": "nevienu"
+  },
+  "main_load_more": {
+    "message": "Ielādēt vairāk"
+  },
+  "upload_upload": {
+    "message": "Augšupielādēt"
+  },
+  "upload_file": {
+    "message": "Fails"
+  },
+  "upload_clipboard": {
+    "message": "Starpliktuve"
+  },
+  "upload_upload_files": {
+    "message": "Augšupielādēt failus"
+  },
+  "upload_drag_files": {
+    "message": "vai ievelciet un nometiet"
+  },
+  "upload_file_limit": {
+    "message": "SVG faili līdz 10 MB"
+  },
+  "upload_item": {
+    "message": "vienums"
+  },
+  "upload_uploaded": {
+    "message": "augšupielādēts"
+  },
+  "upload_error": {
+    "message": "Nederīgs SVG, pārbaudiet virkni un mēģiniet vēlreiz"
+  },
+  "details_optimize": {
+    "message": "Optimizēt"
+  },
+  "details_format": {
+    "message": "Formatēt"
+  },
+  "details_live": {
+    "message": "Šis ir tiešsaistes redaktors, mēģiniet mainīt kodu"
+  },
+  "details_download": {
+    "message": "Lejupielādēt"
+  },
+  "details_settings": {
+    "message": "Iestatījumi"
+  },
+  "details_floating_tooltip": {
+    "message": "Peldošā punkta skaitļu precizitāte. Tiks nodota katram spraudnim, kas atbalsta šo parametru."
+  },
+  "details_plugin": {
+    "message": "Spraudņi"
+  },
+  "details_set_default": {
+    "message": "Iestatīt kā noklusējumu"
+  },
+  "details_default": {
+    "message": "Noklusējuma iestatījumi"
+  },
+  "details_svgo_default": {
+    "message": "SVGO noklusējums"
+  },
+  "details_deselect_all": {
+    "message": "Noņemt visu atlasi"
+  },
+  "details_preview": {
+    "message": "Priekšskatījums"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Datu URI"
+  },
+  "details_svgr": {
+    "message": "SVGR opcijas"
+  },
+  "details_component_name": {
+    "message": "Komponenta nosaukums"
+  },
+  "details_component_desc": {
+    "message": "Eksportētā komponenta nosaukums"
+  },
+  "details_dimensions": {
+    "message": "Izmēri"
+  },
+  "details_dimensions_desc": {
+    "message": "Saglabāt saknes SVG taga atribūtus width un height"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Nodot forward ref saknes SVG tagam"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Pārveidot visus SVG mezglus ar lielajiem burtiem un izmantot noteiktu veidni ar react-native-svg importiem. Visi neatbalstītie mezgli tiks noņemti."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Ģenerēt TypeScript tipu definīcijas"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Ietīt eksportēto komponentu React.memo"
+  },
+  "details_background_color": {
+    "message": "Fona krāsa"
+  },
+  "details_svgr_error": {
+    "message": "Kļūda, veidojot SVGR komponentu"
+  },
+  "details_are_you_sure": {
+    "message": "Vai tiešām vēlaties iziet? Jūsu izmaiņas tiks zaudētas."
+  },
+  "details_edit_svg": {
+    "message": "Rediģēt SVG"
+  },
+  "details_reset_changes": {
+    "message": "Atiestatīt izmaiņas"
+  },
+  "details_save_changes": {
+    "message": "Saglabāt izmaiņas"
+  },
+  "onboarding_title": {
+    "message": "Darba sākšana"
+  },
+  "onboarding_new": {
+    "message": "Jaunumi"
+  },
+  "onboarding_version": {
+    "message": "5. versija"
+  },
+  "onboarding_desc": {
+    "message": "Palaidiet SVG Gobbler, noklikšķinot uz paplašinājuma ikonas rīkjoslā vai ar peles labo pogu noklikšķinot lapā un izvēloties izvēlnes vienumu SVG Gobbler."
+  },
+  "onboarding_launch": {
+    "message": "Skenēt šo lapu"
+  },
+  "onboarding_visit": {
+    "message": "Apmeklēt GitHub"
+  },
+  "settings_about": {
+    "message": "Par"
+  },
+  "settings_about_desc": {
+    "message": "Mazliet par SVG Gobbler paplašinājuma vēsturi un to, kā to atbalstīt."
+  },
+  "settings_contribute": {
+    "message": "Piedalīties"
+  },
+  "settings_contribute_desc": {
+    "message": "SVG Gobbler paplašinājums ir atvērtā koda un pieejams"
+  },
+  "settings_contribute_desc_2": {
+    "message": "līdzdalībai GitHub"
+  },
+  "settings_bug": {
+    "message": "Ziņot par kļūdu"
+  },
+  "settings_bug_desc": {
+    "message": "Saskārāties ar kļūdu vai jums ir funkcijas pieprasījums?"
+  },
+  "settings_open_issue": {
+    "message": "Izveidot problēmas pieteikumu GitHub"
+  },
+  "settings_disclaimer": {
+    "message": "Atruna"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Šis atvērtā koda pārlūkprogrammas paplašinājums ir izveidots un paredzēts, lai atvieglotu SVG ikonu lejupielādi no tīmekļa vietnēm personiskai, izglītojošai vai likumīgai profesionālai lietošanai. Lietotājiem ir jārespektē intelektuālā īpašuma tiesības, un viņi nedrīkst izmantot šo rīku autortiesību pārkāpšanai vai komerciāliem mērķiem bez atbilstošas atļaujas."
+  },
+  "settings_default_svgo": {
+    "message": "Noklusējuma SVGO konfigurācija"
+  },
+  "settings_default_svgo_desc": {
+    "message": "Noklusējuma SVGO spraudņu konfigurācija, kas tiks izmantota, palaižot SVG Gobbler."
+  },
+  "settings_export": {
+    "message": "Eksportēšana"
+  },
+  "settings_export_desc": {
+    "message": "Eksportēšanas paneļa konfigurācijas iestatījumi."
+  },
+  "settings_general": {
+    "message": "Vispārīgi"
+  },
+  "settings_general_desc": {
+    "message": "Pielāgojiet, kā SVG Gobbler darbojas jūsu pārlūkprogrammā. Šie iestatījumi attiecas tikai uz šo pārlūkprogrammas profilu."
+  },
+  "settings_kbd": {
+    "message": "Īsinājumtaustiņš"
+  },
+  "settings_kbd_desc": {
+    "message": "Pašreizējais īsinājumtaustiņš SVG Gobbler palaišanai ir"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Lai rediģētu vai noņemtu šo īsinājumtaustiņu,"
+  },
+  "settings_kbd_desc_3": {
+    "message": "apmeklējiet paplašinājumu īsinājumtaustiņu lapu"
+  },
+  "settings_settings": {
+    "message": "Iestatījumi"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Audekla krāsa"
+  },
+  "topbar_canvas": {
+    "message": "Mainīt audekla krāsu"
+  },
+  "topbar_upload": {
+    "message": "Augšupielādēt"
+  },
+  "topbar_size": {
+    "message": "Izmērs"
+  },
+  "topbar_sort_none": {
+    "message": "Nav"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Faila izmērs: no mazākā līdz lielākajam"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Faila izmērs: no lielākā līdz mazākajam"
+  },
+  "topbar_sort": {
+    "message": "Kārtot"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Pēdējoreiz rediģēts: jaunākie"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Pēdējoreiz rediģēts: vecākie"
+  },
+  "topbar_color_tooltip": {
+    "message": "Krāsu režīms"
+  },
+  "topbar_color": {
+    "message": "Pārslēgt krāsu režīmu"
+  },
+  "topbar_view": {
+    "message": "Skats"
+  },
+  "topbar_hide_cors": {
+    "message": "Paslēpt ar CORS ierobežotos"
+  },
+  "topbar_collection": {
+    "message": "Kolekcija"
+  },
+  "sidebar_create_new": {
+    "message": "Izveidot jaunu kolekciju"
+  },
+  "sidebar_name": {
+    "message": "Nosaukums"
+  },
+  "sidebar_upload_files": {
+    "message": "Augšupielādēt failus"
+  },
+  "sidebar_drag_files": {
+    "message": "vai ievelciet un nometiet"
+  },
+  "sidebar_file_limit": {
+    "message": "SVG faili līdz 10 MB"
+  },
+  "sidebar_item": {
+    "message": "vienums"
+  },
+  "sidebar_uploaded": {
+    "message": "augšupielādēts"
+  },
+  "sidebar_create_collection": {
+    "message": "Izveidot kolekciju"
+  },
+  "sidebar_cancel": {
+    "message": "Atcelt"
+  },
+  "sidebar_close": {
+    "message": "Aizvērt sānjoslu"
+  },
+  "sidebar_reset": {
+    "message": "Atiestatīt vidi"
+  },
+  "sidebar_review": {
+    "message": "Atstāt atsauksmi"
+  },
+  "sidebar_support": {
+    "message": "Atbalstīt SVG Gobbler"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler ir bezmaksas,"
+  },
+  "sidebar_open": {
+    "message": "atvērtā koda"
+  },
+  "sidebar_support_2": {
+    "message": "un darbojas tikai uz pozitīvas enerģijas. Ja jums ir problēma vai vēlaties kādu trūkstošu funkciju, pirms negatīvas atsauksmes iesniegšanas, lūdzu, izveidojiet problēmas pieteikumu vai rakstiet uz ross@rossmoody.com, lai to novērstu."
+  },
+  "sidebar_support_3": {
+    "message": "Ja jums patīk SVG Gobbler, lūdzu, apsveriet iespēju atstāt atsauksmi, lai palīdzētu citiem to atklāt."
+  },
+  "sidebar_support_submit": {
+    "message": "Iesniegt atsauksmi"
+  },
+  "sidebar_new_collection": {
+    "message": "Jauna kolekcija"
+  },
+  "sidebar_settings": {
+    "message": "Iestatījumi"
+  },
+  "export_apply": {
+    "message": "Lietot"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Notīrīt atribūtus"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Noņem liekās atstarpes no atribūtu vērtībām. Tas nemaina atribūtu atslēgas un nenoņem tās, ja pēc optimizācijas vērtība kļūst tukša."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "Notīrīt enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Noņem atribūtu enable-background, ja vien tas netiek izmantots filtra elementā"
+  },
+  "svgo_cleanupIDs": {
+    "message": "Notīrīt ID"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Noņem neizmantotos ID un saīsina ID, uz kuriem atsaucas citi elementi."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Notīrīt skaitliskās vērtības"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Noapaļo skaitliskās vērtības un noņem mērvienību, ja tā ir 'px', jo tā ir noklusējuma mērvienība."
+  },
+  "svgo_collapsGroups": {
+    "message": "Sakļaut grupas"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Atrod grupas, kas faktiski neko nedara, un izlīdzina tās, saglabājot grupu saturu."
+  },
+  "svgo_convertColors": {
+    "message": "Pārvērst krāsas"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Pārvērš krāsu atsauces īsākajā līdzvērtīgajā formā."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Pārvērst elipsi par apli"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Pārvērš elipses ar vienādiem rādiusiem par apļiem."
+  },
+  "svgo_convertPathData": {
+    "message": "Pārvērst ceļa datus"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Optimizē ceļa komandas elementos <path>, <glyph> un <missing-glyph>. Ceļa komandas ir sintakse, ko izmanto atribūtā d; katra rakstzīme apzīmē instrukciju ceļu zīmēšanai."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Pārvērst formu par ceļu"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Pārvērš pamatformas par elementiem <path>."
+  },
+  "svgo_convertTransform": {
+    "message": "Pārvērst transformācijas"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Apvieno vairākas transformācijas vienā un pārvērš matricas īsajos aizstājvārdos"
+  },
+  "svgo_inlineStyles": {
+    "message": "Iekļaut stilus"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Apvieno stilus no elementiem <style> atbilstošo elementu atribūtā style"
+  },
+  "svgo_mergePaths": {
+    "message": "Apvienot ceļus"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Apvieno vairākus ceļus vienā vai elementā <g>, ja tiem ir vienādi atribūti"
+  },
+  "svgo_mergeStyles": {
+    "message": "Apvienot stilus"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Apvieno vairākus style elementus vienā"
+  },
+  "svgo_minifyStyles": {
+    "message": "Minificēt stilus"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "Minificē elementus <style>, izmantojot CSSO"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Pārvietot elementu atribūtus uz grupu"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Pārvieto elementu atribūtus uz tos ietverošo grupu"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Pārvietot grupas atribūtus uz elementiem"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Pārvieto dažus grupas atribūtus uz tajā ietvertajiem elementiem"
+  },
+  "svgo_removeComments": {
+    "message": "Noņemt komentārus"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Noņem XML komentārus no dokumenta. XML komentāri ir saturs starp sintaksi '<!--' un '-->', un tie neietekmē renderēšanu"
+  },
+  "svgo_removeDesc": {
+    "message": "Noņemt aprakstu"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Noņem elementu <desc> no dokumenta, ja elements <desc> ir tukšs vai šķiet, ka tajā ir tikai redaktora norāde"
+  },
+  "svgo_removeDoctype": {
+    "message": "Noņemt doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Noņem dokumenta tipa definīciju, ko sauc arī par DOCTYPE, no svg"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Noņemt redaktoru nosaukumvietas datus"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Noņem visas XML nosaukumvietas, elementus un atribūtus, kas saistīti ar populārām vektorgrafikas rediģēšanas programmām"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Noņemt tukšos atribūtus"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Noņem atribūtus ar tukšām vērtībām"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Noņemt tukšos konteinerus"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Noņem dokumenta konteinera elementus, kuriem nav pakārtoto elementu vai nozīmīgu atribūtu"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Noņemt tukšo tekstu"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Noņem teksta elementus, kuriem nav nozīmīgu atribūtu"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Noņemt paslēptos elementus"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Noņem paslēptos vai neredzamos elementus no dokumenta. Tie var būt elementi ar definētu platumu un augstumu 0 vai elementi, kas vienkārši paslēpti ar CSS"
+  },
+  "svgo_removeMetadata": {
+    "message": "Noņemt metadatus"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Noņem elementu <metadata> no dokumenta. Metadati neietekmē renderēšanu. No optimizācijas viedokļa tos vienmēr var droši noņemt"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Noņemt nemantojamos grupas atribūtus"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Noņem grupu nemantojamos prezentācijas atribūtus no pakārtotajiem elementiem"
+  },
+  "svgo_removeTitle": {
+    "message": "Noņemt virsrakstu"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Noņem elementu <title> no dokumenta."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Noņemt nezināmos un noklusējuma"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Noņem nezināmos elementus un atribūtus, kā arī atribūtus, kuriem iestatīta noklusējuma vērtība"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Noņemt neizmantotās nosaukumvietas"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Noņem neizmantoto nosaukumvietu deklarācijas no dokumenta"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Noņemt nevajadzīgos defs"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Noņem elementa <defs> pakārtotos elementus, kuriem nav ID, uz ko atsaukties."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Noņemt nevajadzīgos stroke un fill"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Noņem nevajadzīgos atribūtus stroke un fill"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "Noņemt XML instrukcijas"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Noņem XML apstrādes instrukcijas"
+  },
+  "svgo_sortAttrs": {
+    "message": "Kārtot atribūtus"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Sakārto visu dokumenta elementu atribūtus. Tas nesamazina SVG izmēru, bet uzlabo lasāmību un var uzlabot saspiešanas algoritmu darbību"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Kārtot defs pakārtotos elementus"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Sakārto visus elementa '<defs>' pakārtotos elementus. Tas nesamazina SVG izmēru, bet var uzlabot saspiešanas algoritmu darbību"
+  },
+  "svgo_removeViewBox": {
+    "message": "Noņemt viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Noņem atribūtu viewBox, ja augstums un platums sakrīt"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Notīrīt vērtību sarakstu"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Noapaļo skaitliskās vērtības atribūtos, piemēram, viewBox, enable-background un points"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Pārvērst viena punkta gradientus"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Pārvērš mezglus <linearGradient> un <radialGradient>, kas faktiski ir vienlaidu krāsa, par šo krāsu"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Pārvērst stilu par atribūtiem"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Pārvērš elementu stilos esošos prezentācijas atribūtus par līdzvērtīgiem XML atribūtiem"
+  },
+  "svgo_prefixIds": {
+    "message": "Pievienot ID prefiksu"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Pievieno elementu ID un klašu nosaukumiem norādīto faila nosaukumu kā prefiksu. Noklusējums: 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Noņemt izmērus"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Noņem atribūtus width un height no augstākā līmeņa elementa <svg>, ja tie ir norādīti, un aizstāj tos ar atribūtu viewBox, ja tā nav"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Noņemt ceļus ārpus audekla"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Noņem elementus <path>, kas uzzīmēti ārpus viewBox"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Noņemt rastra attēlus"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Noņem iekļautos JPEG, PNG un GIF attēlus no dokumenta"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Noņemt script elementus"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Noņem elementus <script> no dokumenta"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Noņemt style elementus"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Noņem elementus <style> no dokumenta"
+  },
+  "svgo_removeXMLNS": {
+    "message": "Noņemt XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Noņem atribūtu xmlns no dokumenta augstākā līmeņa elementa <svg>"
+  },
+  "svgo_reusePaths": {
+    "message": "Atkārtoti izmantot ceļus"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Izveido definīciju līdzīgiem ceļiem un aizstāj elementus <path> ar elementiem <use>, kas atsaucas uz vienu <path> definīciju"
+  },
+  "zoom_in": {
+    "message": "Tuvināt"
+  },
+  "zoom_out": {
+    "message": "Tālināt"
+  },
+  "name": {
+    "message": "Nosaukums"
+  },
+  "export_prefix_names": {
+    "message": "Pievienot failu nosaukumiem prefiksu"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Aizstāt saistītos ikonu nosaukumus ar numurētu prefiksu"
+  },
+  "settings_merge_label": {
+    "message": "Apvienot kolekcijas ar vienādu avota URL"
+  },
+  "settings_merge_tooltip": {
+    "message": "Automātiski apvienot kolekcijas ar identiskiem SVG, kurām ir vienāds avota URL"
+  },
+  "settings_importing": {
+    "message": "Importēšana"
+  },
+  "settings_importing_desc": {
+    "message": "Noklusējuma konfigurācijas iestatījumi kolekciju importēšanai."
+  },
+  "settings_collections_title": {
+    "message": "Kolekcijas"
+  },
+  "settings_collections_desc": {
+    "message": "Datu un kolekciju vēstures iestatījumi un konfigurācijas opcijas"
+  },
+  "settings_reset_title": {
+    "message": "Atiestatīt SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "Notīrīt visas ar SVG Gobbler saistītās kolekcijas un datus no lokālās krātuves. Tādējādi SVG Gobbler tiks atiestatīts sākotnējā stāvoklī"
+  },
+  "settings_reset_action": {
+    "message": "Atiestatīt SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "Eksportēt datus kā JSON"
+  },
+  "settings_export_data_desc": {
+    "message": "Eksportēt visas ar SVG Gobbler saistītās kolekcijas un datus kā JSON failu."
+  },
+  "settings_export_all_svg_title": {
+    "message": "Eksportēt SVG kā zip"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Lejupielādēt visus visu kolekciju datus kā SVG zip failā."
+  },
+  "settings_export_all_svg_button": {
+    "message": "Eksportēt SVG"
+  },
+  "onboarding_card_color": {
+    "message": "Grūti saskatīt baltus SVG? Mainiet audekla krāsu 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Vai zinājāt, ka šeit varat ielīmēt SVG?"
+  },
+  "paste_cue_desc": {
+    "message": "Ātri pievienojiet SVG jebkurai kolekcijai, ielīmējot tos tieši kolekcijas skatā."
+  },
+  "paste_cue_action": {
+    "message": "Gatavs"
+  },
+  "view_always_show_size": {
+    "message": "Rādīt SVG failu izmērus"
+  },
+  "download_all": {
+    "message": "Lejupielādēt visu"
+  },
+  "selected": {
+    "message": "atlasīti"
+  },
+  "export_download_sprite": {
+    "message": "Lejupielādēt"
+  },
+  "export_sprite_prefix": {
+    "message": "ID prefiksi"
+  },
+  "export_sprite_suffix": {
+    "message": "ID sufiksi"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Pievienot prefiksu katras ikonas ID"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Pievienot sufiksu katras ikonas ID"
+  },
+  "view_show_name": {
+    "message": "Rādīt SVG nosaukumus"
+  },
+  "view_show_feature_notice": {
+    "message": "Jauni skati!"
+  },
+  "sidebar_feedback": {
+    "message": "Sūtīt atsauksmi"
+  },
+  "feedback_email": {
+    "message": "E-pasts"
+  },
+  "feedback_email_optional": {
+    "message": "(neobligāti)"
+  },
+  "feedback_feedback": {
+    "message": "Atsauksme"
+  },
+  "feedback_email_optional_description": {
+    "message": "Ja vēlaties saņemt izstrādātāja atbildi un atzinību par atsauksmi"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Alfabētiski: A–Z"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Alfabētiski: Z–A"
+  },
+  "settings_sort_collections_label": {
+    "message": "Kārtot kolekcijas alfabētiski"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Automātiski kārtot sānjoslas kolekcijas alfabētiski ik reizi, kad tiek palaists SVG Gobbler"
+  },
+  "settings_export_title": {
+    "message": "Eksportēšana"
+  },
+  "settings_export__desc": {
+    "message": "Pārvaldiet un eksportējiet datus dažādos formātos tieši no SVG Gobbler."
+  },
+  "edit_apply": {
+    "message": "Lietot"
+  },
+  "edit_applied": {
+    "message": "Lietots"
+  },
+  "edit_properties": {
+    "message": "Rekvizīti"
+  },
+  "edit_custom_name": {
+    "message": "Pielāgotā rekvizīta nosaukums"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "Rekvizīta nosaukums, kas tiks lietots SVG elementam"
+  },
+  "edit_custom_value": {
+    "message": "Pielāgotā rekvizīta vērtība"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "Rekvizīta vērtība, kas tiks lietota SVG elementam"
+  },
+  "edit_reset": {
+    "message": "Atiestatīt"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Klase"
+  },
+  "edit_style": {
+    "message": "Stils"
+  },
+  "edit_height": {
+    "message": "Augstums"
+  },
+  "edit_width": {
+    "message": "Platums"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Aizpildījums"
+  },
+  "edit_id_tooltip": {
+    "message": "Virkne, kas tiks lietota atlasīto SVG rekvizītam id. Aizstās esošo id"
+  },
+  "edit_class_tooltip": {
+    "message": "Virkne, kas tiks lietota atlasīto SVG rekvizītam class. Aizstās esošo class"
+  },
+  "edit_style_tooltip": {
+    "message": "Virkne, kas tiks lietota atlasīto SVG rekvizītam style. Aizstās esošo style"
+  },
+  "edit_height_tooltip": {
+    "message": "Virkne, kas tiks lietota atlasīto SVG rekvizītam height. Aizstās esošo height"
+  },
+  "edit_width_tooltip": {
+    "message": "Virkne, kas tiks lietota atlasīto SVG rekvizītam width. Aizstās esošo width"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "Virkne, kas tiks lietota atlasīto SVG rekvizītam viewBox. Aizstās esošo viewBox"
+  },
+  "edit_fill_tooltip": {
+    "message": "Virkne, kas tiks lietota atlasīto SVG rekvizītam fill. Aizstās esošo fill"
+  },
+  "drop_files": {
+    "message": "Nometiet failus"
+  },
+  "to_upload": {
+    "message": "lai augšupielādētu"
+  },
+  "launch_gobbler": {
+    "message": "SVG Gobbler palaišana"
+  },
+  "launch_gobbler_desc": {
+    "message": "Paplašinājuma palaišanas iestatījumi"
+  },
+  "context_title": {
+    "message": "Rādīt SVG Gobbler konteksta izvēlnē"
+  },
+  "context_desc": {
+    "message": "Rādīt opciju paplašinājuma palaišanai konteksta izvēlnē, ar peles labo pogu noklikšķinot lapā"
+  },
+  "storage_warning_title": {
+    "message": "Krātuve gandrīz pilna"
+  },
+  "storage_warning_desc": {
+    "message": "Dzēsiet kolekcijas, lai novērstu kļūdas."
+  },
+  "storage_error_title": {
+    "message": "Izmaiņas nevarēja saglabāt"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler nevarēja ierakstīt pārlūkprogrammas krātuvē. Jūsu pēdējās izmaiņas var tikt zaudētas, kad lapa tiks atkārtoti ielādēta."
+  }
+}

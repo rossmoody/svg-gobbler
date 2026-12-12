@@ -1,0 +1,1028 @@
+{
+  "confirm_delete_desc": {
+    "message": "Näytä vahvistusikkuna ennen kokoelman poistamista"
+  },
+  "confirm_delete": {
+    "message": "Vahvista kokoelman poistaminen"
+  },
+  "copy_base64_uri": {
+    "message": "Kopioi base64-URI"
+  },
+  "copy_uri": {
+    "message": "Kopioi data-URI"
+  },
+  "you_sure": {
+    "message": "Haluatko varmasti poistaa kokoelman"
+  },
+  "undone": {
+    "message": "Tätä toimintoa ei voi kumota."
+  },
+  "remove": {
+    "message": "Poista"
+  },
+  "cancel": {
+    "message": "Peruuta"
+  },
+  "optimize": {
+    "message": "Optimoi"
+  },
+  "optimized": {
+    "message": "Optimoitu"
+  },
+  "empty_title": {
+    "message": "SVG-kuvia ei löytynyt"
+  },
+  "empty_desc": {
+    "message": "Valitse tai vedä SVG-kuvia tälle alueelle tuodaksesi ne tähän kokoelmaan"
+  },
+  "empty_action": {
+    "message": "Tuo SVG-kuvia"
+  },
+  "error_title": {
+    "message": "Hups! Tapahtui virhe"
+  },
+  "error_desc": {
+    "message": "Kerro mahdollisia hyödyllisiä tietoja tai lähdesivujen URL-osoitteita, joita olet valmis jakamaan virheen ilmenemishetkeltä, jotta voimme korjata sen"
+  },
+  "error_action": {
+    "message": "Päivitä"
+  },
+  "error_primary_action": {
+    "message": "Lähetä"
+  },
+  "error_input_label": {
+    "message": "Virheen tiedot"
+  },
+  "feedback_title": {
+    "message": "Nopea kysymys: mikä ominaisuus SVG Gobblerista mielestäsi puuttuu?"
+  },
+  "feedback_placeholder": {
+    "message": "Toivoisin, että SVG Gobbler osaisi..."
+  },
+  "feedback_primary_action": {
+    "message": "Lähetä"
+  },
+  "feedback_secondary_action": {
+    "message": "Peruuta"
+  },
+  "no_results_title": {
+    "message": "Ei näytettäviä SVG-kuvia"
+  },
+  "no_results_desc": {
+    "message": "Kokeile muuttaa suodatinta, hakua tai näkymäasetuksia, jotta SVG-kuvat tulevat näkyviin"
+  },
+  "review_title": {
+    "message": "Ehtisitkö arvostella?"
+  },
+  "review_desc": {
+    "message": "SVG Gobbler on ilmainen ja avointa lähdekoodia. Auta muita löytämään se antamalla 5 tähteä."
+  },
+  "review_primary_action": {
+    "message": "Arvostele"
+  },
+  "review_secondary_action": {
+    "message": "Hylkää"
+  },
+  "card_open": {
+    "message": "Avaa"
+  },
+  "card_tooltip_cors": {
+    "message": "Tätä SVG-kuvaa rajoittaa cross-origin resource sharing (CORS), joten sitä ei voi muokata tai viedä suoraan SVG Gobblerista"
+  },
+  "card_onboarding_context": {
+    "message": "Avaa pikavalikko napsauttamalla hiiren oikealla painikkeella"
+  },
+  "card_action_copy": {
+    "message": "Kopioi alkuperäinen"
+  },
+  "card_action_copy_optimized": {
+    "message": "Kopioi optimoitu"
+  },
+  "card_action_download": {
+    "message": "Lataa alkuperäinen"
+  },
+  "card_action_duplicate": {
+    "message": "Monista"
+  },
+  "card_action_delete": {
+    "message": "Poista"
+  },
+  "card_action_original": {
+    "message": "Alkuperäinen"
+  },
+  "card_action_optimized": {
+    "message": "Optimoitu"
+  },
+  "export_size": {
+    "message": "Koko"
+  },
+  "export_quality": {
+    "message": "Laatu"
+  },
+  "export_optimize_exports": {
+    "message": "Optimoi viennit"
+  },
+  "export_pretty": {
+    "message": "Muotoiltu tuloste"
+  },
+  "export_floating": {
+    "message": "Desimaalitarkkuus"
+  },
+  "export_filename": {
+    "message": "Tiedostonimi"
+  },
+  "export_filetype": {
+    "message": "Tiedostotyyppi"
+  },
+  "export_export_filename": {
+    "message": "Zip-tiedoston nimi"
+  },
+  "export_filename_prefix": {
+    "message": "Tiedoston etuliite"
+  },
+  "export_prefix_tooltip": {
+    "message": "Etuliite, joka lisätään jokaisen tiedostonimen alkuun."
+  },
+  "export_copy_clipboard": {
+    "message": "Kopioi leikepöydälle"
+  },
+  "export_copied": {
+    "message": "Kopioitu"
+  },
+  "export_download": {
+    "message": "Lataa"
+  },
+  "export_files": {
+    "message": "tiedostoa"
+  },
+  "export_export": {
+    "message": "Vie"
+  },
+  "export_settings": {
+    "message": "Asetukset"
+  },
+  "main_copy": {
+    "message": "Kopioi"
+  },
+  "main_copy_collection": {
+    "message": "Kopioi kohteet kokoelmaan"
+  },
+  "main_name": {
+    "message": "Nimi"
+  },
+  "main_submit": {
+    "message": "Lähetä"
+  },
+  "main_cancel": {
+    "message": "Peruuta"
+  },
+  "main_delete": {
+    "message": "Poista"
+  },
+  "main_move": {
+    "message": "Siirrä"
+  },
+  "main_move_collection": {
+    "message": "Siirrä kohteet kokoelmaan"
+  },
+  "main_showing": {
+    "message": "Näytetään"
+  },
+  "main_of": {
+    "message": "/"
+  },
+  "main_results": {
+    "message": "tulosta"
+  },
+  "main_select": {
+    "message": "Valitse"
+  },
+  "main_all": {
+    "message": "kaikki"
+  },
+  "main_none": {
+    "message": "ei mitään"
+  },
+  "main_load_more": {
+    "message": "Lataa lisää"
+  },
+  "upload_upload": {
+    "message": "Tuo"
+  },
+  "upload_file": {
+    "message": "Tiedosto"
+  },
+  "upload_clipboard": {
+    "message": "Leikepöytä"
+  },
+  "upload_upload_files": {
+    "message": "Tuo tiedostoja"
+  },
+  "upload_drag_files": {
+    "message": "tai vedä ja pudota"
+  },
+  "upload_file_limit": {
+    "message": "SVG-tiedostot enintään 10 Mt"
+  },
+  "upload_item": {
+    "message": "kohde(tta)"
+  },
+  "upload_uploaded": {
+    "message": "tuotu"
+  },
+  "upload_error": {
+    "message": "Virheellinen SVG. Tarkista merkkijono ja yritä uudelleen"
+  },
+  "details_optimize": {
+    "message": "Optimoi"
+  },
+  "details_format": {
+    "message": "Muotoile"
+  },
+  "details_live": {
+    "message": "Tämä on reaaliaikainen editori – kokeile muuttaa koodia"
+  },
+  "details_download": {
+    "message": "Lataa"
+  },
+  "details_settings": {
+    "message": "Asetukset"
+  },
+  "details_floating_tooltip": {
+    "message": "Liukulukujen tarkkuus. Välitetään jokaiselle laajennukselle, joka tukee tätä parametria."
+  },
+  "details_plugin": {
+    "message": "Laajennukset"
+  },
+  "details_set_default": {
+    "message": "Aseta oletukseksi"
+  },
+  "details_default": {
+    "message": "Oletusasetukset"
+  },
+  "details_svgo_default": {
+    "message": "SVGO:n oletus"
+  },
+  "details_deselect_all": {
+    "message": "Poista kaikki valinnat"
+  },
+  "details_preview": {
+    "message": "Esikatselu"
+  },
+  "details_react": {
+    "message": "React"
+  },
+  "details_data_uri": {
+    "message": "Data-URI"
+  },
+  "details_svgr": {
+    "message": "SVGR-asetukset"
+  },
+  "details_component_name": {
+    "message": "Komponentin nimi"
+  },
+  "details_component_desc": {
+    "message": "Viedyn komponentin nimi"
+  },
+  "details_dimensions": {
+    "message": "Mitat"
+  },
+  "details_dimensions_desc": {
+    "message": "Säilytä juuri-SVG-tagin width- ja height-attribuutit"
+  },
+  "details_ref": {
+    "message": "Ref"
+  },
+  "details_ref_desc": {
+    "message": "Välitä forward ref juuri-SVG-tagille"
+  },
+  "details_native": {
+    "message": "Native"
+  },
+  "details_native_desc": {
+    "message": "Muuta kaikkien SVG-solmujen alkukirjain isoksi ja käytä erityistä mallia react-native-svg-tuonneilla. Kaikki tukemattomat solmut poistetaan."
+  },
+  "details_typescript": {
+    "message": "TypeScript"
+  },
+  "details_typescript_desc": {
+    "message": "Luo tyyppimääritykset TypeScriptille"
+  },
+  "details_memo": {
+    "message": "Memo"
+  },
+  "details_memo_desc": {
+    "message": "Kääri viety komponentti React.memoon"
+  },
+  "details_background_color": {
+    "message": "Taustaväri"
+  },
+  "details_svgr_error": {
+    "message": "Virhe SVGR-komponentin luomisessa"
+  },
+  "details_are_you_sure": {
+    "message": "Haluatko varmasti poistua? Muutoksesi menetetään."
+  },
+  "details_edit_svg": {
+    "message": "Muokkaa SVG:tä"
+  },
+  "details_reset_changes": {
+    "message": "Palauta muutokset"
+  },
+  "details_save_changes": {
+    "message": "Tallenna muutokset"
+  },
+  "onboarding_title": {
+    "message": "Aloitus"
+  },
+  "onboarding_new": {
+    "message": "Uutta"
+  },
+  "onboarding_version": {
+    "message": "Versio 5"
+  },
+  "onboarding_desc": {
+    "message": "Käynnistä SVG Gobbler napsauttamalla laajennuksen kuvaketta työkalupalkissa tai napsauttamalla sivua hiiren oikealla painikkeella ja valitsemalla SVG Gobbler -valikkokohdan."
+  },
+  "onboarding_launch": {
+    "message": "Ahmi tämä sivu"
+  },
+  "onboarding_visit": {
+    "message": "Käy GitHubissa"
+  },
+  "settings_about": {
+    "message": "Tietoja"
+  },
+  "settings_about_desc": {
+    "message": "Hieman SVG Gobbler -laajennuksen historiaa ja tietoa siitä, miten voit tukea sitä."
+  },
+  "settings_contribute": {
+    "message": "Osallistu"
+  },
+  "settings_contribute_desc": {
+    "message": "SVG Gobbler -laajennus on avointa lähdekoodia, ja siihen voi"
+  },
+  "settings_contribute_desc_2": {
+    "message": "osallistua GitHubissa"
+  },
+  "settings_bug": {
+    "message": "Ilmoita virheestä"
+  },
+  "settings_bug_desc": {
+    "message": "Löysitkö virheen tai onko sinulla ominaisuustoive?"
+  },
+  "settings_open_issue": {
+    "message": "Avaa issue GitHubissa"
+  },
+  "settings_disclaimer": {
+    "message": "Vastuuvapauslauseke"
+  },
+  "settings_disclaimer_desc": {
+    "message": "Tämä avoimen lähdekoodin selainlaajennus on tehty helpottamaan SVG-kuvakkeiden lataamista verkkosivustoilta henkilökohtaiseen, opetukselliseen tai oikeutettuun ammatilliseen käyttöön. Käyttäjien odotetaan kunnioittavan immateriaalioikeuksia, eikä tätä työkalua tule käyttää tekijänoikeuksien loukkaamiseen tai kaupallisiin tarkoituksiin ilman asianmukaista lupaa."
+  },
+  "settings_default_svgo": {
+    "message": "SVGO:n oletusmääritykset"
+  },
+  "settings_default_svgo_desc": {
+    "message": "SVGO-laajennusten oletusmääritykset, joita käytetään SVG Gobblerin käynnistyessä."
+  },
+  "settings_export": {
+    "message": "Vienti"
+  },
+  "settings_export_desc": {
+    "message": "Vientipaneelin määritysasetukset."
+  },
+  "settings_general": {
+    "message": "Yleiset"
+  },
+  "settings_general_desc": {
+    "message": "Mukauta SVG Gobblerin toimintaa selaimessasi. Nämä asetukset koskevat vain tätä selainprofiilia."
+  },
+  "settings_kbd": {
+    "message": "Pikanäppäin"
+  },
+  "settings_kbd_desc": {
+    "message": "Nykyinen pikanäppäin SVG Gobblerin käynnistämiseen on"
+  },
+  "settings_kbd_desc_2": {
+    "message": "Voit muokata tai poistaa tämän pikanäppäimen"
+  },
+  "settings_kbd_desc_3": {
+    "message": "laajennusten pikanäppäinsivulla"
+  },
+  "settings_settings": {
+    "message": "Asetukset"
+  },
+  "topbar_canvas_tooltip": {
+    "message": "Piirtoalueen väri"
+  },
+  "topbar_canvas": {
+    "message": "Vaihda piirtoalueen väriä"
+  },
+  "topbar_upload": {
+    "message": "Tuo"
+  },
+  "topbar_size": {
+    "message": "Koko"
+  },
+  "topbar_sort_none": {
+    "message": "Ei mitään"
+  },
+  "topbar_sort_size_asc": {
+    "message": "Tiedostokoko: pienimmästä suurimpaan"
+  },
+  "topbar_sort_size_desc": {
+    "message": "Tiedostokoko: suurimmasta pienimpään"
+  },
+  "topbar_sort": {
+    "message": "Lajittele"
+  },
+  "topbar_sort_last_asc": {
+    "message": "Viimeksi muokattu: uusin"
+  },
+  "topbar_sort_last_desc": {
+    "message": "Viimeksi muokattu: vanhin"
+  },
+  "topbar_color_tooltip": {
+    "message": "Väritila"
+  },
+  "topbar_color": {
+    "message": "Vaihda väritilaa"
+  },
+  "topbar_view": {
+    "message": "Näkymä"
+  },
+  "topbar_hide_cors": {
+    "message": "Piilota CORS-rajoitetut"
+  },
+  "topbar_collection": {
+    "message": "Kokoelma"
+  },
+  "sidebar_create_new": {
+    "message": "Luo uusi kokoelma"
+  },
+  "sidebar_name": {
+    "message": "Nimi"
+  },
+  "sidebar_upload_files": {
+    "message": "Tuo tiedostoja"
+  },
+  "sidebar_drag_files": {
+    "message": "tai vedä ja pudota"
+  },
+  "sidebar_file_limit": {
+    "message": "SVG-tiedostot enintään 10 Mt"
+  },
+  "sidebar_item": {
+    "message": "kohde(tta)"
+  },
+  "sidebar_uploaded": {
+    "message": "tuotu"
+  },
+  "sidebar_create_collection": {
+    "message": "Luo kokoelma"
+  },
+  "sidebar_cancel": {
+    "message": "Peruuta"
+  },
+  "sidebar_close": {
+    "message": "Sulje sivupalkki"
+  },
+  "sidebar_reset": {
+    "message": "Nollaa ympäristö"
+  },
+  "sidebar_review": {
+    "message": "Jätä arvostelu"
+  },
+  "sidebar_support": {
+    "message": "Tue SVG Gobbleria"
+  },
+  "sidebar_free": {
+    "message": "SVG Gobbler on ilmainen"
+  },
+  "sidebar_open": {
+    "message": "avointa lähdekoodia"
+  },
+  "sidebar_support_2": {
+    "message": "ja toimii pelkällä hyvällä fiiliksellä. Jos kohtaat ongelman tai kaipaat puuttuvaa toimintoa, avaa issue tai lähetä sähköpostia osoitteeseen ross@rossmoody.com, jotta asia voidaan korjata ennen kuin annat huonon arvostelun."
+  },
+  "sidebar_support_3": {
+    "message": "Jos pidät SVG Gobblerista, harkitse arvostelun jättämistä, jotta muutkin löytäisivät sen."
+  },
+  "sidebar_support_submit": {
+    "message": "Lähetä arvostelu"
+  },
+  "sidebar_new_collection": {
+    "message": "Uusi kokoelma"
+  },
+  "sidebar_settings": {
+    "message": "Asetukset"
+  },
+  "export_apply": {
+    "message": "Käytä"
+  },
+  "svgo_cleanupAttrs": {
+    "message": "Siivoa attribuutit"
+  },
+  "svgo_cleanupAttrs_desc": {
+    "message": "Poistaa ylimääräiset välilyönnit attribuuttien arvoista. Tämä ei muuta attribuuttien avaimia eikä poista niitä, vaikka arvo jäisi optimoinnin jälkeen tyhjäksi."
+  },
+  "svgo_cleanupEnableBackground": {
+    "message": "Siivoa enable-background"
+  },
+  "svgo_cleanupEnableBackground_desc": {
+    "message": "Poistaa enable-background-attribuutin, ellei sitä käytetä filter-elementissä"
+  },
+  "svgo_cleanupIDs": {
+    "message": "Siivoa ID:t"
+  },
+  "svgo_cleanupIDs_desc": {
+    "message": "Poistaa käyttämättömät ID:t ja lyhentää ID:t, joihin muut elementit viittaavat."
+  },
+  "svgo_cleanupNumericValues": {
+    "message": "Siivoa numeeriset arvot"
+  },
+  "svgo_cleanupNumericValues_desc": {
+    "message": "Pyöristää numeeriset arvot ja poistaa yksikön, kun se on 'px', koska se on oletus."
+  },
+  "svgo_collapsGroups": {
+    "message": "Tiivistä ryhmät"
+  },
+  "svgo_collapsGroups_desc": {
+    "message": "Etsii ryhmät, joilla ei käytännössä ole vaikutusta, ja purkaa ne säilyttäen ryhmien sisällön."
+  },
+  "svgo_convertColors": {
+    "message": "Muunna värit"
+  },
+  "svgo_convertColors_desc": {
+    "message": "Muuntaa väriviittaukset lyhyimpään vastaavaan muotoon."
+  },
+  "svgo_convertEllipseToCircle": {
+    "message": "Muunna ellipsi ympyräksi"
+  },
+  "svgo_convertEllipseToCircle_desc": {
+    "message": "Muuntaa ellipsit, joiden säteet ovat yhtä suuret, ympyröiksi."
+  },
+  "svgo_convertPathData": {
+    "message": "Muunna polkutiedot"
+  },
+  "svgo_convertPathData_desc": {
+    "message": "Optimoi polkukomennot <path>-, <glyph>- ja <missing-glyph>-elementeissä. Polkukomennot ovat d-attribuutissa käytettyä syntaksia, jossa jokainen merkki edustaa polkujen piirtämisen ohjetta."
+  },
+  "svgo_convertShapeToPath": {
+    "message": "Muunna muoto poluksi"
+  },
+  "svgo_convertShapeToPath_desc": {
+    "message": "Muuntaa perusmuodot <path>-elementeiksi."
+  },
+  "svgo_convertTransform": {
+    "message": "Muunna muunnokset"
+  },
+  "svgo_convertTransform_desc": {
+    "message": "Yhdistää useat muunnokset yhdeksi ja muuntaa matriisit lyhyiksi aliaksiksi"
+  },
+  "svgo_inlineStyles": {
+    "message": "Upota tyylit"
+  },
+  "svgo_inlineStyles_desc": {
+    "message": "Yhdistää tyylit <style>-elementeistä vastaavien elementtien style-attribuuttiin"
+  },
+  "svgo_mergePaths": {
+    "message": "Yhdistä polut"
+  },
+  "svgo_mergePaths_desc": {
+    "message": "Yhdistää useat polut yhdeksi tai <g>-elementiksi, jos niillä on samat attribuutit"
+  },
+  "svgo_mergeStyles": {
+    "message": "Yhdistä tyylit"
+  },
+  "svgo_mergeStyles_desc": {
+    "message": "Yhdistää useat style-elementit yhdeksi"
+  },
+  "svgo_minifyStyles": {
+    "message": "Pienennä tyylit"
+  },
+  "svgo_minifyStyles_desc": {
+    "message": "Pienentää <style>-elementit CSSO:lla"
+  },
+  "svgo_moveElemsAttrsToGroup": {
+    "message": "Siirrä elementtien attribuutit ryhmään"
+  },
+  "svgo_moveElemsAttrsToGroup_desc": {
+    "message": "Siirtää elementtien attribuutit niitä ympäröivään ryhmään"
+  },
+  "svgo_moveGroupAttrsToElems": {
+    "message": "Siirrä ryhmän attribuutit elementteihin"
+  },
+  "svgo_moveGroupAttrsToElems_desc": {
+    "message": "Siirtää osan ryhmän attribuuteista sen sisältämiin elementteihin"
+  },
+  "svgo_removeComments": {
+    "message": "Poista kommentit"
+  },
+  "svgo_removeComments_desc": {
+    "message": "Poistaa XML-kommentit dokumentista. XML-kommentit ovat sisältöä merkkien '<!--' ja '-->' välissä, eivätkä ne vaikuta piirtämiseen"
+  },
+  "svgo_removeDesc": {
+    "message": "Poista kuvaus"
+  },
+  "svgo_removeDesc_desc": {
+    "message": "Poistaa <desc>-elementin dokumentista, jos <desc>-elementti on tyhjä tai näyttää sisältävän vain editorin tekijätiedon"
+  },
+  "svgo_removeDoctype": {
+    "message": "Poista doctype"
+  },
+  "svgo_removeDoctype_desc": {
+    "message": "Poistaa dokumenttityypin määrityksen eli DOCTYPEn SVG:stä"
+  },
+  "svgo_removeEditorsNSData": {
+    "message": "Poista editorien nimiavaruustiedot"
+  },
+  "svgo_removeEditorsNSData_desc": {
+    "message": "Poistaa kaikki suosittuihin vektorieditoreihin liittyvät XML-nimiavaruudet, elementit ja attribuutit"
+  },
+  "svgo_removeEmptyAttrs": {
+    "message": "Poista tyhjät attribuutit"
+  },
+  "svgo_removeEmptyAttrs_desc": {
+    "message": "Poistaa attribuutit, joiden arvo on tyhjä"
+  },
+  "svgo_removeEmptyContainers": {
+    "message": "Poista tyhjät säiliöt"
+  },
+  "svgo_removeEmptyContainers_desc": {
+    "message": "Poistaa dokumentista säiliöelementit, joilla ei ole lapsielementtejä tai merkityksellisiä attribuutteja"
+  },
+  "svgo_removeEmptyText": {
+    "message": "Poista tyhjä teksti"
+  },
+  "svgo_removeEmptyText_desc": {
+    "message": "Poistaa tekstielementit, joilla ei ole merkityksellisiä attribuutteja"
+  },
+  "svgo_removeHiddenElems": {
+    "message": "Poista piilotetut elementit"
+  },
+  "svgo_removeHiddenElems_desc": {
+    "message": "Poistaa piilotetut tai näkymättömät elementit dokumentista. Näitä voivat olla elementit, joiden leveydeksi ja korkeudeksi on määritetty 0, tai elementit, jotka on vain piilotettu CSS:llä"
+  },
+  "svgo_removeMetadata": {
+    "message": "Poista metatiedot"
+  },
+  "svgo_removeMetadata_desc": {
+    "message": "Poistaa <metadata>-elementin dokumentista. Metatiedot eivät vaikuta piirtämiseen. Optimoinnin kannalta ne voidaan aina poistaa turvallisesti"
+  },
+  "svgo_removeNonInheritableGroupAttrs": {
+    "message": "Poista periytymättömät ryhmäattribuutit"
+  },
+  "svgo_removeNonInheritableGroupAttrs_desc": {
+    "message": "Poistaa ryhmien periytymättömät esitysattribuutit lapsielementeistä"
+  },
+  "svgo_removeTitle": {
+    "message": "Poista otsikko"
+  },
+  "svgo_removeTitle_desc": {
+    "message": "Poistaa <title>-elementin dokumentista."
+  },
+  "svgo_removeUnknownsAndDefaults": {
+    "message": "Poista tuntemattomat ja oletusarvot"
+  },
+  "svgo_removeUnknownsAndDefaults_desc": {
+    "message": "Poistaa tuntemattomat elementit ja attribuutit sekä attribuutit, joiden arvo on sama kuin oletusarvo"
+  },
+  "svgo_removeUnusedNS": {
+    "message": "Poista käyttämättömät nimiavaruudet"
+  },
+  "svgo_removeUnusedNS_desc": {
+    "message": "Poistaa käyttämättömät nimiavaruusmääritykset dokumentista"
+  },
+  "svgo_removeUselessDefs": {
+    "message": "Poista tarpeettomat defs-elementit"
+  },
+  "svgo_removeUselessDefs_desc": {
+    "message": "Poistaa <defs>-elementin lapsielementit, joilla ei ole viittaukseen tarvittavaa ID:tä."
+  },
+  "svgo_removeUselessStrokeAndFill": {
+    "message": "Poista tarpeettomat stroke ja fill"
+  },
+  "svgo_removeUselessStrokeAndFill_desc": {
+    "message": "Poistaa tarpeettomat stroke- ja fill-attribuutit"
+  },
+  "svgo_removeXMLInstructions": {
+    "message": "Poista XML-ohjeet"
+  },
+  "svgo_removeXMLInstructions_desc": {
+    "message": "Poistaa XML-käsittelyohjeet"
+  },
+  "svgo_sortAttrs": {
+    "message": "Lajittele attribuutit"
+  },
+  "svgo_sortAttrs_desc": {
+    "message": "Lajittelee dokumentin kaikkien elementtien attribuutit. Tämä ei pienennä SVG:n kokoa, mutta parantaa luettavuutta ja voi tehostaa pakkausalgoritmien toimintaa"
+  },
+  "svgo_sortDefsChildren": {
+    "message": "Lajittele defs-lapsielementit"
+  },
+  "svgo_sortDefsChildren_desc": {
+    "message": "Lajittelee kaikki '<defs>'-elementin lapsielementit. Tämä ei pienennä SVG:n kokoa, mutta voi tehostaa pakkausalgoritmien toimintaa"
+  },
+  "svgo_removeViewBox": {
+    "message": "Poista viewBox"
+  },
+  "svgo_removeViewBox_desc": {
+    "message": "Poistaa viewBox-attribuutin, kun korkeus ja leveys ovat samat"
+  },
+  "svgo_cleanupListOfValues": {
+    "message": "Siivoa arvoluettelot"
+  },
+  "svgo_cleanupListOfValues_desc": {
+    "message": "Pyöristää attribuuttien numeeriset arvot, kuten viewBox-, enable-background- ja points-attribuuteissa"
+  },
+  "svgo_convertOneStopGradients": {
+    "message": "Muunna yhden pysäytyksen liukuvärit"
+  },
+  "svgo_convertOneStopGradients_desc": {
+    "message": "Muuntaa <linearGradient>- ja <radialGradient>-solmut, jotka ovat käytännössä yksivärisiä, kyseiseksi väriksi"
+  },
+  "svgo_convertStyleToAttrs": {
+    "message": "Muunna tyyli attribuuteiksi"
+  },
+  "svgo_convertStyleToAttrs_desc": {
+    "message": "Muuntaa elementtien tyyleissä olevat esitysattribuutit vastaaviksi XML-attribuuteiksi"
+  },
+  "svgo_prefixIds": {
+    "message": "Lisää etuliite ID:ihin"
+  },
+  "svgo_prefixIds_desc": {
+    "message": "Lisää elementtien ID:ihin ja luokkanimiin etuliitteeksi annetun tiedostonimen. Oletus on 'prefix__'"
+  },
+  "svgo_removeDimensions": {
+    "message": "Poista mitat"
+  },
+  "svgo_removeDimensions_desc": {
+    "message": "Poistaa width- ja height-attribuutit ylimmästä <svg>-elementistä, jos ne on määritetty, ja korvaa ne viewBox-attribuutilla, jos se puuttuu"
+  },
+  "svgo_removeOffCanvasPaths": {
+    "message": "Poista piirtoalueen ulkopuoliset polut"
+  },
+  "svgo_removeOffCanvasPaths_desc": {
+    "message": "Poistaa <path>-elementit, jotka piirretään viewBoxin ulkopuolelle"
+  },
+  "svgo_removeRasterImages": {
+    "message": "Poista rasterikuvat"
+  },
+  "svgo_removeRasterImages_desc": {
+    "message": "Poistaa upotetut JPEG-, PNG- ja GIF-kuvat dokumentista"
+  },
+  "svgo_removeScriptElement": {
+    "message": "Poista script-elementit"
+  },
+  "svgo_removeScriptElement_desc": {
+    "message": "Poistaa <script>-elementit dokumentista"
+  },
+  "svgo_removeStyleElement": {
+    "message": "Poista style-elementit"
+  },
+  "svgo_removeStyleElement_desc": {
+    "message": "Poistaa <style>-elementit dokumentista"
+  },
+  "svgo_removeXMLNS": {
+    "message": "Poista XMLNS"
+  },
+  "svgo_removeXMLNS_desc": {
+    "message": "Poistaa xmlns-attribuutin dokumentin ylimmästä <svg>-elementistä"
+  },
+  "svgo_reusePaths": {
+    "message": "Käytä polkuja uudelleen"
+  },
+  "svgo_reusePaths_desc": {
+    "message": "Luo määrityksen samanlaisille poluille ja korvaa <path>-elementit <use>-elementeillä, jotka viittaavat yhteen <path>-määritykseen"
+  },
+  "zoom_in": {
+    "message": "Lähennä"
+  },
+  "zoom_out": {
+    "message": "Loitonna"
+  },
+  "name": {
+    "message": "Nimi"
+  },
+  "export_prefix_names": {
+    "message": "Lisää etuliite tiedostonimiin"
+  },
+  "export_prefix_names_tooltip": {
+    "message": "Korvaa kuvakkeiden nimet numeroidulla etuliitteellä"
+  },
+  "settings_merge_label": {
+    "message": "Yhdistä kokoelmat, joilla on sama lähde-URL"
+  },
+  "settings_merge_tooltip": {
+    "message": "Yhdistä automaattisesti kokoelmat, joissa on identtiset SVG-kuvat ja sama lähde-URL"
+  },
+  "settings_importing": {
+    "message": "Tuonti"
+  },
+  "settings_importing_desc": {
+    "message": "Kokoelmien tuonnin oletusasetukset."
+  },
+  "settings_collections_title": {
+    "message": "Kokoelmat"
+  },
+  "settings_collections_desc": {
+    "message": "Tietojen ja kokoelmahistorian asetukset ja määritysvaihtoehdot"
+  },
+  "settings_reset_title": {
+    "message": "Nollaa SVG Gobbler"
+  },
+  "settings_reset_desc": {
+    "message": "Tyhjennä kaikki SVG Gobbleriin liittyvät kokoelmat ja tiedot paikallisesta tallennustilasta. Tämä palauttaa SVG Gobblerin alkutilaan"
+  },
+  "settings_reset_action": {
+    "message": "Nollaa SVG Gobbler"
+  },
+  "settings_export_data": {
+    "message": "Vie tiedot JSON-muodossa"
+  },
+  "settings_export_data_desc": {
+    "message": "Vie kaikki SVG Gobbleriin liittyvät kokoelmat ja tiedot JSON-tiedostona."
+  },
+  "settings_export_all_svg_title": {
+    "message": "Vie SVG-kuvat zip-tiedostona"
+  },
+  "settings_export_all_svg_desc": {
+    "message": "Lataa kaikkien kokoelmien kaikki tiedot SVG-muodossa zip-tiedostona."
+  },
+  "settings_export_all_svg_button": {
+    "message": "Vie SVG-kuvat"
+  },
+  "onboarding_card_color": {
+    "message": "Eikö valkoisia SVG-kuvia erota? Vaihda piirtoalueen väriä 🎨"
+  },
+  "paste_cue_title": {
+    "message": "Tiesitkö, että voit liittää SVG-kuvia tähän?"
+  },
+  "paste_cue_desc": {
+    "message": "Lisää SVG-kuvia nopeasti mihin tahansa kokoelmaan liittämällä ne suoraan kokoelmanäkymään."
+  },
+  "paste_cue_action": {
+    "message": "Valmis"
+  },
+  "view_always_show_size": {
+    "message": "Näytä SVG-tiedostojen koot"
+  },
+  "download_all": {
+    "message": "Lataa kaikki"
+  },
+  "selected": {
+    "message": "valittu"
+  },
+  "export_download_sprite": {
+    "message": "Lataa"
+  },
+  "export_sprite_prefix": {
+    "message": "ID-etuliite"
+  },
+  "export_sprite_suffix": {
+    "message": "ID-jälkiliite"
+  },
+  "export_sprite_prefix_tooltip": {
+    "message": "Lisää etuliite jokaisen kuvakkeen ID:hen"
+  },
+  "export_sprite_suffix_tooltip": {
+    "message": "Lisää jälkiliite jokaisen kuvakkeen ID:hen"
+  },
+  "view_show_name": {
+    "message": "Näytä SVG-nimet"
+  },
+  "view_show_feature_notice": {
+    "message": "Uusia näkymiä!"
+  },
+  "sidebar_feedback": {
+    "message": "Lähetä palautetta"
+  },
+  "feedback_email": {
+    "message": "Sähköposti"
+  },
+  "feedback_email_optional": {
+    "message": "(valinnainen)"
+  },
+  "feedback_feedback": {
+    "message": "Palaute"
+  },
+  "feedback_email_optional_description": {
+    "message": "Jos haluat vastauksen kehittäjältä ja kiitoksen palautteestasi"
+  },
+  "topbar_sort_alphabetical_asc": {
+    "message": "Aakkosjärjestys: A–Ö"
+  },
+  "topbar_sort_alphabetical_desc": {
+    "message": "Aakkosjärjestys: Ö–A"
+  },
+  "settings_sort_collections_label": {
+    "message": "Lajittele kokoelmat aakkosjärjestykseen"
+  },
+  "settings_sort_collections_desc": {
+    "message": "Lajittele sivupalkin kokoelmat automaattisesti aakkosjärjestykseen aina, kun SVG Gobbler käynnistetään"
+  },
+  "settings_export_title": {
+    "message": "Vienti"
+  },
+  "settings_export__desc": {
+    "message": "Hallitse ja vie tietoja eri muodoissa suoraan SVG Gobblerista."
+  },
+  "edit_apply": {
+    "message": "Käytä"
+  },
+  "edit_applied": {
+    "message": "Käytetty"
+  },
+  "edit_properties": {
+    "message": "Ominaisuudet"
+  },
+  "edit_custom_name": {
+    "message": "Mukautetun ominaisuuden nimi"
+  },
+  "edit_custom_name_tooltip": {
+    "message": "SVG-elementtiin käytettävän ominaisuuden nimi"
+  },
+  "edit_custom_value": {
+    "message": "Mukautetun ominaisuuden arvo"
+  },
+  "edit_custom_value_tooltip": {
+    "message": "SVG-elementtiin käytettävän ominaisuuden arvo"
+  },
+  "edit_reset": {
+    "message": "Palauta"
+  },
+  "edit_id": {
+    "message": "ID"
+  },
+  "edit_class": {
+    "message": "Luokka"
+  },
+  "edit_style": {
+    "message": "Tyyli"
+  },
+  "edit_height": {
+    "message": "Korkeus"
+  },
+  "edit_width": {
+    "message": "Leveys"
+  },
+  "edit_viewbox": {
+    "message": "viewBox"
+  },
+  "edit_fill": {
+    "message": "Täyttö"
+  },
+  "edit_id_tooltip": {
+    "message": "Merkkijono, joka asetetaan valittujen SVG-kuvien id-ominaisuuteen. Korvaa nykyisen id:n"
+  },
+  "edit_class_tooltip": {
+    "message": "Merkkijono, joka asetetaan valittujen SVG-kuvien class-ominaisuuteen. Korvaa nykyisen classin"
+  },
+  "edit_style_tooltip": {
+    "message": "Merkkijono, joka asetetaan valittujen SVG-kuvien style-ominaisuuteen. Korvaa nykyisen stylen"
+  },
+  "edit_height_tooltip": {
+    "message": "Merkkijono, joka asetetaan valittujen SVG-kuvien height-ominaisuuteen. Korvaa nykyisen heightin"
+  },
+  "edit_width_tooltip": {
+    "message": "Merkkijono, joka asetetaan valittujen SVG-kuvien width-ominaisuuteen. Korvaa nykyisen widthin"
+  },
+  "edit_viewbox_tooltip": {
+    "message": "Merkkijono, joka asetetaan valittujen SVG-kuvien viewBox-ominaisuuteen. Korvaa nykyisen viewBoxin"
+  },
+  "edit_fill_tooltip": {
+    "message": "Merkkijono, joka asetetaan valittujen SVG-kuvien fill-ominaisuuteen. Korvaa nykyisen fillin"
+  },
+  "drop_files": {
+    "message": "Pudota tiedostot"
+  },
+  "to_upload": {
+    "message": "tuodaksesi ne"
+  },
+  "launch_gobbler": {
+    "message": "SVG Gobblerin käynnistys"
+  },
+  "launch_gobbler_desc": {
+    "message": "Laajennuksen käynnistystavan asetukset"
+  },
+  "context_title": {
+    "message": "Näytä SVG Gobbler pikavalikossa"
+  },
+  "context_desc": {
+    "message": "Näytä pikavalikossa vaihtoehto laajennuksen käynnistämiseen, kun napsautat sivua hiiren oikealla painikkeella"
+  },
+  "storage_warning_title": {
+    "message": "Tallennustila on lähes täynnä"
+  },
+  "storage_warning_desc": {
+    "message": "Poista kokoelmia virheiden välttämiseksi."
+  },
+  "storage_error_title": {
+    "message": "Muutoksia ei voitu tallentaa"
+  },
+  "storage_error_desc": {
+    "message": "SVG Gobbler ei voinut kirjoittaa selaimen tallennustilaan. Viimeisin muutoksesi voi kadota, kun sivu ladataan uudelleen."
+  }
+}
