@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "File SVG hingga 10 MB"
   },
-  "upload_item": {
-    "message": "item"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ item diunggah",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "diunggah"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ item diunggah",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "SVG tidak valid, periksa kembali teksnya lalu coba lagi"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "File SVG hingga 10 MB"
   },
-  "sidebar_item": {
-    "message": "item"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ item diunggah",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "diunggah"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ item diunggah",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "Buat koleksi"

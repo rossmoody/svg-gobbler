@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "فایل‌های SVG تا ۱۰ مگابایت"
   },
-  "upload_item": {
-    "message": "مورد"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ مورد بارگذاری شد",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "بارگذاری شد"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ مورد بارگذاری شد",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "SVG نامعتبر است، متن را بررسی کرده و دوباره تلاش کنید"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "فایل‌های SVG تا ۱۰ مگابایت"
   },
-  "sidebar_item": {
-    "message": "مورد"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ مورد بارگذاری شد",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "بارگذاری شد"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ مورد بارگذاری شد",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "ایجاد مجموعه"

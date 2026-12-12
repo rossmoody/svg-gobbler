@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "SVG-failid kuni 10 MB"
   },
-  "upload_item": {
-    "message": "üksus"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ üksus üles laaditud",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "üles laaditud"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ üksust üles laaditud",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "Sobimatu SVG, kontrollige stringi ja proovige uuesti"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "SVG-failid kuni 10 MB"
   },
-  "sidebar_item": {
-    "message": "üksus"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ üksus üles laaditud",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "üles laaditud"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ üksust üles laaditud",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "Loo kogu"

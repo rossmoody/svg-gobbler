@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "SVG-tiedostot enintään 10 Mt"
   },
-  "upload_item": {
-    "message": "kohde(tta)"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ kohde ladattu",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "tuotu"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ kohdetta ladattu",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "Virheellinen SVG. Tarkista merkkijono ja yritä uudelleen"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "SVG-tiedostot enintään 10 Mt"
   },
-  "sidebar_item": {
-    "message": "kohde(tta)"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ kohde ladattu",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "tuotu"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ kohdetta ladattu",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "Luo kokoelma"

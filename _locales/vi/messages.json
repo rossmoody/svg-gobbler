@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "Tệp SVG tối đa 10 MB"
   },
-  "upload_item": {
-    "message": "mục"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "Đã tải lên $COUNT$ mục",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "đã tải lên"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "Đã tải lên $COUNT$ mục",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "SVG không hợp lệ, hãy kiểm tra lại chuỗi và thử lại"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "Tệp SVG tối đa 10 MB"
   },
-  "sidebar_item": {
-    "message": "mục"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "Đã tải lên $COUNT$ mục",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "đã tải lên"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "Đã tải lên $COUNT$ mục",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "Tạo bộ sưu tập"

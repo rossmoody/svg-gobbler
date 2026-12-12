@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "ไฟล์ SVG ขนาดไม่เกิน 10mb"
   },
-  "upload_item": {
-    "message": "รายการ"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "อัปโหลดแล้ว $COUNT$ รายการ",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "อัปโหลดแล้ว"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "อัปโหลดแล้ว $COUNT$ รายการ",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "SVG ไม่ถูกต้อง โปรดตรวจสอบสตริงแล้วลองอีกครั้ง"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "ไฟล์ SVG ขนาดไม่เกิน 10mb"
   },
-  "sidebar_item": {
-    "message": "รายการ"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "อัปโหลดแล้ว $COUNT$ รายการ",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "อัปโหลดแล้ว"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "อัปโหลดแล้ว $COUNT$ รายการ",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "สร้างคอลเลกชัน"

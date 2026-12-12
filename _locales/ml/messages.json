@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "10mb വരെയുള്ള SVG ഫയലുകൾ"
   },
-  "upload_item": {
-    "message": "ഇനം"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ ഇനം അപ്‌ലോഡ് ചെയ്തു",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "അപ്‌ലോഡ് ചെയ്തു"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ ഇനങ്ങൾ അപ്‌ലോഡ് ചെയ്തു",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "അസാധുവായ SVG, സ്ട്രിംഗ് പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "10mb വരെയുള്ള SVG ഫയലുകൾ"
   },
-  "sidebar_item": {
-    "message": "ഇനം"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ ഇനം അപ്‌ലോഡ് ചെയ്തു",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "അപ്‌ലോഡ് ചെയ്തു"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ ഇനങ്ങൾ അപ്‌ലോഡ് ചെയ്തു",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "ശേഖരം സൃഷ്ടിക്കുക"

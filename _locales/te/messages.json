@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "10mb వరకు SVG ఫైల్‌లు"
   },
-  "upload_item": {
-    "message": "అంశం"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ అంశం అప్‌లోడ్ చేయబడింది",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "అప్‌లోడ్ చేయబడింది"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ అంశాలు అప్‌లోడ్ చేయబడ్డాయి",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "చెల్లని SVG, స్ట్రింగ్‌ను మళ్లీ తనిఖీ చేసి మళ్లీ ప్రయత్నించండి"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "10mb వరకు SVG ఫైల్‌లు"
   },
-  "sidebar_item": {
-    "message": "అంశం"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ అంశం అప్‌లోడ్ చేయబడింది",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "అప్‌లోడ్ చేయబడింది"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ అంశాలు అప్‌లోడ్ చేయబడ్డాయి",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "సేకరణను సృష్టించు"

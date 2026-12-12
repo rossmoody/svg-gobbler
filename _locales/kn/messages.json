@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "10mb ವರೆಗಿನ SVG ಫೈಲ್‌ಗಳು"
   },
-  "upload_item": {
-    "message": "ಐಟಂ"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ ಐಟಂ ಅಪ್‌ಲೋಡ್ ಆಗಿದೆ",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "ಅಪ್‌ಲೋಡ್ ಮಾಡಲಾಗಿದೆ"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ ಐಟಂಗಳು ಅಪ್‌ಲೋಡ್ ಆಗಿವೆ",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "ಅಮಾನ್ಯ SVG, ಸ್ಟ್ರಿಂಗ್ ಅನ್ನು ಮತ್ತೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "10mb ವರೆಗಿನ SVG ಫೈಲ್‌ಗಳು"
   },
-  "sidebar_item": {
-    "message": "ಐಟಂ"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ ಐಟಂ ಅಪ್‌ಲೋಡ್ ಆಗಿದೆ",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "ಅಪ್‌ಲೋಡ್ ಮಾಡಲಾಗಿದೆ"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ ಐಟಂಗಳು ಅಪ್‌ಲೋಡ್ ಆಗಿವೆ",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "ಸಂಗ್ರಹ ರಚಿಸಿ"

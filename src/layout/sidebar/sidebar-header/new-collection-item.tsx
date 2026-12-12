@@ -4,7 +4,7 @@ import clsx from 'clsx'
 import { useState } from 'react'
 import { useDropzone } from 'react-dropzone'
 import { Button, Modal } from 'src/components'
-import { loc } from 'src/utilities/i18n'
+import { loc, locPlural } from 'src/utilities/i18n'
 
 import { useCreateCollection } from './use-create-collection'
 
@@ -85,8 +85,7 @@ export const NewCollectionModal = ({ open, setOpen }: Properties) => {
             >
               <DocumentCheckIcon aria-hidden="true" className="text-muted mx-auto mb-3 h-12 w-12" />
               <span className="text text-sm font-medium leading-5">
-                {acceptedFiles.length} {loc('sidebar_item')}
-                {acceptedFiles.length > 1 && 's'} {loc('sidebar_uploaded')}
+                {locPlural('sidebar_items_uploaded', acceptedFiles.length)}
               </span>
             </Transition>
           </div>

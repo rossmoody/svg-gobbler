@@ -224,11 +224,25 @@
   "upload_file_limit": {
     "message": "10mb पर्यंतच्या SVG फाइल्स"
   },
-  "upload_item": {
-    "message": "आयटम"
+  "upload_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ आयटम अपलोड झाला",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "upload_uploaded": {
-    "message": "अपलोड केले"
+  "upload_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ आयटम अपलोड झाले",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "upload_error": {
     "message": "अवैध SVG, स्ट्रिंग पुन्हा तपासा आणि पुन्हा प्रयत्न करा"
@@ -473,11 +487,25 @@
   "sidebar_file_limit": {
     "message": "10mb पर्यंतच्या SVG फाइल्स"
   },
-  "sidebar_item": {
-    "message": "आयटम"
+  "sidebar_items_uploaded_one": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ आयटम अपलोड झाला",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
-  "sidebar_uploaded": {
-    "message": "अपलोड केले"
+  "sidebar_items_uploaded_other": {
+    "description": "Confirmation after files are added. $COUNT$ is the number of files.",
+    "message": "$COUNT$ आयटम अपलोड झाले",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
   },
   "sidebar_create_collection": {
     "message": "संग्रह तयार करा"
